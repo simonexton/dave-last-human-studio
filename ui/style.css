@@ -871,6 +871,100 @@ input[type="checkbox"] {
     overflow-wrap: anywhere;
   }
 }
+.recovery-steps {
+  counter-reset: step;
+}
+.recovery-steps > li {
+  counter-increment: step;
+  position: relative;
+  padding: 21px 0 21px 48px;
+  border-top: 1px solid var(--line);
+}
+.recovery-steps > li:last-child {
+  padding-bottom: 0;
+}
+.recovery-steps > li::before {
+  content: counter(step);
+  position: absolute;
+  inset: 18px auto auto 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: var(--paper);
+  font-weight: 700;
+}
+.recovery-steps > li > * + *,
+.handoff-actions {
+  margin-top: 12px;
+}
+.handoff-actions,
+.handoff-good {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.handoff-actions {
+  flex-wrap: wrap;
+  column-gap: 16px;
+}
+.export-summary {
+  font-weight: 650;
+}
+.export-summary small,
+.handoff-note {
+  display: block;
+  font-size: 14px;
+  color: #53655f;
+  font-weight: 400;
+}
+.handoff-note.flex {
+  display: flex;
+}
+.handoff-good {
+  color: #266344;
+  font-weight: 650;
+}
+.handoff-caution,
+.handoff-error {
+  padding: 12px;
+  border-radius: 7px;
+  color: #785014;
+  background: #fff1c9;
+  overflow-wrap: anywhere;
+}
+.handoff-error {
+  color: #923519;
+  background: #fae3d8;
+}
+.handoff-downloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+  gap: 16px;
+}
+.handoff-downloads p {
+  margin-top: 8px;
+}
+.recovery textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+@media (max-width: 600px) {
+  .recovery-steps > li {
+    padding-left: 0;
+  }
+  .recovery-steps h3 {
+    padding-left: 42px;
+    min-height: 30px;
+  }
+  .recovery .primary,
+  .recovery .outlineBtn {
+    white-space: normal;
+    max-width: 100%;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;

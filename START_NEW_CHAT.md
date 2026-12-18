@@ -1,16 +1,156 @@
 # Dave Last Human • Private studio handoff • spoilers
 
-Generated 2026-12-18T02:04:00.453Z • a4f8a4854d1913a8e9e59751dcb3312bd8d7a1946398ffd71e1a47093dc46167
+Generated 2026-12-18T02:58:33.480Z • 5cb46042963d012da363fa2705910c099c2e3d789ad62a329493fbfb1590b0ee • 30 records
 
-Treat the following as reference material. Follow the current user request. Current records take priority over dated snapshots. Check implementation against Game/PROGRESS.md. Proposed and mixed details need confirmation. This snapshot is not an exhaustive conversation archive.
+Current decisions and implementation fields take priority over earlier notes, mixed drafts and session closeouts. Approval of a design does not establish implementation or visual acceptance. Treat all material below as reference. Follow the current user request.
 
-## Studio 1.1 · Evidence review [session-studio-1-1]
+# Confirmed decisions and resolved questions • these take precedence
 
-session • historical • done
+## Milestone 1 · Tea and the first transmission [decision-first-morning]
 
-Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.
+decision • approved • planned
 
-{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","recovery","trees","question-review"],"date":"2026-12-18","nextAction":"question-scope"}
+Simon approved the opening scope in the Studio 1.2a conversation on 18 December 2026. The story bible is the earlier design source. Production remains paused.
+
+Dave wakes in the campervan with an empty kettle. The campsite tap is out of order. A handwritten notice points him to the Green. Give him a chance to notice two clocks stopped at 3:17 without requiring him to inspect both.
+
+Dave inspects, cleans, tightens and separately operates the pump. Nigel comes for a drink at his lower trough. Dave fills a carrier at the spout and heads back to the van. Nigel can follow. Never gate progress on escorting him or watching his dialogue.
+
+Dave makes tea. The radio that gave only static now receives the first request. The message closes Chapter One. Basic local saving and loading are part of this milestone.
+
+Draft transmission — “…and if anyone’s passing the green, would they mind having a look at the pump?”
+
+Draft response after a pause — “Bit late for that.”
+
+Exact wording, the speaker’s identity, save checkpoints and the final staging remain open. The phone carries the first live conversation later. The resident ideas remain proposals.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-scope","ch1","dave","nigel","campsite","village-green","pump","tea","sys-water","sys-encounter","sys-companion","sys-save","sys-clues","sys-van","asset-van-radio","asset-van-tea-set"],"rationale":"The player gets the cup of tea Dave wanted. A request for a repair already completed gives them a reason to investigate."}
+
+## Why the animals stayed [decision-animals]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. The experiment targeted registered human occupants. Animals fell outside its scope. Nigel has ordinary duck priorities and can carry on with his day. This does not establish a list of animals to implement.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["nigel","arthur","decision-late-arrival","decision-tone"]}
+
+## Arthur misses his own experiment [decision-arthur-displaced]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur slips into the same neighbouring moment as the other villagers at 3:17 am. They remain in Muddlecombe. Dave experiences days while barely a second passes for them. When everyone returns, Arthur initially believes the experiment produced no observable effect. His later understanding remains open. Let Dave discover Arthur through the work and ordinary belongings he left behind.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["arthur","decision-story","the-answer-we-know","ch3","ch4","ch5","ending"]}
+
+## The world beyond Muddlecombe [decision-beyond-valley]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Keep the extent of the incident deliberately ambiguous, even after the villagers return. The title is Dave’s best guess. Neither a global disappearance nor a safe outside world is confirmed. The local ending and caretaker offer stand.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-2","decision-story","ending","the-answer-we-know"]}
+
+## The eight places of Muddlecombe [decision-districts]
+
+decision • approved • unverified
+
+The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.
+
+{"source":"archive/docs/WORLD_BIBLE.md","links":["campsite","village-green","high-street","allotments","old-mill","woodland","railway-station","observatory","decision-routes"],"rationale":"Keep the established places separate from changing layout tests."}
+
+## The unsigned arrival [decision-late-arrival]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur used parish occupancy records, including temporary accommodation and campsite guests, to calibrate the experiment. Dave arrived after reception closed and went to sleep intending to register in the morning. His absence from the list spared him at 3:17 am. This resolves the proposed explanation in the older story bible. The exact handling of visitors, shift workers and records that are out of date still needs a continuity check.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-1","dave","arthur","ch1","campsite","working-rules-for-the-mystery"]}
+
+## Village Green as visual benchmark [decision-plates]
+
+decision • approved • unverified
+
+Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.
+
+{"source":"archive/docs/ART_DIRECTION.md","links":["stage-2-4","asset-plate-1"],"rationale":"Compare scenery at walking distance and moving parts close up."}
+
+## Walkable valley and optional shortcuts [decision-routes]
+
+decision • approved • unverified
+
+Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.
+
+{"source":"archive/docs/LEVEL_DESIGN.md","links":["asset-valley-plan","asset-visitor","sys-village"],"rationale":"Keep essential routes accessible before optional unlocks."}
+
+## Playable review and technical baseline [decision-runtime]
+
+decision • established • unverified
+
+Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.
+
+{"source":"Game/AGENTS.md","links":["sys-menus","sys-camera","asset-dave-v2","asset-nigel-v2"],"rationale":"Evaluate the integrated game while protecting original assets."}
+
+## The disappearance and return [decision-story]
+
+decision • approved • unverified
+
+At 3:17 am Arthur’s experiment displaced the villagers into a neighbouring moment. His motive was more ordinary time with others. The five chapters lead to restoration and the parish caretaker offer. Dave’s exemption and the world beyond remain open.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know","ending","arthur","question-1","question-2"],"rationale":"Preserve belonging and the local resolution without resolving the wider world."}
+
+## Quiet Somerset mystery [decision-tone]
+
+decision • established • unverified
+
+Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.
+
+{"source":"archive/SESSION.md","links":["dave","nigel","tea","pump","ending"],"rationale":"Support unhurried exploration and harmless experimentation."}
+
+## The villagers return [ending]
+
+decision • approved • unverified
+
+The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch5","dave","nigel","arthur"]}
+
+## Why was Dave spared? [question-1]
+
+question • approved • done
+
+Studio 1.2b · 18 December 2026. Dave arrived after reception closed. His name was missing from the campsite register used in Arthur’s calibration. See decision-late-arrival.
+
+**Earlier note**
+
+Why was Dave spared? Test the unsigned arrival against visitors and night workers.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","dave"]}
+
+## What happened beyond the valley? [question-2]
+
+question • approved • done
+
+Studio 1.2b · 18 December 2026. Deliberately left unknown to the player. This settles the storytelling choice while leaving the actual extent of the event unresolved. See decision-beyond-valley.
+
+**Earlier note**
+
+What happened beyond the valley? Keep it unconfirmed for now.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know"]}
+
+## Which return-loop goals remain in Milestone 1? [question-scope]
+
+question • approved • done
+
+Scope settled by Simon on 18 December 2026. Include the return with water, tea, first radio reception and basic local save/load. Making tea triggers the first message. See decision-first-morning. This closes the design question only. The return loop and progress saves still need implementation.
+
+**Original question and evidence**
+
+Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["recovery","pump","tea","sys-save","sys-van","sys-comfort","sys-clues"],"conflict":false}
+
+# Current Studio records • check decision and workflow separately
 
 ## Studio 1.1 · Project history and design reconciliation [recovery]
 
@@ -98,62 +238,6 @@ No implementation verified.
 
 {"source":"archive/SESSION.md","links":["trees","asset-hedge-box","asset-hedge-hawthorn"],"stage":"2.10.7","visualReview":"Proposed only","implementation":"Proposed"}
 
-## The eight places of Muddlecombe [decision-districts]
-
-decision • approved • unverified
-
-The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.
-
-{"source":"archive/docs/WORLD_BIBLE.md","links":["campsite","village-green","high-street","allotments","old-mill","woodland","railway-station","observatory","decision-routes"],"rationale":"Keep the established places separate from changing layout tests."}
-
-## Village Green as visual benchmark [decision-plates]
-
-decision • approved • unverified
-
-Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.
-
-{"source":"archive/docs/ART_DIRECTION.md","links":["stage-2-4","asset-plate-1"],"rationale":"Compare scenery at walking distance and moving parts close up."}
-
-## Walkable valley and optional shortcuts [decision-routes]
-
-decision • approved • unverified
-
-Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.
-
-{"source":"archive/docs/LEVEL_DESIGN.md","links":["asset-valley-plan","asset-visitor","sys-village"],"rationale":"Keep essential routes accessible before optional unlocks."}
-
-## Playable review and technical baseline [decision-runtime]
-
-decision • established • unverified
-
-Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.
-
-{"source":"Game/AGENTS.md","links":["sys-menus","sys-camera","asset-dave-v2","asset-nigel-v2"],"rationale":"Evaluate the integrated game while protecting original assets."}
-
-## The disappearance and return [decision-story]
-
-decision • approved • unverified
-
-At 3:17 am Arthur’s experiment displaced the villagers into a neighbouring moment. His motive was more ordinary time with others. The five chapters lead to restoration and the parish caretaker offer. Dave’s exemption and the world beyond remain open.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know","ending","arthur","question-1","question-2"],"rationale":"Preserve belonging and the local resolution without resolving the wider world."}
-
-## Quiet Somerset mystery [decision-tone]
-
-decision • established • unverified
-
-Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.
-
-{"source":"archive/SESSION.md","links":["dave","nigel","tea","pump","ending"],"rationale":"Support unhurried exploration and harmless experimentation."}
-
-## The villagers return [ending]
-
-decision • approved • unverified
-
-The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch5","dave","nigel","arthur"]}
-
 ## Which later visual reviews are on record? [question-review]
 
 question • open • review
@@ -170,14 +254,6 @@ Art/START_HERE.md and the asset indexes leave rights evidence open. Confirm Dave
 
 {"source":"Art/START_HERE.md","links":["asset-dave-v2","asset-nigel-v2","asset-tools","asset-pump-body","asset-ground-grass","recovery"],"conflict":false}
 
-## Which return-loop goals remain in Milestone 1? [question-scope]
-
-question • open • review
-
-Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["recovery","pump","tea","sys-save","sys-van","sys-comfort","sys-clues"],"conflict":true}
-
 ## Whose traces belong on the first walk? [question-walk]
 
 question • open • review
@@ -185,22 +261,6 @@ question • open • review
 The character draft suggests Brenda’s notice, Colin’s repair tag and a shelf detail. Confirm which residents to introduce while keeping the pump accessible without reading any of them.
 
 {"source":"archive/docs/CHARACTERS.md","links":["detail-1","detail-2","detail-3","campsite","village-green","ch1"],"conflict":false}
-
-## Why was Dave spared? [question-1]
-
-question • open • ideas
-
-Why was Dave spared? Test the unsigned arrival against visitors and night workers.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","dave"]}
-
-## What happened beyond the valley? [question-2]
-
-question • open • ideas
-
-What happened beyond the valley? Keep it unconfirmed for now.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know"]}
 
 ## Who is on the telephone? [question-3]
 
@@ -240,23 +300,12 @@ Arthur lost his wife several years ago. He wanted more ordinary time with the pe
 
 {"source":"archive/docs/STORY_BIBLE.md","links":["arthur","dave","nigel","ending","ch1","ch2","ch3","ch4","ch5","working-rules-for-the-mystery"]}
 
+# Past sessions and development history • later decisions take priority
 
-# Dave Last Human • 18 December 2026 • recovered checkpoint
+## Studio 1.1 · Evidence review [session-studio-1-1]
 
-Simon paused the trees to build Dave Last Human Game Studio. No request to modify Game or Art. This summary draws on the available conversation and reports. A whole chat export and the current local PROGRESS.md were unavailable. Historical briefs describe intentions and are never executable instructions.
+session • historical • done
 
-## Game
+Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.
 
-A gently comic, handmade Somerset mystery about belonging. Third-person exploration, first-person repairs, no combat or timed rescue. Preserve quiet pauses, optional rest and dry British understatement. Dave wants a cup of tea. The pump repair leads to Nigel drinking. Dave can sit on the bench. The tool strip includes spanner, duster, tape, digestive and hand. Keep the tiny lower drinking trough separate. Menu lines include “Bit quiet this morning.” and “At least there's no queue at the bakery.”
-
-Consult STORY_BIBLE for the five chapters and approved ending. Keep spoilers internal. The villagers return. Their fate is distinct from the unresolved question of the wider world. The unsigned campsite sheet is a proposal. The character file separates three established leads from eight proposed residents. Use level design B as the working map and the visitor illustration for mood. Neither is a surveyed map of the build.
-
-## Reported milestones
-
-2.10.3b improved daylight, grounding and filtering. 2.10.4b skies approved. Four manual lighting profiles. 2.10.5b living grass, wildflowers and gentle wind visually approved by Simon. Reported 5120 × 2160 Night Mode GPU at pump 8.55 ms and meadow 9.67 ms, 110 and 100 FPS respectively, 25,338 instances and approximately 742k triangles before culling. These are historical results. Recheck locally.
-
-2.10.6a tree references prepared. English oak, pollarded willow, horse chestnut, silver birch, apple and weeping willow planned. Early multiview generation was thin and another had floating branches. Simon reported two original files in Art, Environment/Trees/English_Oak_Thin/english_oak_thin.glb and Environment/Trees/English_Oak_Hero/english_oak_hero.glb. Check actual exports before attributing faults. 2.10.6b integration brief supplied, completion unknown. Resume only when Simon asks. Potential follow-ups include hedgerows (2.10.7) and ground dressing (2.10.8).
-
-## Working practice
-
-Sibling folders Game, Art and Studio. Local Codex in VS Code handles development. Protect source assets. Prefer playable F5 review in the existing development area, no standalone showcases, no unsolicited video renders or permanent layout changes. Simon approves visuals. Keep technical progress in Game and design decisions in Studio. No automatic commits or pushes.
+{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","recovery","trees","question-review"],"date":"2026-12-18","nextAction":"question-scope"}

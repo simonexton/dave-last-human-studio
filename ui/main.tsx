@@ -757,15 +757,9 @@ function App() {
         );
       case "Handoff":
         return (
-          <>
-            <Handoff
-              data={data!}
-              report={report}
-              refresh={refresh}
-              create={edit}
-            />
+          <Handoff data={data!} report={report} refresh={refresh} create={edit}>
             {cards(of("session"))}
-          </>
+          </Handoff>
         );
     }
   }

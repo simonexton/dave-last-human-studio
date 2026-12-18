@@ -2,12 +2,12 @@
   "id": "question-1",
   "kind": "question",
   "title": "Why was Dave spared?",
-  "body": "Why was Dave spared? Test the unsigned arrival against visitors and night workers.",
-  "decision": "open",
+  "body": "Studio 1.2b · 18 December 2026. Dave arrived after reception closed. His name was missing from the campsite register used in Arthur’s calibration. See decision-late-arrival.\n\n**Earlier note**\n\nWhy was Dave spared? Test the unsigned arrival against visitors and night workers.",
+  "decision": "approved",
   "source": "archive/docs/STORY_BIBLE.md",
   "links": [
     "ch1",
     "dave"
   ],
-  "workflow": "ideas"
+  "workflow": "done"
 }

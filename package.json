@@ -6,11 +6,11 @@
   },
   "type": "module",
   "scripts": {
-    "dev": "node server.mjs --dev",
+    "dev": "node --watch-path=server.mjs --watch-path=api.mjs --watch-path=scripts/library.mjs --watch-path=recovery-message.txt server.mjs --dev",
     "start": "node server.mjs",
     "build": "tsc && vite build",
     "test": "vitest run",
-    "smoke": "node tests/smoke.mjs && node tests/launch.mjs"
+    "smoke": "node tests/smoke.mjs && node tests/handoff.mjs && node tests/launch.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6",

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, ReactNode } from "react";
+import { Recovery } from "./recovery";
 import {
   DndContext,
   useDraggable,
@@ -605,8 +606,10 @@ export function Handoff({
   refresh,
   create,
   report,
+  children,
 }: {
   data: State;
+  children: ReactNode;
   refresh: () => Promise<void>;
   create: (r: Row) => void;
   report: (s: string) => void;
@@ -615,6 +618,8 @@ export function Handoff({
   const [text, set] = useState(""),
     [preview, show] = useState<{
       after: Row[];
+      recoveryMessage?: string | null;
+      currentMessage?: string | null;
       payload: object;
       action: string;
     }>();
@@ -634,11 +639,20 @@ export function Handoff({
           }
         : { rows: JSON.parse(text) };
       const payload = { ...input, version: data.version };
-      const { after, digest } = await request(action, {
-        ...payload,
-        preview: true,
+      const { after, digest, recoveryMessage, currentMessage } = await request(
+        action,
+        {
+          ...payload,
+          preview: true,
+        },
+      );
+      show({
+        after,
+        recoveryMessage,
+        currentMessage,
+        payload: { ...payload, digest },
+        action,
       });
-      show({ after, payload: { ...payload, digest }, action });
     } catch (e) {
       report(String(e));
     }
@@ -686,8 +700,30 @@ export function Handoff({
           : [];
       })
     : [];
+  const messageChange =
+    preview?.recoveryMessage !== undefined &&
+    preview.recoveryMessage !== preview.currentMessage;
+  const changes = diff.length + Number(messageChange);
+  if (!data.defaultMessage?.trim() || !("lastExport" in data)) {
+    return (
+      <section className="stack">
+        <h2>Handoff needs an updated Studio server</h2>
+        <p role="alert" className="handoff-caution">
+          The running server is missing the recovery message or export details.
+          Restart Studio from this project, then reload Handoff.
+        </p>
+        <button
+          className="primary self-start"
+          onClick={() => refresh().catch((e) => report(String(e)))}
+        >
+          Reload Handoff
+        </button>
+      </section>
+    );
+  }
   return (
     <div className="stack">
+      <Recovery data={data} refresh={refresh} />
       <section className="stack">
         <h2>Session closeout</h2>
         <p>Record what happened and choose the next action for Today.</p>
@@ -698,41 +734,66 @@ export function Handoff({
           <Plus />
           Write closeout
         </button>
+        {children}
       </section>
       <section className="stack">
-        <h2>Private handoff</h2>
+        <h2>Chat suggestions</h2>
+        <ol className="list-decimal pl-6 space-y-1">
+          <li>
+            Ask ChatGPT to prepare a Studio-compatible JSON update containing
+            agreed ideas or decisions.
+          </li>
+          <li>Open the downloaded JSON file and copy its contents.</li>
+          <li>Paste the complete contents into the field below.</li>
+          <li>
+            Select <b>Preview JSON</b>.
+          </li>
+          <li>Review the proposed additions and updates.</li>
+          <li>Apply the approved changes.</li>
+          <li>Refresh your exports to include the latest records.</li>
+        </ol>
         <p>
-          Both Markdown exports contain spoilers.{" "}
-          {data.stale ? "Snapshots are stale." : "Snapshots are current."}
+          Paste a JSON array of complete new records or changes with existing
+          IDs. Include the source. Importing suggestions changes Studio only.
+          Game and Art stay untouched.
         </p>
-        <div className="flex flex-wrap gap-3">
-          <button
-            className="outlineBtn"
-            onClick={async () => {
-              try {
-                await request("export", { version: data.version });
-                await refresh();
-              } catch (e) {
-                report(String(e));
-              }
-            }}
-          >
-            Refresh exports
-          </button>
-          {["START_NEW_CHAT", "FULL_CONTEXT"].map((n) => (
-            <a key={n} className="outlineBtn" href={"/api/export/" + n + ".md"}>
-              <Download />
-              {n}.md
-            </a>
-          ))}
-        </div>
+        <textarea
+          aria-label="Chat suggestions JSON"
+          rows={5}
+          value={text}
+          onChange={(e) => {
+            set(e.target.value);
+            show(undefined);
+          }}
+        />
+        <button className="outlineBtn self-start" onClick={() => review()}>
+          Preview JSON
+        </button>
       </section>
       <section className="stack">
-        <h2>Backup & recovery</h2>
+        <h2>Studio backup and recovery</h2>
+        <p>
+          Create a backup of your Studio library so you can recover your design
+          records and Studio data if needed.
+        </p>
+        <ul className="list-disc pl-6 space-y-1">
+          <li>ChatGPT exports help you continue a conversation.</li>
+          <li>
+            The Studio ZIP stores all records, the historical archive including
+            images, and your saved recovery message setting. Keep the app
+            separately. You can regenerate the Markdown exports.
+          </li>
+          <li>Game and Art files need their own backups.</li>
+          <li>GitHub only protects files you have committed and pushed.</li>
+        </ul>
         <a className="outlineBtn self-start" href="/api/backup">
           <Download />
-          Studio ZIP · v1
+          Download Studio ZIP · v2
         </a>
+        <p className="handoff-note">
+          Back up first. Restore requires a matching archive. Older v1 ZIPs
+          leave your recovery message unchanged.
+        </p>
         <label>
           Preview a Studio ZIP against this library
           <input
@@ -746,38 +807,39 @@ export function Handoff({
           />
         </label>
       </section>
-      <section className="stack">
-        <h2>Chat suggestions</h2>
-        <p>
-          Paste a JSON array of complete new records or changes with existing
-          IDs. Include the source. Review each change before applying.
-        </p>
-        <textarea
-          value={text}
-          onChange={(e) => {
-            set(e.target.value);
-            show(undefined);
-          }}
-        />
-        <button className="outlineBtn self-start" onClick={() => review()}>
-          Preview JSON
-        </button>
-      </section>
       {preview && (
         <Modal close={() => show(undefined)}>
           <div className="stack">
             <h2>Review {preview.action}</h2>
             {problem && <p className="warning">{problem}</p>}
             <p>
-              {diff.length} changes · {preview.after.length} records after
-              applying
+              {changes} {changes === 1 ? "change" : "changes"} ·{" "}
+              {preview.after.length} records after applying
             </p>
+            {preview.action === "restore" &&
+              (messageChange ? (
+                <section>
+                  <b>Replace saved recovery message</b>
+                  <p>Current message</p>
+                  <pre>{preview.currentMessage ?? data.defaultMessage}</pre>
+                  <p>
+                    {preview.recoveryMessage === null
+                      ? "Restore Studio default"
+                      : "Message from backup"}
+                  </p>
+                  <pre>{preview.recoveryMessage ?? data.defaultMessage}</pre>
+                </section>
+              ) : (
+                <p>Saved recovery message unchanged.</p>
+              ))}
             {diff}
-            <button disabled={!diff.length} className="primary" onClick={apply}>
+            <button disabled={!changes} className="primary" onClick={apply}>
               {preview.action === "restore" ? (
                 <>
                   <ArchiveRestore />
-                  Restore and replace records
+                  {messageChange
+                    ? "Restore reviewed changes"
+                    : "Restore and replace records"}
                 </>
               ) : (
                 "Apply reviewed changes"

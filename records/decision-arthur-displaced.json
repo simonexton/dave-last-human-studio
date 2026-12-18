@@ -1,0 +1,18 @@
+{
+  "id": "decision-arthur-displaced",
+  "title": "Arthur misses his own experiment",
+  "body": "Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur slips into the same neighbouring moment as the other villagers at 3:17 am. They remain in Muddlecombe. Dave experiences days while barely a second passes for them. When everyone returns, Arthur initially believes the experiment produced no observable effect. His later understanding remains open. Let Dave discover Arthur through the work and ordinary belongings he left behind.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "arthur",
+    "decision-story",
+    "the-answer-we-know",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ending"
+  ]
+}

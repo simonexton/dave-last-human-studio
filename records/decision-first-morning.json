@@ -1,0 +1,28 @@
+{
+  "id": "decision-first-morning",
+  "kind": "decision",
+  "title": "Milestone 1 · Tea and the first transmission",
+  "decision": "approved",
+  "workflow": "planned",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "question-scope",
+    "ch1",
+    "dave",
+    "nigel",
+    "campsite",
+    "village-green",
+    "pump",
+    "tea",
+    "sys-water",
+    "sys-encounter",
+    "sys-companion",
+    "sys-save",
+    "sys-clues",
+    "sys-van",
+    "asset-van-radio",
+    "asset-van-tea-set"
+  ],
+  "rationale": "The player gets the cup of tea Dave wanted. A request for a repair already completed gives them a reason to investigate.",
+  "body": "Simon approved the opening scope in the Studio 1.2a conversation on 18 December 2026. The story bible is the earlier design source. Production remains paused.\n\nDave wakes in the campervan with an empty kettle. The campsite tap is out of order. A handwritten notice points him to the Green. Give him a chance to notice two clocks stopped at 3:17 without requiring him to inspect both.\n\nDave inspects, cleans, tightens and separately operates the pump. Nigel comes for a drink at his lower trough. Dave fills a carrier at the spout and heads back to the van. Nigel can follow. Never gate progress on escorting him or watching his dialogue.\n\nDave makes tea. The radio that gave only static now receives the first request. The message closes Chapter One. Basic local saving and loading are part of this milestone.\n\nDraft transmission — “…and if anyone’s passing the green, would they mind having a look at the pump?”\n\nDraft response after a pause — “Bit late for that.”\n\nExact wording, the speaker’s identity, save checkpoints and the final staging remain open. The phone carries the first live conversation later. The resident ideas remain proposals."
+}

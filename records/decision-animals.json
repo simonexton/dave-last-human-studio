@@ -1,0 +1,15 @@
+{
+  "id": "decision-animals",
+  "title": "Why the animals stayed",
+  "body": "Simon approved this direction during Studio 1.2b, 18 December 2026. The experiment targeted registered human occupants. Animals fell outside its scope. Nigel has ordinary duck priorities and can carry on with his day. This does not establish a list of animals to implement.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "nigel",
+    "arthur",
+    "decision-late-arrival",
+    "decision-tone"
+  ]
+}

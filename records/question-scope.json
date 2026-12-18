@@ -1,10 +1,10 @@
 {
   "id": "question-scope",
   "title": "Which return-loop goals remain in Milestone 1?",
-  "body": "Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.",
+  "body": "Scope settled by Simon on 18 December 2026. Include the return with water, tea, first radio reception and basic local save/load. Making tea triggers the first message. See decision-first-morning. This closes the design question only. The return loop and progress saves still need implementation.\n\n**Original question and evidence**\n\nGame/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.",
   "kind": "question",
-  "decision": "open",
-  "workflow": "review",
+  "decision": "approved",
+  "workflow": "done",
   "source": "Game/docs/PROJECT_BIBLE.md",
   "links": [
     "recovery",
@@ -15,5 +15,5 @@
     "sys-comfort",
     "sys-clues"
   ],
-  "conflict": true
+  "conflict": false
 }

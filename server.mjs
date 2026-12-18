@@ -15,8 +15,9 @@ if (dev) {
     const vite = await import("vite");
     const v = await vite.createServer({
       server: {
+        host,
         middlewareMode: true,
-        hmr: false,
+        hmr: { host },
         cors: false,
         fs: { allow: [root + "ui", root + "node_modules"] },
         proxy: {

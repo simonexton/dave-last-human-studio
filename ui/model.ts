@@ -19,12 +19,17 @@ export type Row = {
   conflict?: boolean;
   [k: string]: unknown;
 };
-export type State = {
-  records: Row[];
+export type ExportStatus = {
   version: string;
-  sources: string[];
   stale: boolean;
   warning?: string;
+  lastExport: { generated: string; count: number; briefCount: number } | null;
+};
+export type State = ExportStatus & {
+  records: Row[];
+  sources: string[];
+  recoveryMessage: string | null;
+  defaultMessage: string;
 };
 export const kinds =
   "idea note task decision question chapter story character location puzzle asset session".split(

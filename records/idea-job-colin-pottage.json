@@ -1,0 +1,15 @@
+{
+  "id": "idea-job-colin-pottage",
+  "kind": "idea",
+  "title": "The usual place",
+  "body": "Optional resident story from Colin Pottage’s draft profile. Fix the revolving parts cabinet. The drawer marked USUAL PLACE holds a spanner stamped B.T. It belongs to Brenda. Dave already has his own spanner and the pump stays accessible.",
+  "decision": "proposed",
+  "workflow": "unverified",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "colin-pottage",
+    "high-street",
+    "detail-2",
+    "brenda-tuppence"
+  ]
+}

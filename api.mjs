@@ -11,6 +11,7 @@ import {
   atomic,
   hash,
   context,
+  lastExport,
 } from "./scripts/library.mjs";
 
 const id = z.string().regex(/^[a-z0-9-]{1,100}$/);
@@ -79,6 +80,17 @@ function checked(rows) {
   return rows;
 }
 const json = (r) => JSON.stringify(r, null, 2) + "\n";
+const defaultMessage = fs
+  .readFileSync(new URL("./recovery-message.txt", import.meta.url), "utf8")
+  .replaceAll("\r\n", "\n")
+  .trimEnd();
+const messageSchema = z.string().max(50000).regex(/\S/).nullable();
+function message(root) {
+  const file = safe(root, "recovery.local");
+  return fs.existsSync(file)
+    ? messageSchema.parse(JSON.parse(fs.readFileSync(file, "utf8")))
+    : null;
+}
 const revision = (rows) =>
   hash(JSON.stringify([...rows].sort((a, b) => a.id.localeCompare(b.id))));
 function archive(root, dir = "archive") {
@@ -96,7 +108,11 @@ function pack(files) {
 export function backup(root) {
   const files = {
     "studio.json": Buffer.from(
-      json({ format: 1, created: new Date().toISOString() }),
+      json({
+        format: 2,
+        created: new Date().toISOString(),
+        recoveryMessage: message(root),
+      }),
     ),
   };
   for (const n of [
@@ -106,7 +122,7 @@ export function backup(root) {
     files[n] = fs.readFileSync(safe(root, n));
   return pack(files);
 }
-export function unpack(root, data) {
+function readBackup(root, data) {
   const allowed = new Set(archive(root)),
     seen = new Set();
   let total = 0;
@@ -135,8 +151,13 @@ export function unpack(root, data) {
         "Historical sources differ. Recover in a separate matching Studio copy.",
       );
   const parse = (n) => JSON.parse(Buffer.from(files[n]).toString("utf8"));
-  if (parse("studio.json").format !== 1) throw Error("Unknown backup version");
-  return checked(
+  const metadata = parse("studio.json");
+  if (![1, 2].includes(metadata.format)) throw Error("Unknown backup version");
+  const recoveryMessage =
+    metadata.format === 2
+      ? messageSchema.parse(metadata.recoveryMessage)
+      : undefined;
+  const rows = checked(
     Object.keys(files)
       .filter((n) => n.startsWith("records/"))
       .map((n) => {
@@ -145,8 +166,12 @@ export function unpack(root, data) {
         return row;
       }),
   );
+  return { rows, recoveryMessage };
 }
-function save(root, before, after) {
+export function unpack(root, data) {
+  return readBackup(root, data).rows;
+}
+function save(root, before, after, recoveryMessage) {
   const file = (r) => "records/" + r.id + ".json";
   const changed = after.filter(
     (r) =>
@@ -177,6 +202,11 @@ function save(root, before, after) {
     throw Error("Concurrent edit. Reload first.");
   const undo = [];
   try {
+    if (recoveryMessage !== undefined && recoveryMessage !== message(root)) {
+      const old = message(root);
+      atomic(root, "recovery.local", json(recoveryMessage));
+      undo.push(() => atomic(root, "recovery.local", json(old)));
+    }
     for (const r of [...changed, ...removed]) {
       const n = file(r),
         p = safe(root, n),
@@ -274,20 +304,27 @@ export function api(root, hosts) {
       ),
     );
   });
-  app.get("/state", (_, res) => {
-    const records = readRecords(root);
-    let status;
+  function exportStatus(records) {
     try {
       checked(records);
-      status = context(root);
+      return context(root, false, records);
     } catch (e) {
-      status = { warning: e.message, stale: true };
+      return { warning: e.message, stale: true, lastExport: lastExport(root) };
     }
+  }
+  app.get("/export-status", (_, res) => {
+    const records = readRecords(root);
+    res.json({ version: revision(records), ...exportStatus(records) });
+  });
+  app.get("/state", (_, res) => {
+    const records = readRecords(root);
     res.json({
       records,
       version: revision(records),
       sources: archive(root),
-      ...status,
+      recoveryMessage: message(root),
+      defaultMessage,
+      ...exportStatus(records),
     });
   });
   app.post("/:action", (req, res) => {
@@ -299,12 +336,27 @@ export function api(root, hosts) {
         .send("Records changed. Copy your draft and reload before saving.");
     const action = req.params.action;
     if (action === "export") {
-      context(root, true);
+      const status = context(root, true, checked(before));
+      return res.json({ ok: true, version, ...status });
+    }
+    if (action === "message") {
+      if (message(root) !== req.body.previous)
+        return res
+          .status(409)
+          .send("Recovery message changed. Copy your draft and reload first.");
+      const value = messageSchema.safeParse(req.body.message);
+      if (!value.success)
+        throw Error("Enter a recovery message of up to 50,000 characters.");
+      atomic(root, "recovery.local", json(value.data));
       return res.json({ ok: true });
     }
-    let after;
-    if (action === "restore") after = unpack(root, Buffer.from(zip, "base64"));
-    else {
+    let after, recoveryMessage;
+    if (action === "restore") {
+      ({ rows: after, recoveryMessage } = readBackup(
+        root,
+        Buffer.from(zip, "base64"),
+      ));
+    } else {
       if (
         !["save", "create", "import"].includes(action) ||
         !Array.isArray(rows) ||
@@ -328,10 +380,26 @@ export function api(root, hosts) {
       after = checked([...map.values()]);
     }
     if (["import", "restore"].includes(action)) {
-      if (preview) return res.json({ after, digest: revision(after) });
-      if (digest !== revision(after)) throw Error("Preview this version first");
+      const expected =
+        action === "restore"
+          ? hash(
+              json({
+                revision: revision(after),
+                current: message(root),
+                recoveryMessage,
+              }),
+            )
+          : revision(after);
+      if (preview)
+        return res.json({
+          after,
+          digest: expected,
+          recoveryMessage,
+          ...(action === "restore" && { currentMessage: message(root) }),
+        });
+      if (digest !== expected) throw Error("Preview this version first");
     }
-    save(root, before, after);
+    save(root, before, after, recoveryMessage);
     res.json({ ok: true });
   });
   app.use((err, req, res, next) =>

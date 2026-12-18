@@ -1,0 +1,17 @@
+{
+  "id": "decision-late-arrival",
+  "title": "The unsigned arrival",
+  "body": "Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur used parish occupancy records, including temporary accommodation and campsite guests, to calibrate the experiment. Dave arrived after reception closed and went to sleep intending to register in the morning. His absence from the list spared him at 3:17 am. This resolves the proposed explanation in the older story bible. The exact handling of visitors, shift workers and records that are out of date still needs a continuity check.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "question-1",
+    "dave",
+    "arthur",
+    "ch1",
+    "campsite",
+    "working-rules-for-the-mystery"
+  ]
+}

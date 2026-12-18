@@ -1,0 +1,14 @@
+{
+  "id": "idea-job-mabel-finch",
+  "kind": "idea",
+  "title": "A frog on loan",
+  "body": "Optional resident story from Mabel Finch’s draft profile. Restore the lending cupboard on the woodland path. A missing ceramic frog props open the door. A borrower has asked to renew the loan because the frog has settled in. Leave it there.",
+  "decision": "proposed",
+  "workflow": "unverified",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "mabel-finch",
+    "woodland",
+    "allotments"
+  ]
+}

@@ -2,7 +2,7 @@ import { beforeAll, afterAll, it, expect } from "vitest";
 import { fixture, serve, studio } from "./fixture.mjs";
 import fs from "node:fs";
 import path from "node:path";
-import { zipSync } from "fflate";
+import { zipSync, unzipSync } from "fflate";
 import { readRecords, context, safe } from "../scripts/library.mjs";
 import { unpack } from "../api.mjs";
 let root, server;
@@ -160,4 +160,96 @@ it("rejects unsafe ZIPs and restores all IDs and fields into a separate Studio a
     server = old;
     fs.rmSync(copy, { recursive: true });
   }
+}, 30000);
+
+it("keeps the last successful pair and counts across edits, failures and recovery", async () => {
+  const { version, records } = await state();
+  const generated = await (await post("export", { version })).json();
+  expect(generated.lastExport.count).toBe(records.length);
+  expect(generated.lastExport.briefCount).toBeLessThan(records.length);
+  const full = await (await get("export/FULL_CONTEXT.md")).text();
+  const brief = await (await get("export/START_NEW_CHAT.md")).text();
+  for (const md of [full, brief]) {
+    expect(md).toContain(generated.lastExport.generated);
+    expect(md).toContain("[trees]");
+    expect(md).toContain("Integration live");
+    expect(md).toContain("Confirmed decisions");
+  }
+  expect(brief).not.toContain("completion unknown");
+  expect(full.indexOf("Historical appendix")).toBeGreaterThan(
+    full.indexOf("[trees]"),
+  );
+  expect(full.indexOf("completion unknown")).toBeGreaterThan(
+    full.indexOf("Historical appendix"),
+  );
+  const extra = path.join(root, "records", "external-edit.json");
+  const stamp = path.join(root, "exports.local");
+  const saved = fs.readFileSync(stamp);
+  try {
+    fs.writeFileSync(
+      extra,
+      JSON.stringify({ ...records[0], id: "external-edit" }),
+    );
+    const status = await (await get("export-status")).json();
+    expect(status.stale).toBe(true);
+    expect(status.lastExport).toEqual(generated.lastExport);
+    expect((await post("export", { version })).status).toBe(409);
+    // Block the final metadata write to exercise rollback of both documents.
+    fs.unlinkSync(stamp);
+    fs.mkdirSync(stamp);
+    expect((await post("export", { version: status.version })).ok).toBe(false);
+    expect(await (await get("export/FULL_CONTEXT.md")).text()).toBe(full);
+    expect(await (await get("export/START_NEW_CHAT.md")).text()).toBe(brief);
+    expect((await state()).lastExport).toEqual(generated.lastExport);
+  } finally {
+    if (fs.statSync(stamp).isDirectory()) fs.rmdirSync(stamp);
+    fs.writeFileSync(stamp, saved);
+    fs.unlinkSync(extra);
+  }
+  expect((await state()).stale).toBe(false);
+});
+
+it("previews prompt-only changes, blocks stale approvals and preserves the prompt for v1", async () => {
+  const { version, defaultMessage } = await state();
+  const custom = "Simon’s personal handoff\n\nSecond paragraph.";
+  const edit = (previous, message) =>
+    post("message", { version, previous, message });
+  expect(defaultMessage).toContain("Wait for me to confirm");
+  expect(defaultMessage).not.toContain("BEGIN RECOVERY MESSAGE");
+  expect((await edit(null, " ")).ok).toBe(false);
+  expect((await edit(null, custom)).ok).toBe(true);
+  expect((await edit(null, "stale")).status).toBe(409);
+  const bytes = Buffer.from(await (await get("backup")).arrayBuffer());
+  const files = unzipSync(bytes);
+  expect(
+    JSON.parse(Buffer.from(files["studio.json"]).toString()),
+  ).toMatchObject({ format: 2, recoveryMessage: custom });
+  expect(files["archive/SESSION.md"]).toBeDefined();
+  expect(files["FULL_CONTEXT.md"]).toBeUndefined();
+  const zip = bytes.toString("base64");
+  const preview = async (zip) =>
+    (await post("restore", { version, zip, preview: true })).json();
+  expect((await edit(custom, null)).ok).toBe(true);
+  const first = await preview(zip);
+  expect(first.currentMessage).toBeNull();
+  expect(first.recoveryMessage).toBe(custom);
+  expect((await state()).recoveryMessage).toBeNull();
+  expect((await edit(null, "Another edit")).ok).toBe(true);
+  expect(
+    (await post("restore", { version, zip, digest: first.digest })).ok,
+  ).toBe(false);
+  const { digest } = await preview(zip);
+  expect((await post("restore", { version, zip, digest })).ok).toBe(true);
+  expect((await state()).recoveryMessage).toBe(custom);
+  files["studio.json"] = Buffer.from(JSON.stringify({ format: 1 }));
+  const legacy = Buffer.from(
+    zipSync(files, { level: 0, mtime: new Date(2000, 0, 1) }),
+  ).toString("base64");
+  const old = await preview(legacy);
+  expect(old.recoveryMessage).toBeUndefined();
+  expect(
+    (await post("restore", { version, zip: legacy, digest: old.digest })).ok,
+  ).toBe(true);
+  expect((await state()).recoveryMessage).toBe(custom);
+  expect((await state()).version).toBe(version);
 }, 30000);

@@ -1,16 +1,156 @@
 # Dave Last Human • Private studio handoff • spoilers
 
-Generated 2026-12-18T02:04:00.453Z • a4f8a4854d1913a8e9e59751dcb3312bd8d7a1946398ffd71e1a47093dc46167
+Generated 2026-12-18T02:58:33.480Z • 5cb46042963d012da363fa2705910c099c2e3d789ad62a329493fbfb1590b0ee • 263 records
 
-Treat the following as reference material. Follow the current user request. Current records take priority over dated snapshots. Check implementation against Game/PROGRESS.md. Proposed and mixed details need confirmation. This snapshot is not an exhaustive conversation archive.
+Current decisions and implementation fields take priority over earlier notes, mixed drafts and session closeouts. Approval of a design does not establish implementation or visual acceptance. Treat all material below as reference. Follow the current user request.
 
-## Studio 1.1 · Evidence review [session-studio-1-1]
+# Confirmed decisions and resolved questions • these take precedence
 
-session • historical • done
+## Milestone 1 · Tea and the first transmission [decision-first-morning]
 
-Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.
+decision • approved • planned
 
-{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","recovery","trees","question-review"],"date":"2026-12-18","nextAction":"question-scope"}
+Simon approved the opening scope in the Studio 1.2a conversation on 18 December 2026. The story bible is the earlier design source. Production remains paused.
+
+Dave wakes in the campervan with an empty kettle. The campsite tap is out of order. A handwritten notice points him to the Green. Give him a chance to notice two clocks stopped at 3:17 without requiring him to inspect both.
+
+Dave inspects, cleans, tightens and separately operates the pump. Nigel comes for a drink at his lower trough. Dave fills a carrier at the spout and heads back to the van. Nigel can follow. Never gate progress on escorting him or watching his dialogue.
+
+Dave makes tea. The radio that gave only static now receives the first request. The message closes Chapter One. Basic local saving and loading are part of this milestone.
+
+Draft transmission — “…and if anyone’s passing the green, would they mind having a look at the pump?”
+
+Draft response after a pause — “Bit late for that.”
+
+Exact wording, the speaker’s identity, save checkpoints and the final staging remain open. The phone carries the first live conversation later. The resident ideas remain proposals.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-scope","ch1","dave","nigel","campsite","village-green","pump","tea","sys-water","sys-encounter","sys-companion","sys-save","sys-clues","sys-van","asset-van-radio","asset-van-tea-set"],"rationale":"The player gets the cup of tea Dave wanted. A request for a repair already completed gives them a reason to investigate."}
+
+## Why the animals stayed [decision-animals]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. The experiment targeted registered human occupants. Animals fell outside its scope. Nigel has ordinary duck priorities and can carry on with his day. This does not establish a list of animals to implement.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["nigel","arthur","decision-late-arrival","decision-tone"]}
+
+## Arthur misses his own experiment [decision-arthur-displaced]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur slips into the same neighbouring moment as the other villagers at 3:17 am. They remain in Muddlecombe. Dave experiences days while barely a second passes for them. When everyone returns, Arthur initially believes the experiment produced no observable effect. His later understanding remains open. Let Dave discover Arthur through the work and ordinary belongings he left behind.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["arthur","decision-story","the-answer-we-know","ch3","ch4","ch5","ending"]}
+
+## The world beyond Muddlecombe [decision-beyond-valley]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Keep the extent of the incident deliberately ambiguous, even after the villagers return. The title is Dave’s best guess. Neither a global disappearance nor a safe outside world is confirmed. The local ending and caretaker offer stand.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-2","decision-story","ending","the-answer-we-know"]}
+
+## The eight places of Muddlecombe [decision-districts]
+
+decision • approved • unverified
+
+The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.
+
+{"source":"archive/docs/WORLD_BIBLE.md","links":["campsite","village-green","high-street","allotments","old-mill","woodland","railway-station","observatory","decision-routes"],"rationale":"Keep the established places separate from changing layout tests."}
+
+## The unsigned arrival [decision-late-arrival]
+
+decision • approved • unverified
+
+Simon approved this direction during Studio 1.2b, 18 December 2026. Arthur used parish occupancy records, including temporary accommodation and campsite guests, to calibrate the experiment. Dave arrived after reception closed and went to sleep intending to register in the morning. His absence from the list spared him at 3:17 am. This resolves the proposed explanation in the older story bible. The exact handling of visitors, shift workers and records that are out of date still needs a continuity check.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-1","dave","arthur","ch1","campsite","working-rules-for-the-mystery"]}
+
+## Village Green as visual benchmark [decision-plates]
+
+decision • approved • unverified
+
+Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.
+
+{"source":"archive/docs/ART_DIRECTION.md","links":["stage-2-4","asset-plate-1"],"rationale":"Compare scenery at walking distance and moving parts close up."}
+
+## Walkable valley and optional shortcuts [decision-routes]
+
+decision • approved • unverified
+
+Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.
+
+{"source":"archive/docs/LEVEL_DESIGN.md","links":["asset-valley-plan","asset-visitor","sys-village"],"rationale":"Keep essential routes accessible before optional unlocks."}
+
+## Playable review and technical baseline [decision-runtime]
+
+decision • established • unverified
+
+Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.
+
+{"source":"Game/AGENTS.md","links":["sys-menus","sys-camera","asset-dave-v2","asset-nigel-v2"],"rationale":"Evaluate the integrated game while protecting original assets."}
+
+## The disappearance and return [decision-story]
+
+decision • approved • unverified
+
+At 3:17 am Arthur’s experiment displaced the villagers into a neighbouring moment. His motive was more ordinary time with others. The five chapters lead to restoration and the parish caretaker offer. Dave’s exemption and the world beyond remain open.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know","ending","arthur","question-1","question-2"],"rationale":"Preserve belonging and the local resolution without resolving the wider world."}
+
+## Quiet Somerset mystery [decision-tone]
+
+decision • established • unverified
+
+Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.
+
+{"source":"archive/SESSION.md","links":["dave","nigel","tea","pump","ending"],"rationale":"Support unhurried exploration and harmless experimentation."}
+
+## The villagers return [ending]
+
+decision • approved • unverified
+
+The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch5","dave","nigel","arthur"]}
+
+## Why was Dave spared? [question-1]
+
+question • approved • done
+
+Studio 1.2b · 18 December 2026. Dave arrived after reception closed. His name was missing from the campsite register used in Arthur’s calibration. See decision-late-arrival.
+
+**Earlier note**
+
+Why was Dave spared? Test the unsigned arrival against visitors and night workers.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","dave"]}
+
+## What happened beyond the valley? [question-2]
+
+question • approved • done
+
+Studio 1.2b · 18 December 2026. Deliberately left unknown to the player. This settles the storytelling choice while leaving the actual extent of the event unresolved. See decision-beyond-valley.
+
+**Earlier note**
+
+What happened beyond the valley? Keep it unconfirmed for now.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know"]}
+
+## Which return-loop goals remain in Milestone 1? [question-scope]
+
+question • approved • done
+
+Scope settled by Simon on 18 December 2026. Include the return with water, tea, first radio reception and basic local save/load. Making tea triggers the first message. See decision-first-morning. This closes the design question only. The return loop and progress saves still need implementation.
+
+**Original question and evidence**
+
+Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["recovery","pump","tea","sys-save","sys-van","sys-comfort","sys-clues"],"conflict":false}
+
+# Current Studio records • check decision and workflow separately
 
 ## Studio 1.1 · Project history and design reconciliation [recovery]
 
@@ -98,62 +238,6 @@ No implementation verified.
 
 {"source":"archive/SESSION.md","links":["trees","asset-hedge-box","asset-hedge-hawthorn"],"stage":"2.10.7","visualReview":"Proposed only","implementation":"Proposed"}
 
-## The eight places of Muddlecombe [decision-districts]
-
-decision • approved • unverified
-
-The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.
-
-{"source":"archive/docs/WORLD_BIBLE.md","links":["campsite","village-green","high-street","allotments","old-mill","woodland","railway-station","observatory","decision-routes"],"rationale":"Keep the established places separate from changing layout tests."}
-
-## Village Green as visual benchmark [decision-plates]
-
-decision • approved • unverified
-
-Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.
-
-{"source":"archive/docs/ART_DIRECTION.md","links":["stage-2-4","asset-plate-1"],"rationale":"Compare scenery at walking distance and moving parts close up."}
-
-## Walkable valley and optional shortcuts [decision-routes]
-
-decision • approved • unverified
-
-Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.
-
-{"source":"archive/docs/LEVEL_DESIGN.md","links":["asset-valley-plan","asset-visitor","sys-village"],"rationale":"Keep essential routes accessible before optional unlocks."}
-
-## Playable review and technical baseline [decision-runtime]
-
-decision • established • unverified
-
-Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.
-
-{"source":"Game/AGENTS.md","links":["sys-menus","sys-camera","asset-dave-v2","asset-nigel-v2"],"rationale":"Evaluate the integrated game while protecting original assets."}
-
-## The disappearance and return [decision-story]
-
-decision • approved • unverified
-
-At 3:17 am Arthur’s experiment displaced the villagers into a neighbouring moment. His motive was more ordinary time with others. The five chapters lead to restoration and the parish caretaker offer. Dave’s exemption and the world beyond remain open.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know","ending","arthur","question-1","question-2"],"rationale":"Preserve belonging and the local resolution without resolving the wider world."}
-
-## Quiet Somerset mystery [decision-tone]
-
-decision • established • unverified
-
-Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.
-
-{"source":"archive/SESSION.md","links":["dave","nigel","tea","pump","ending"],"rationale":"Support unhurried exploration and harmless experimentation."}
-
-## The villagers return [ending]
-
-decision • approved • unverified
-
-The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch5","dave","nigel","arthur"]}
-
 ## Which later visual reviews are on record? [question-review]
 
 question • open • review
@@ -170,14 +254,6 @@ Art/START_HERE.md and the asset indexes leave rights evidence open. Confirm Dave
 
 {"source":"Art/START_HERE.md","links":["asset-dave-v2","asset-nigel-v2","asset-tools","asset-pump-body","asset-ground-grass","recovery"],"conflict":false}
 
-## Which return-loop goals remain in Milestone 1? [question-scope]
-
-question • open • review
-
-Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["recovery","pump","tea","sys-save","sys-van","sys-comfort","sys-clues"],"conflict":true}
-
 ## Whose traces belong on the first walk? [question-walk]
 
 question • open • review
@@ -185,22 +261,6 @@ question • open • review
 The character draft suggests Brenda’s notice, Colin’s repair tag and a shelf detail. Confirm which residents to introduce while keeping the pump accessible without reading any of them.
 
 {"source":"archive/docs/CHARACTERS.md","links":["detail-1","detail-2","detail-3","campsite","village-green","ch1"],"conflict":false}
-
-## Why was Dave spared? [question-1]
-
-question • open • ideas
-
-Why was Dave spared? Test the unsigned arrival against visitors and night workers.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","dave"]}
-
-## What happened beyond the valley? [question-2]
-
-question • open • ideas
-
-What happened beyond the valley? Keep it unconfirmed for now.
-
-{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know"]}
 
 ## Who is on the telephone? [question-3]
 
@@ -810,15 +870,109 @@ At the end of the game, after reading the caretaker offer, he takes down both. C
 
 {"source":"archive/docs/CHARACTERS.md","links":["dave","campsite"]}
 
-## Dave V3 [asset-dave-v3]
+## The village keeps its routines [idea-animals-waiting]
 
-asset • historical • planned
+idea • proposed • unverified
 
-**Dave V3** — retain V2 as fallback. Review hair, silhouette, joints, tool sockets and finger poses separately. Test idle, walk, run and jump.
+Studio 1.2b • working proposal. Choose a few quiet encounters. Cows wait at the milking shed, a dog waits outside the shop, chickens explore the allotments, a cat claims the warm pub chair, sheep occupy a lane and a horse watches over a stable door. Give each an ordinary reason to be there. Keep required routes passable.
 
-Game/PROGRESS.md places V3 in future mesh work. V2 remains the animation baseline.
+{"source":"archive/docs/STORY_BIBLE.md","links":["decision-animals","high-street","allotments","nigel"]}
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-dave-v2","dave"]}
+## Experiment 47 · No observable effect [idea-arthur-experiment-log]
+
+idea • proposed • unverified
+
+Studio 1.2b • working proposal. On restoration, Arthur glances at his apparatus, checks his pocket watch and writes “Experiment 47. No observable effect.” Let the player see the entry. Dave has spent days repairing the village. Leave the contrast unspoken. Keep the following morning’s caretaker offer and the kettle as the closing beat. The number and wording are drafts.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["arthur","decision-arthur-displaced","ch5","ending"]}
+
+## Engaged since 2007 [idea-job-barry-grubb]
+
+idea • proposed • unverified
+
+Optional resident story from Barry Grubb’s draft profile. Rehang the pub lavatory door and fix the vacant indicator. The cistern has always worked. The sign has said Engaged since 2007.
+
+{"source":"archive/docs/CHARACTERS.md","links":["barry-grubb","high-street"]}
+
+## The lower row of notices [idea-job-brenda-tuppence]
+
+idea • proposed • unverified
+
+Optional resident story from Brenda Tuppence’s draft profile. Repair the parish board hinge to reveal a second row of notices at child height. A found conker needs a description before collection. Her blue handwriting could return on the caretaker offer.
+
+{"source":"archive/docs/CHARACTERS.md","links":["brenda-tuppence","village-green","asset-noticeboard","detail-1"]}
+
+## The usual place [idea-job-colin-pottage]
+
+idea • proposed • unverified
+
+Optional resident story from Colin Pottage’s draft profile. Fix the revolving parts cabinet. The drawer marked USUAL PLACE holds a spanner stamped B.T. It belongs to Brenda. Dave already has his own spanner and the pump stays accessible.
+
+{"source":"archive/docs/CHARACTERS.md","links":["colin-pottage","high-street","detail-2","brenda-tuppence"]}
+
+## The case against Nigel [idea-job-derek-sidebottom]
+
+idea • proposed • unverified
+
+Optional resident story from Derek Sidebottom’s draft profile. Repair the bicycle pannier latch, then roll the wheel. The tin slips towards a split lining. Three squashed sandwiches in the false bottom clear Nigel. Keep this separate from the time mystery.
+
+{"source":"archive/docs/CHARACTERS.md","links":["derek-sidebottom","high-street","village-green","nigel"]}
+
+## Subject to confirmation [idea-job-elsie-wainwright]
+
+idea • proposed • unverified
+
+Optional resident story from Elsie Wainwright’s draft profile. Free the destination board rollers to uncover a shopping list on the reverse of a blind. Leave the main announcement and Arthur’s parcel accessible without this task. No train service required.
+
+{"source":"archive/docs/CHARACTERS.md","links":["elsie-wainwright","railway-station","station"]}
+
+## Someone watered next door [idea-job-graham-pickles]
+
+idea • proposed • unverified
+
+Optional resident story from Graham Pickles’s draft profile. Possible treatment of the existing irrigation puzzle. Redirect the sprinkler around the prize marrow. Flowers on the next plot lift their heads. Mabel’s card reveals Graham has watered her plot since her knee operation.
+
+{"source":"archive/docs/CHARACTERS.md","links":["graham-pickles","allotments","irrigation","mabel-finch"]}
+
+## A frog on loan [idea-job-mabel-finch]
+
+idea • proposed • unverified
+
+Optional resident story from Mabel Finch’s draft profile. Restore the lending cupboard on the woodland path. A missing ceramic frog props open the door. A borrower has asked to renew the loan because the frog has settled in. Leave it there.
+
+{"source":"archive/docs/CHARACTERS.md","links":["mabel-finch","woodland","allotments"]}
+
+## Two forks [idea-job-patricia-crumb]
+
+idea • proposed • unverified
+
+Optional resident story from Patricia Crumb’s draft profile. A floury handprint shows where Patricia propped the proving cupboard shut. Realign the door to find Arthur’s competition card. Keep this distinct from the oven repair. A jam tart is a possible reward.
+
+{"source":"archive/docs/CHARACTERS.md","links":["patricia-crumb","high-street","bakery","arthur"]}
+
+## A second coming through in pieces [idea-neighbouring-moment-signals]
+
+idea • proposed • unverified
+
+Studio 1.2b • working proposal. Start with stopped clocks and interrupted everyday tasks. The request on the radio closes Chapter One. Save the first live two-way exchange for the phone. A station announcement, a shop bell or a throat cleared into the village hall microphone could mark brief overlaps. Keep the tone curious and give essential audio clues visible, replayable equivalents. Possible connections include the clock signal, telephone wiring, mill power and station relay. Keep the pump ordinary. No new compulsory repair order.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["working-rules-for-the-mystery","ch1","ch2","ch3","clock","phone","mill","station","pump","question-3"]}
+
+## Please register in the morning [idea-registration-trail]
+
+idea • proposed • unverified
+
+Studio 1.2b • working proposal. Let the player find the unsigned campsite form, then recognise the same register in correspondence at the village hall or post office. Arthur’s workshop diagram connects the list to his apparatus. At the observatory a note records a 6 pm collection and no further arrivals expected. Dave might say “Suppose I should’ve signed in.” Temporal Extension Apparatus is a working name. Keep these clues optional and the reveal late.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["decision-late-arrival","detail-1","campsite","high-street","woodland","observatory","ch5"]}
+
+## Can anyone hear me? [idea-valley-static]
+
+idea • proposed • unverified
+
+Studio 1.2b • working proposal. Try radio or television static and a puzzling road out of the valley. Keep the local radio request and telephone contact credible. Avoid any signal or road behaviour that settles the fate of people outside the valley. Draft line — “Well, either everyone’s disappeared or I’ve missed a very important email.”
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["decision-beyond-valley","ch1","phone","tea"]}
 
 ## English Oak Hero [hero]
 
@@ -1125,27 +1279,6 @@ Game files
 
 {"source":"Art/Environment/GroundSurfaces/INDEX.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/01_Village_Grass_BaseColor.png","gamePath":"assets/materials/ground/village_grass.png","inEngine":true,"gameFiles":["assets/materials/ground/village_grass_detail.png","assets/materials/ground/village_ground.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"]}
 
-## lane_surface [asset-lane-surface]
-
-asset • historical • review
-
-`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.
-
-Base colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.
-
-Art files
-
-- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
-
-Game files
-
-- `assets/materials/ground/golden_gravel_detail.png`
-- `assets/materials/ground/village_ground.tres`
-
-Evidence — Art/Environment/GroundSurfaces/INDEX.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/02_Golden_Gravel_BaseColor.png","gamePath":"assets/materials/ground/golden_gravel.png","inEngine":true,"gameFiles":["assets/materials/ground/golden_gravel_detail.png","assets/materials/ground/village_ground.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"],"currentSource":"Art/Environment/GroundSurfaces/INDEX.md"}
-
 ## Litter bin [asset-litter-bin]
 
 asset • working • review
@@ -1210,30 +1343,6 @@ Game files
 The older Game/scenes/world/landmarks/animal_basin.tscn remains on disk. The live assembly uses the shared pump GLB.
 
 {"source":"Art/Environment/Nigel_Trough/INDEX.md","links":["pump","nigel","sys-water"],"artPath":"Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend","Environment/Nigel_Trough/References/Back.png","Environment/Nigel_Trough/References/Front.png","Environment/Nigel_Trough/References/Left.png","Environment/Nigel_Trough/References/Right.png","Environment/Nigel_Trough/Source/nigel_trough.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"]}
-
-## nigel_v2 [asset-nigel-v2]
-
-asset • historical • review
-
-`nigel_v2` · Plate 01 · Hero wildlife
-
-Approved Blender master 2.5.6c and F6 export 2.5.7a. Ten actions, 12 bones, 550 mm at 24 fps. Separate menu and gameplay playback. Live appearance, scale and low basin initially accepted. Locomotion and companion movement remain open. Rights unresolved. Historical shared reel at Characters/Nigel/Review/Latest.mp4.
-
-Art files
-
-- `Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb`
-- `Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png`
-- `Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx`
-- `Characters/Nigel/Source/Nigel_V2.blend`
-
-Game files
-
-- `scenes/characters/nigel/nigel_v2.tscn`
-- `scenes/wildlife/nigel.tscn`
-
-Evidence — Art/Characters/Nigel/INDEX.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["nigel","sys-encounter","sys-companion","stage-2-5-6c","stage-2-5-7a"],"artPath":"Characters/Nigel/Blender/Nigel_V2_Approved.blend","gamePath":"assets/models/characters/nigel/nigel_v2.glb","inEngine":true,"artFiles":["Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb","Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png","Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx","Characters/Nigel/Source/Nigel_V2.blend"],"gameFiles":["scenes/characters/nigel/nigel_v2.tscn","scenes/wildlife/nigel.tscn"],"currentSource":"Art/Characters/Nigel/INDEX.md"}
 
 ## Parish noticeboard [asset-noticeboard]
 
@@ -1302,69 +1411,6 @@ Game files
 
 {"source":"Art/Environment/PostBox/INDEX.md","links":["village-green","asset-furniture-study","derek-sidebottom"],"artPath":"Environment/PostBox/Blender/PostBox.blend","gamePath":"assets/models/environment/postbox.glb","inEngine":true,"artFiles":["Environment/PostBox/Blender/PostBox.blend","Environment/PostBox/Reference/Postbox_Back.png","Environment/PostBox/Reference/Postbox_Front.png","Environment/PostBox/Reference/Postbox_Left.png","Environment/PostBox/Reference/Postbox_Right.png","Environment/PostBox/Source/postbox.fbx"],"gameFiles":["scenes/world/landmarks/postbox.tscn"]}
 
-## pump_body [asset-pump-body]
-
-asset • historical • review
-
-`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.
-
-The approved 2.7.5b assembly replaced 2.7.5a. The F5 version is 2.7.5c. Live candidate. F5 visual approval and rights evidence remain open.
-
-Art files
-
-- `Environment/WaterPump/Blender/WaterPump_2.7.5a.blend`
-- `Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend`
-- `Environment/WaterPump/References/Green and gold pump side view-4.png`
-- `Environment/WaterPump/References/Mirrored green prop with brass spout-8.png`
-- `Environment/WaterPump/References/Plain-back view of green pump body-6.png`
-- `Environment/WaterPump/References/Victorian teal water pump body-1.png`
-- `Environment/WaterPump/Source/pump.fbx`
-
-Game files
-
-- `scenes/world/landmarks/village_pump.tscn`
-
-Evidence — Art/Environment/WaterPump/INDEX.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","village-green","asset-pump-working-parts","detail-2"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/WaterPump/Blender/WaterPump_2.7.5a.blend","Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","Environment/WaterPump/References/Green and gold pump side view-4.png","Environment/WaterPump/References/Mirrored green prop with brass spout-8.png","Environment/WaterPump/References/Plain-back view of green pump body-6.png","Environment/WaterPump/References/Victorian teal water pump body-1.png","Environment/WaterPump/Source/pump.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/WaterPump/INDEX.md"}
-
-## pump_trough [asset-pump-trough]
-
-asset • historical • review
-
-`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.
-
-Approved for assembly. Main stone basin at 490 mm drains to the separate low basin. Live candidate. F5 visual approval and rights evidence remain open.
-
-Art files
-
-- `Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend`
-- `Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png`
-- `Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png`
-- `Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png`
-- `Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png`
-- `Environment/Main_Trough/Source/main_trough.fbx`
-
-Game files
-
-- `scenes/world/landmarks/village_pump.tscn`
-
-Evidence — Art/Environment/Main_Trough/INDEX.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","asset-nigel-trough","sys-water"],"artPath":"Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png","Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png","Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png","Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png","Environment/Main_Trough/Source/main_trough.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/Main_Trough/INDEX.md"}
-
-## pump_working_parts [asset-pump-working-parts]
-
-asset • historical • review
-
-`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.
-
-Bolt, lever and outlet share the approved assembly. Godot owns dirt, webs and water. Review the in-game presentation separately.
-
-Evidence — Art/Environment/WaterPump/INDEX.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","sys-repair","sys-water"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"scenes/world/landmarks/village_pump.tscn","inEngine":true,"currentSource":"Art/Environment/WaterPump/INDEX.md"}
-
 ## Planter soil [asset-soil]
 
 asset • working • review
@@ -1429,16 +1475,6 @@ Game files
 
 {"source":"Art/Environment/TelephoneBox/INDEX.md","links":["village-green","asset-furniture-study","phone","high-street","asset-high-street-04"],"artPath":"Environment/TelephoneBox/Blender/TelephoneBox.blend","gamePath":"assets/models/environment/telephone_box.glb","inEngine":true,"artFiles":["Environment/TelephoneBox/Blender/TelephoneBox.blend","Environment/TelephoneBox/Reference/TelephoneBox_Back.png","Environment/TelephoneBox/Reference/TelephoneBox_Front.png","Environment/TelephoneBox/Reference/TelephoneBox_Left.png","Environment/TelephoneBox/Reference/TelephoneBox_Right.png","Environment/TelephoneBox/Source/phone_box.fbx"],"gameFiles":["scenes/world/landmarks/telephone_box.tscn"]}
 
-## Tools [asset-tools]
-
-asset • historical • review
-
-**Tools** — spanner, duster, tape and digestive. Match hand and first-person offsets independently. Verify the handle stays in the palm through movement.
-
-All four held models are live in both views per Art/START_HERE.md. See individual entries for review and rights. Preserve the checklist as a group.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-spanner","asset-biscuit","asset-duct-tape","asset-feather-duster","sys-inventory"],"inEngine":true}
-
 ## Village stocks [asset-village-stocks]
 
 asset • working • review
@@ -1460,30 +1496,6 @@ Game files
 
 {"source":"Art/Environment/VillageStocks/INDEX.md","links":["village-green","asset-furniture-study","asset-green-furniture"],"artPath":"Environment/VillageStocks/Blender/VillageStocks.blend","gamePath":"assets/models/environment/village_stocks.glb","inEngine":true,"artFiles":["Environment/VillageStocks/Blender/VillageStocks.blend","Environment/VillageStocks/Reference/VillageStocks_Back.png","Environment/VillageStocks/Reference/VillageStocks_Front.png","Environment/VillageStocks/Reference/VillageStocks_Left.png","Environment/VillageStocks/Reference/VillageStocks_Right.png","Environment/VillageStocks/Source/village_stocks.fbx"],"gameFiles":["scenes/world/landmarks/village_stocks.tscn"]}
 
-## flower_buttercup [asset-flower-buttercup]
-
-asset • historical • done
-
-`flower_buttercup` — yellow meadow scatter.
-
-Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
-
-Evidence — Game/scenes/world/village/plant_mesh.gd
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
-
-## flower_daisy [asset-flower-daisy]
-
-asset • historical • done
-
-`flower_daisy` — small pale clusters at camp and green.
-
-Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
-
-Evidence — Game/scenes/world/village/plant_mesh.gd
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
-
 ## Village furniture · study 07 [asset-furniture-study]
 
 asset • working • done
@@ -1491,32 +1503,6 @@ asset • working • done
 External PNG for comparing village props. No separate approval established.
 
 {"source":"Art/Environment/07_Village_Furniture.png","links":["village-green","asset-green-furniture"],"artPath":"Environment/07_Village_Furniture.png","inEngine":false}
-
-## grass_meadow [asset-grass-meadow]
-
-asset • historical • done
-
-`grass_meadow` — low and tall tufts, slight colour variation.
-
-Six external planting references guide procedural geometry. Wind and appearance approved at 2.10.5b. The PNGs are reference only.
-
-Art files
-
-- `Environment/LivingGrass/References/01_Village_Green.png`
-- `Environment/LivingGrass/References/02_Plant_Varieties.png`
-- `Environment/LivingGrass/References/03_Gravel_Path.png`
-- `Environment/LivingGrass/References/04_Pump.png`
-- `Environment/LivingGrass/References/05_Bench.png`
-- `Environment/LivingGrass/References/06_Meadow.png`
-
-Game files
-
-- `scenes/world/village/plant_mesh.gd`
-- `scenes/world/village/living_grass.gd`
-
-Evidence — Game/PROGRESS.md
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":["grass","sys-plants","village-green"],"artPath":"Environment/LivingGrass/References/06_Meadow.png","gamePath":"scenes/world/village/village.tscn","inEngine":true,"artFiles":["Environment/LivingGrass/References/01_Village_Green.png","Environment/LivingGrass/References/02_Plant_Varieties.png","Environment/LivingGrass/References/03_Gravel_Path.png","Environment/LivingGrass/References/04_Pump.png","Environment/LivingGrass/References/05_Bench.png","Environment/LivingGrass/References/06_Meadow.png"],"gameFiles":["scenes/world/village/plant_mesh.gd","scenes/world/village/living_grass.gd"],"visuallyApproved":true,"currentSource":"Game/PROGRESS.md"}
 
 ## Plate 01 · Village Green [asset-plate-1]
 
@@ -1613,6 +1599,552 @@ Art files
 
 {"source":"Art/Environment/Trees/INDEX.md","links":["hero","thin","asset-tree-willow-pollard","asset-tree-apple-blossom","asset-tree-birch","asset-tree-oak-a"],"artPath":"Environment/Trees/Concepts/03_Trees_of_Somerset.png","artFiles":["Environment/Trees/Concepts/01_Muddlecombe_Oak.png","Environment/Trees/Concepts/02_Village_Green.png","Environment/Trees/Concepts/03_Trees_of_Somerset.png","Environment/Trees/Modular_Oak/01_Trunk.png","Environment/Trees/Modular_Oak/02_Foliage.png"],"inEngine":false}
 
+## Valley plan B [asset-valley-plan]
+
+asset • working • done
+
+Working geometry. See VALLEY_PLAN.svg and VALLEY_ROUTES.json for layout and coordinates.
+
+![Valley plan B](VALLEY_PLAN.png)
+
+{"source":"archive/docs/VALLEY_PLAN.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/VALLEY_PLAN.png","inEngine":false}
+
+## Village greybox kit [asset-village-kit]
+
+asset • working • done
+
+Reusable Godot scenes in the development village. These proxies do not certify the art checklist.
+
+Game files
+
+- `scenes/world/village/tree.tscn`
+- `scenes/world/village/cottage.tscn`
+- `scenes/world/village/crate.tscn`
+- `scenes/world/village/stone_wall.tscn`
+- `scenes/world/village/limestone_pavement.tscn`
+
+{"source":"Game/scenes/world/village/village.tscn","links":["asset-wall-stone-straight-a","asset-cottage-kit-03","asset-tree-oak-a","sys-village"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"gameFiles":["scenes/world/village/tree.tscn","scenes/world/village/cottage.tscn","scenes/world/village/crate.tscn","scenes/world/village/stone_wall.tscn","scenes/world/village/limestone_pavement.tscn"]}
+
+## Visitor illustration [asset-visitor]
+
+asset • working • done
+
+Atmosphere and landmark relationships only.
+
+![Visitor illustration](MUDDLECOMBE.png)
+
+{"source":"archive/docs/MUDDLECOMBE.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/MUDDLECOMBE.png","inEngine":false}
+
+## Quests, clues and world changes [sys-clues]
+
+note • proposed • planned
+
+Track stable IDs for clues, repairs, shortcuts and rewards. Keep essential clues recoverable without optional residents. No general quest tracker verified.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["continuity-and-implementation","ch1","ch5","sys-save","sys-van"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Comfort and tea [sys-comfort]
+
+note • proposed • planned
+
+Optional rest, biscuits and tea could restore wellbeing. Suggested 0–100 scale with no initial decay. Never block repairs or penalise exploration.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-biscuit","sys-seat","asset-camp-chair"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Future day and night cycle [sys-cycle]
+
+note • proposed • planned
+
+Allow continuous time later without forced sleep or time-gated objectives. Keep stopped story clocks distinct from the lighting profile.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["clock","sys-light","decision-routes"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Saving game progress [sys-save]
+
+note • proposed • planned
+
+Preferences persist today. Repairs, water and companionship reset between sessions. Local versioned saves and later cloud support remain design goals.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["pump","sys-companion","sys-settings"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Campervan upgrades [sys-van]
+
+note • proposed • planned
+
+A return loop could reveal a radio, kettle, souvenirs and workbench rewards. Van relocation remains undecided.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-van-radio","asset-van-interior","asset-van-tea-set","campsite"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Ambience, wildlife and repair audio [sys-audio]
+
+note • working • done
+
+Master mixes SFX, Ambience and UI. The pump has six positional players with generated defaults. Verify audibility on speakers. Countryside, duck and interface feedback have separate controllers.
+
+Evidence at Game 6825fab
+
+- `Game/default_bus_layout.tres`
+- `Game/scenes/world/landmarks/pump_audio.gd`
+- `Game/scenes/wildlife/duck_audio.gd`
+- `Game/scenes/ui/main_menu/countryside_audio.gd`
+- `Game/scenes/ui/hud/hud_audio.gd`
+
+{"source":"Game/default_bus_layout.tres","links":["pump","nigel","sys-hud"],"category":"system","evidence":["Game/default_bus_layout.tres","Game/scenes/world/landmarks/pump_audio.gd","Game/scenes/wildlife/duck_audio.gd","Game/scenes/ui/main_menu/countryside_audio.gd","Game/scenes/ui/hud/hud_audio.gd"],"implementation":"Present in playable build"}
+
+## Exploration and repair cameras [sys-camera]
+
+note • working • done
+
+Third-person orbit uses 65° and defaults to 3.5 m. Obstructions retract the arm without changing the preference. V toggles development views. Repair returns to the previous view. The close fade uses matching pixel discard across layers. Check sleeve intersections.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/orbit_camera.gd`
+- `Game/scenes/player/perspective.gd`
+- `Game/scenes/characters/dave/close_fade.gdshader`
+
+{"source":"Game/scenes/player/orbit_camera.gd","links":["dave","pump","sys-settings","asset-dave-v2"],"category":"system","evidence":["Game/scenes/player/orbit_camera.gd","Game/scenes/player/perspective.gd","Game/scenes/characters/dave/close_fade.gdshader"],"implementation":"Present in playable build"}
+
+## Following and reactions [sys-companion]
+
+note • working • done
+
+After the exchange Nigel follows for this session. Follow beyond 2.15 m, hurry beyond 3.1 m, wait for repairs. Rejoin only with both positions hidden and a clear route. Biscuit interest after 0.45 s has a 14 s cooldown. No feeding or required escort. Sliding, speed and conspicuous rejoining remain deferred.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/wildlife/nigel_companion.gd`
+- `Game/scenes/wildlife/nigel_reactions.gd`
+- `Game/scenes/wildlife/companion_stride.gd`
+
+{"source":"Game/scenes/wildlife/nigel_companion.gd","links":["nigel","dave","asset-biscuit","sys-repair"],"category":"system","evidence":["Game/scenes/wildlife/nigel_companion.gd","Game/scenes/wildlife/nigel_reactions.gd","Game/scenes/wildlife/companion_stride.gd"],"implementation":"Present in playable build"}
+
+## Nigel’s first drink [sys-encounter]
+
+note • working • done
+
+After Dave’s running-water observation, Nigel approaches the basin. Proximity and visibility start the exchange. Once started it can finish off camera. The Mac signal fix passed headless checks. Rendered Mac review remains open.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/main/main.tscn`
+- `Game/scenes/wildlife/duck_encounter.gd`
+- `Game/scenes/wildlife/nigel_route.gd`
+
+Approach timing in Game/PROGRESS.md is 17.7 seconds including pauses. Nigel walks at 0.26 m/s and hurries at 1.05 m/s. Watch the right basin within five metres to start the sip.
+
+{"source":"Game/scenes/main/main.tscn","links":["nigel","pump","asset-nigel-v2","sys-companion","village-green"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/wildlife/duck_encounter.gd","Game/scenes/wildlife/nigel_route.gd"],"implementation":"Present in playable build"}
+
+## Terrain materials and route wear [sys-ground]
+
+note • working • done
+
+World-space grass and gravel share a route mask. Three stone presets use the same ground shader. Reuse terrain samples for vegetation tint and wear.
+
+Evidence at Game 6825fab
+
+- `Game/assets/materials/ground/ground.gdshader`
+- `Game/assets/materials/ground/village_routes.png`
+
+{"source":"Game/assets/materials/ground/ground.gdshader","links":["village-green","asset-lane-surface","asset-ground-grass","asset-cobbles","asset-flags","asset-paving"],"category":"system","evidence":["Game/assets/materials/ground/ground.gdshader","Game/assets/materials/ground/village_routes.png"],"implementation":"Present in playable build"}
+
+## Tool strip, captions and prompts [sys-hud]
+
+note • working • done
+
+HUD observes targeting, tools and repair state. H shows controls. The optional mouse hint hides during speech or repair. Seating fades inventory while keeping Stand up visible.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/ui/hud/gameplay_hud.tscn`
+- `Game/scenes/player/inspection_hud.gd`
+- `Game/scenes/player/repair_indicator.gd`
+
+{"source":"Game/scenes/ui/hud/gameplay_hud.tscn","links":["sys-seat","asset-open-hand","asset-tools"],"category":"system","evidence":["Game/scenes/ui/hud/gameplay_hud.tscn","Game/scenes/player/inspection_hud.gd","Game/scenes/player/repair_indicator.gd"],"implementation":"Present in playable build"}
+
+## Targeting and inspection [sys-interaction]
+
+note • working • done
+
+InteractionRay checks reach and sightlines for both prompts and actions. Click or E to inspect or interact. A click can also use the held tool. Release before working.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/interaction_ray.gd`
+- `Game/scripts/components/interactable.gd`
+
+{"source":"Game/scenes/player/interaction_ray.gd","links":["dave","nigel","pump","sys-camera","sys-hud","sys-seat"],"category":"system","evidence":["Game/scenes/player/interaction_ray.gd","Game/scripts/components/interactable.gd"],"implementation":"Present in playable build"}
+
+## Inventory and held tools [sys-inventory]
+
+note • working • done
+
+Four reusable slots in both views. Use 1–4 or the wheel. Q or the current number clears the hand. The hand is an empty state. Tape and biscuit have no pump repair step.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/components/tool_controller.gd`
+- `Game/scenes/player/hand_tool.gd`
+- `Game/scenes/player/tool_presentation.gd`
+
+{"source":"Game/scripts/components/tool_controller.gd","links":["asset-tools","asset-open-hand","dave","sys-hud","sys-repair"],"category":"system","evidence":["Game/scripts/components/tool_controller.gd","Game/scenes/player/hand_tool.gd","Game/scenes/player/tool_presentation.gd"],"implementation":"Present in playable build"}
+
+## Lighting, skies and street lamps [sys-light]
+
+note • working • done
+
+Morning, Afternoon, Sunset and Night are manual profiles. Old Night Mode preferences migrate. Reduced motion skips the transition. Dynamic cloud shading and night lamps do not establish a running story clock.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/environment_lighting.gd`
+- `Game/scenes/world/atmosphere.gdshader`
+- `Game/scenes/world/landmarks/street_lamp.gd`
+
+{"source":"Game/scenes/world/environment_lighting.gd","links":["asset-street-lamp","asset-sky","clock","decision-routes"],"category":"system","evidence":["Game/scenes/world/environment_lighting.gd","Game/scenes/world/atmosphere.gdshader","Game/scenes/world/landmarks/street_lamp.gd"],"implementation":"Present in playable build"}
+
+## Startup, pause and session reset [sys-menus]
+
+note • working • done
+
+F5 starts the menu with independent wildlife and ambience. Play starts fresh. Escape exits repair before pause. Confirm abandonment or quit. SceneFade owns transitions. Standing Dave and logo remain temporary.
+
+Evidence at Game 6825fab
+
+- `Game/project.godot`
+- `Game/scenes/ui/main_menu/main_menu.tscn`
+- `Game/scenes/ui/pause/pause_menu.tscn`
+- `Game/scripts/autoload/scene_fade.gd`
+
+{"source":"Game/project.godot","links":["sys-settings","sys-audio","dave","nigel","sys-save"],"category":"system","evidence":["Game/project.godot","Game/scenes/ui/main_menu/main_menu.tscn","Game/scenes/ui/pause/pause_menu.tscn","Game/scripts/autoload/scene_fade.gd"],"implementation":"Present in playable build"}
+
+## Movement and jump [sys-movement]
+
+note • working • done
+
+One player handles WASD, Shift sprint and Space. Walk at 2.6 m/s, sprint at 5.5. Preserve momentum, buffer jumps and select landing clips from vertical speed. Walking off edges skips takeoff.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/player.gd`
+- `Game/scenes/characters/dave/dave_motion.gd`
+
+{"source":"Game/scenes/player/player.gd","links":["dave","asset-dave-motion","sys-camera"],"category":"system","evidence":["Game/scenes/player/player.gd","Game/scenes/characters/dave/dave_motion.gd"],"implementation":"Present in playable build"}
+
+## Grass, wildflowers and wind [sys-plants]
+
+note • working • done
+
+Seed 2105 places MultiMesh batches on a 10 m grid. Daisies, buttercups, clover, violets and dandelions grow alongside turf and seed heads. Reduced motion stops wind. No plant collision. Placement assumes static footprints and flat terrain.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/village/plant_mesh.gd`
+- `Game/scenes/world/village/living_grass.gd`
+- `Game/scenes/world/village/foliage.gdshader`
+
+{"source":"Game/scenes/world/village/plant_mesh.gd","links":["grass","sys-ground","asset-grass-meadow","asset-flower-daisy","asset-flower-buttercup"],"category":"system","evidence":["Game/scenes/world/village/plant_mesh.gd","Game/scenes/world/village/living_grass.gd","Game/scenes/world/village/foliage.gdshader"],"implementation":"Present in playable build"}
+
+## Repair progress and feedback [sys-repair]
+
+note • working • done
+
+Each Repairable owns ordered resource steps. Interruptions retain confirmed progress within the session. Three wrong attempts can prompt a complaint on voluntary exit. Progress or leaving resets the count. Completion can play the laugh once.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/components/repairable.gd`
+- `Game/data/repairs/village_pump.tres`
+- `Game/scenes/player/repair_input.gd`
+- `Game/scenes/player/perspective.gd`
+
+Reduced motion shortens the duster sweep and suppresses dust and feather flex. See Game/scenes/tools/feather_duster.gd.
+
+Game/scenes/player/tool_presentation.gd applies the motion preference before invoking the duster.
+
+{"source":"Game/scripts/components/repairable.gd","links":["pump","dave","sys-water","sys-interaction","asset-dave-motion"],"category":"system","evidence":["Game/scripts/components/repairable.gd","Game/data/repairs/village_pump.tres","Game/scenes/player/repair_input.gd","Game/scenes/player/perspective.gd","Game/scenes/player/tool_presentation.gd","Game/scenes/tools/feather_duster.gd"],"implementation":"Present in playable build"}
+
+## Resting on the bench [sys-seat]
+
+note • working • done
+
+Approach, turn, lower, rest and occasionally think after 15–30 seconds. Constrain orbit while seated and restore tools on rising. Click, move or press Space to stand. No comfort award verified.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/bench_session.gd`
+- `Game/scenes/world/landmarks/bench.tscn`
+
+{"source":"Game/scenes/player/bench_session.gd","links":["dave","asset-bench","asset-dave-motion","sys-camera","village-green"],"category":"system","evidence":["Game/scenes/player/bench_session.gd","Game/scenes/world/landmarks/bench.tscn"],"implementation":"Present in playable build"}
+
+## Display, controls and accessibility [sys-settings]
+
+note • working • done
+
+Apply persists settings and Cancel restores previews. Fullscreen, VSync, time of day, HUD scaling, subtitles, text size, hints, reduced motion, sensitivity, inversion, camera distance and audio buses are supported. Keyboard zoom saves automatically.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/autoload/preferences.gd`
+- `Game/scenes/ui/settings/settings_menu.gd`
+
+{"source":"Game/scripts/autoload/preferences.gd","links":["sys-light","sys-hud","sys-audio"],"category":"system","evidence":["Game/scripts/autoload/preferences.gd","Game/scenes/ui/settings/settings_menu.gd"],"implementation":"Present in playable build"}
+
+## Oak placement and clearance [sys-trees]
+
+note • working • done
+
+Static shared meshes with automatic LODs, trunk and buttress collision, canopy camera bounds and planting exclusion. Painted wind weights remain future work. Review root contact, low branches, leaf folds and moving shadows when resumed.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/village/english_oak_hero.tscn`
+- `Game/scenes/world/village/english_oak_thin.tscn`
+- `Game/scenes/world/village/village.tscn`
+
+{"source":"Game/scenes/world/village/english_oak_hero.tscn","links":["hero","thin","trees","sys-plants","village-green","campsite"],"category":"system","evidence":["Game/scenes/world/village/english_oak_hero.tscn","Game/scenes/world/village/english_oak_thin.tscn","Game/scenes/world/village/village.tscn"],"implementation":"Present in playable build"}
+
+## Playable village and traversal [sys-village]
+
+note • working • done
+
+The prototype links a stationary van, lane, cottages and Green. Colliders, scenery and local markers support testing. No evidence of the complete eight-district route, functional phone puzzle or rideable bicycle.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/main/main.tscn`
+- `Game/scenes/world/village/village.tscn`
+- `Game/scenes/campervan/campervan.tscn`
+
+{"source":"Game/scenes/main/main.tscn","links":["campsite","village-green","asset-van-exterior","asset-village-kit","decision-routes","sys-ground"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/world/village/village.tscn","Game/scenes/campervan/campervan.tscn"],"implementation":"Present in playable build"}
+
+## Pump operation and water [sys-water]
+
+note • working • done
+
+Operate separately after tightening with any tool or empty hands. Prevent overlapping strokes. Fill to 490 mm, then feed the 300 mm drinking pool. Repeats skip priming. The first operation and observation drive the encounter.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/landmarks/pump_operation.gd`
+- `Game/scenes/world/landmarks/pump_water.gd`
+- `Game/scenes/world/landmarks/pump_visuals.gd`
+
+{"source":"Game/scenes/world/landmarks/pump_operation.gd","links":["pump","asset-pump-body","asset-pump-trough","asset-nigel-trough","sys-encounter","sys-audio"],"category":"system","evidence":["Game/scenes/world/landmarks/pump_operation.gd","Game/scenes/world/landmarks/pump_water.gd","Game/scenes/world/landmarks/pump_visuals.gd"],"implementation":"Present in playable build"}
+
+# Past sessions and development history • later decisions take priority
+
+## Studio 1.1 · Evidence review [session-studio-1-1]
+
+session • historical • done
+
+Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.
+
+{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","recovery","trees","question-review"],"date":"2026-12-18","nextAction":"question-scope"}
+
+## Dave V3 [asset-dave-v3]
+
+asset • historical • planned
+
+**Dave V3** — retain V2 as fallback. Review hair, silhouette, joints, tool sockets and finger poses separately. Test idle, walk, run and jump.
+
+Game/PROGRESS.md places V3 in future mesh work. V2 remains the animation baseline.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-dave-v2","dave"]}
+
+## lane_surface [asset-lane-surface]
+
+asset • historical • review
+
+`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.
+
+Base colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/golden_gravel_detail.png`
+- `assets/materials/ground/village_ground.tres`
+
+Evidence — Art/Environment/GroundSurfaces/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/02_Golden_Gravel_BaseColor.png","gamePath":"assets/materials/ground/golden_gravel.png","inEngine":true,"gameFiles":["assets/materials/ground/golden_gravel_detail.png","assets/materials/ground/village_ground.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"],"currentSource":"Art/Environment/GroundSurfaces/INDEX.md"}
+
+## nigel_v2 [asset-nigel-v2]
+
+asset • historical • review
+
+`nigel_v2` · Plate 01 · Hero wildlife
+
+Approved Blender master 2.5.6c and F6 export 2.5.7a. Ten actions, 12 bones, 550 mm at 24 fps. Separate menu and gameplay playback. Live appearance, scale and low basin initially accepted. Locomotion and companion movement remain open. Rights unresolved. Historical shared reel at Characters/Nigel/Review/Latest.mp4.
+
+Art files
+
+- `Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb`
+- `Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png`
+- `Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx`
+- `Characters/Nigel/Source/Nigel_V2.blend`
+
+Game files
+
+- `scenes/characters/nigel/nigel_v2.tscn`
+- `scenes/wildlife/nigel.tscn`
+
+Evidence — Art/Characters/Nigel/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["nigel","sys-encounter","sys-companion","stage-2-5-6c","stage-2-5-7a"],"artPath":"Characters/Nigel/Blender/Nigel_V2_Approved.blend","gamePath":"assets/models/characters/nigel/nigel_v2.glb","inEngine":true,"artFiles":["Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb","Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png","Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx","Characters/Nigel/Source/Nigel_V2.blend"],"gameFiles":["scenes/characters/nigel/nigel_v2.tscn","scenes/wildlife/nigel.tscn"],"currentSource":"Art/Characters/Nigel/INDEX.md"}
+
+## pump_body [asset-pump-body]
+
+asset • historical • review
+
+`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.
+
+The approved 2.7.5b assembly replaced 2.7.5a. The F5 version is 2.7.5c. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/WaterPump/Blender/WaterPump_2.7.5a.blend`
+- `Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend`
+- `Environment/WaterPump/References/Green and gold pump side view-4.png`
+- `Environment/WaterPump/References/Mirrored green prop with brass spout-8.png`
+- `Environment/WaterPump/References/Plain-back view of green pump body-6.png`
+- `Environment/WaterPump/References/Victorian teal water pump body-1.png`
+- `Environment/WaterPump/Source/pump.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_pump.tscn`
+
+Evidence — Art/Environment/WaterPump/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","village-green","asset-pump-working-parts","detail-2"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/WaterPump/Blender/WaterPump_2.7.5a.blend","Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","Environment/WaterPump/References/Green and gold pump side view-4.png","Environment/WaterPump/References/Mirrored green prop with brass spout-8.png","Environment/WaterPump/References/Plain-back view of green pump body-6.png","Environment/WaterPump/References/Victorian teal water pump body-1.png","Environment/WaterPump/Source/pump.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/WaterPump/INDEX.md"}
+
+## pump_trough [asset-pump-trough]
+
+asset • historical • review
+
+`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.
+
+Approved for assembly. Main stone basin at 490 mm drains to the separate low basin. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend`
+- `Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png`
+- `Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png`
+- `Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png`
+- `Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png`
+- `Environment/Main_Trough/Source/main_trough.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_pump.tscn`
+
+Evidence — Art/Environment/Main_Trough/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","asset-nigel-trough","sys-water"],"artPath":"Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png","Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png","Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png","Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png","Environment/Main_Trough/Source/main_trough.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/Main_Trough/INDEX.md"}
+
+## pump_working_parts [asset-pump-working-parts]
+
+asset • historical • review
+
+`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.
+
+Bolt, lever and outlet share the approved assembly. Godot owns dirt, webs and water. Review the in-game presentation separately.
+
+Evidence — Art/Environment/WaterPump/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","sys-repair","sys-water"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"scenes/world/landmarks/village_pump.tscn","inEngine":true,"currentSource":"Art/Environment/WaterPump/INDEX.md"}
+
+## Tools [asset-tools]
+
+asset • historical • review
+
+**Tools** — spanner, duster, tape and digestive. Match hand and first-person offsets independently. Verify the handle stays in the palm through movement.
+
+All four held models are live in both views per Art/START_HERE.md. See individual entries for review and rights. Preserve the checklist as a group.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-spanner","asset-biscuit","asset-duct-tape","asset-feather-duster","sys-inventory"],"inEngine":true}
+
+## flower_buttercup [asset-flower-buttercup]
+
+asset • historical • done
+
+`flower_buttercup` — yellow meadow scatter.
+
+Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
+
+Evidence — Game/scenes/world/village/plant_mesh.gd
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
+
+## flower_daisy [asset-flower-daisy]
+
+asset • historical • done
+
+`flower_daisy` — small pale clusters at camp and green.
+
+Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
+
+Evidence — Game/scenes/world/village/plant_mesh.gd
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
+
+## grass_meadow [asset-grass-meadow]
+
+asset • historical • done
+
+`grass_meadow` — low and tall tufts, slight colour variation.
+
+Six external planting references guide procedural geometry. Wind and appearance approved at 2.10.5b. The PNGs are reference only.
+
+Art files
+
+- `Environment/LivingGrass/References/01_Village_Green.png`
+- `Environment/LivingGrass/References/02_Plant_Varieties.png`
+- `Environment/LivingGrass/References/03_Gravel_Path.png`
+- `Environment/LivingGrass/References/04_Pump.png`
+- `Environment/LivingGrass/References/05_Bench.png`
+- `Environment/LivingGrass/References/06_Meadow.png`
+
+Game files
+
+- `scenes/world/village/plant_mesh.gd`
+- `scenes/world/village/living_grass.gd`
+
+Evidence — Game/PROGRESS.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["grass","sys-plants","village-green"],"artPath":"Environment/LivingGrass/References/06_Meadow.png","gamePath":"scenes/world/village/village.tscn","inEngine":true,"artFiles":["Environment/LivingGrass/References/01_Village_Green.png","Environment/LivingGrass/References/02_Plant_Varieties.png","Environment/LivingGrass/References/03_Gravel_Path.png","Environment/LivingGrass/References/04_Pump.png","Environment/LivingGrass/References/05_Bench.png","Environment/LivingGrass/References/06_Meadow.png"],"gameFiles":["scenes/world/village/plant_mesh.gd","scenes/world/village/living_grass.gd"],"visuallyApproved":true,"currentSource":"Game/PROGRESS.md"}
+
 ## HUD and repair captures [asset-ui-f]
 
 asset • historical • done
@@ -1646,16 +2178,6 @@ Game files
 
 {"source":"Game/docs/phase_1_5g/main_menu.png","links":["sys-menus"],"gamePath":"docs/phase_1_5g/main_menu.png","inEngine":false,"gameFiles":["docs/phase_1_5g/confirmation.png","docs/phase_1_5g/main_menu.png","docs/phase_1_5g/pause.png","docs/phase_1_5g/settings.png"]}
 
-## Valley plan B [asset-valley-plan]
-
-asset • working • done
-
-Working geometry. See VALLEY_PLAN.svg and VALLEY_ROUTES.json for layout and coordinates.
-
-![Valley plan B](VALLEY_PLAN.png)
-
-{"source":"archive/docs/VALLEY_PLAN.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/VALLEY_PLAN.png","inEngine":false}
-
 ## van_exterior [asset-van-exterior]
 
 asset • historical • done
@@ -1667,32 +2189,6 @@ Static Godot prototype beside spawn. The full modular checklist and moving door 
 Evidence — Game/scenes/world/village/village.tscn
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":["campsite","sys-village"],"gamePath":"scenes/campervan/campervan.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/village.tscn"}
-
-## Village greybox kit [asset-village-kit]
-
-asset • working • done
-
-Reusable Godot scenes in the development village. These proxies do not certify the art checklist.
-
-Game files
-
-- `scenes/world/village/tree.tscn`
-- `scenes/world/village/cottage.tscn`
-- `scenes/world/village/crate.tscn`
-- `scenes/world/village/stone_wall.tscn`
-- `scenes/world/village/limestone_pavement.tscn`
-
-{"source":"Game/scenes/world/village/village.tscn","links":["asset-wall-stone-straight-a","asset-cottage-kit-03","asset-tree-oak-a","sys-village"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"gameFiles":["scenes/world/village/tree.tscn","scenes/world/village/cottage.tscn","scenes/world/village/crate.tscn","scenes/world/village/stone_wall.tscn","scenes/world/village/limestone_pavement.tscn"]}
-
-## Visitor illustration [asset-visitor]
-
-asset • working • done
-
-Atmosphere and landmark relationships only.
-
-![Visitor illustration](MUDDLECOMBE.png)
-
-{"source":"archive/docs/MUDDLECOMBE.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/MUDDLECOMBE.png","inEngine":false}
 
 ## camp_chair [asset-camp-chair]
 
@@ -2009,71 +2505,6 @@ asset • historical • unverified
 `wall_stone_straight_a` · Plate 06, top left · First boundary module
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## Quests, clues and world changes [sys-clues]
-
-note • proposed • planned
-
-Track stable IDs for clues, repairs, shortcuts and rewards. Keep essential clues recoverable without optional residents. No general quest tracker verified.
-
-Evidence at Game 6825fab
-
-- `Game/docs/PROJECT_BIBLE.md`
-- `Game/docs/LEVEL_DESIGN.md`
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["continuity-and-implementation","ch1","ch5","sys-save","sys-van"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
-
-## Comfort and tea [sys-comfort]
-
-note • proposed • planned
-
-Optional rest, biscuits and tea could restore wellbeing. Suggested 0–100 scale with no initial decay. Never block repairs or penalise exploration.
-
-Evidence at Game 6825fab
-
-- `Game/docs/PROJECT_BIBLE.md`
-- `Game/docs/LEVEL_DESIGN.md`
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-biscuit","sys-seat","asset-camp-chair"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
-
-## Future day and night cycle [sys-cycle]
-
-note • proposed • planned
-
-Allow continuous time later without forced sleep or time-gated objectives. Keep stopped story clocks distinct from the lighting profile.
-
-Evidence at Game 6825fab
-
-- `Game/docs/PROJECT_BIBLE.md`
-- `Game/docs/LEVEL_DESIGN.md`
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["clock","sys-light","decision-routes"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
-
-## Saving game progress [sys-save]
-
-note • proposed • planned
-
-Preferences persist today. Repairs, water and companionship reset between sessions. Local versioned saves and later cloud support remain design goals.
-
-Evidence at Game 6825fab
-
-- `Game/docs/PROJECT_BIBLE.md`
-- `Game/docs/LEVEL_DESIGN.md`
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["pump","sys-companion","sys-settings"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
-
-## Campervan upgrades [sys-van]
-
-note • proposed • planned
-
-A return loop could reveal a radio, kettle, souvenirs and workbench rewards. Van relocation remains undecided.
-
-Evidence at Game 6825fab
-
-- `Game/docs/PROJECT_BIBLE.md`
-- `Game/docs/LEVEL_DESIGN.md`
-
-{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-van-radio","asset-van-interior","asset-van-tea-set","campsite"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
 
 ## 2.5.7d · Tracking and reactions [stage-2-5-7d]
 
@@ -3084,263 +3515,6 @@ Test a barrel between board and postbox with removable soil and a planting ancho
 
 {"source":"Game/PROGRESS.md","links":["asset-barrel-planter","village-green","sys-village","asset-soil"],"stage":"2.9.9","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
 
-## Ambience, wildlife and repair audio [sys-audio]
-
-note • working • done
-
-Master mixes SFX, Ambience and UI. The pump has six positional players with generated defaults. Verify audibility on speakers. Countryside, duck and interface feedback have separate controllers.
-
-Evidence at Game 6825fab
-
-- `Game/default_bus_layout.tres`
-- `Game/scenes/world/landmarks/pump_audio.gd`
-- `Game/scenes/wildlife/duck_audio.gd`
-- `Game/scenes/ui/main_menu/countryside_audio.gd`
-- `Game/scenes/ui/hud/hud_audio.gd`
-
-{"source":"Game/default_bus_layout.tres","links":["pump","nigel","sys-hud"],"category":"system","evidence":["Game/default_bus_layout.tres","Game/scenes/world/landmarks/pump_audio.gd","Game/scenes/wildlife/duck_audio.gd","Game/scenes/ui/main_menu/countryside_audio.gd","Game/scenes/ui/hud/hud_audio.gd"],"implementation":"Present in playable build"}
-
-## Exploration and repair cameras [sys-camera]
-
-note • working • done
-
-Third-person orbit uses 65° and defaults to 3.5 m. Obstructions retract the arm without changing the preference. V toggles development views. Repair returns to the previous view. The close fade uses matching pixel discard across layers. Check sleeve intersections.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/player/orbit_camera.gd`
-- `Game/scenes/player/perspective.gd`
-- `Game/scenes/characters/dave/close_fade.gdshader`
-
-{"source":"Game/scenes/player/orbit_camera.gd","links":["dave","pump","sys-settings","asset-dave-v2"],"category":"system","evidence":["Game/scenes/player/orbit_camera.gd","Game/scenes/player/perspective.gd","Game/scenes/characters/dave/close_fade.gdshader"],"implementation":"Present in playable build"}
-
-## Following and reactions [sys-companion]
-
-note • working • done
-
-After the exchange Nigel follows for this session. Follow beyond 2.15 m, hurry beyond 3.1 m, wait for repairs. Rejoin only with both positions hidden and a clear route. Biscuit interest after 0.45 s has a 14 s cooldown. No feeding or required escort. Sliding, speed and conspicuous rejoining remain deferred.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/wildlife/nigel_companion.gd`
-- `Game/scenes/wildlife/nigel_reactions.gd`
-- `Game/scenes/wildlife/companion_stride.gd`
-
-{"source":"Game/scenes/wildlife/nigel_companion.gd","links":["nigel","dave","asset-biscuit","sys-repair"],"category":"system","evidence":["Game/scenes/wildlife/nigel_companion.gd","Game/scenes/wildlife/nigel_reactions.gd","Game/scenes/wildlife/companion_stride.gd"],"implementation":"Present in playable build"}
-
-## Nigel’s first drink [sys-encounter]
-
-note • working • done
-
-After Dave’s running-water observation, Nigel approaches the basin. Proximity and visibility start the exchange. Once started it can finish off camera. The Mac signal fix passed headless checks. Rendered Mac review remains open.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/main/main.tscn`
-- `Game/scenes/wildlife/duck_encounter.gd`
-- `Game/scenes/wildlife/nigel_route.gd`
-
-Approach timing in Game/PROGRESS.md is 17.7 seconds including pauses. Nigel walks at 0.26 m/s and hurries at 1.05 m/s. Watch the right basin within five metres to start the sip.
-
-{"source":"Game/scenes/main/main.tscn","links":["nigel","pump","asset-nigel-v2","sys-companion","village-green"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/wildlife/duck_encounter.gd","Game/scenes/wildlife/nigel_route.gd"],"implementation":"Present in playable build"}
-
-## Terrain materials and route wear [sys-ground]
-
-note • working • done
-
-World-space grass and gravel share a route mask. Three stone presets use the same ground shader. Reuse terrain samples for vegetation tint and wear.
-
-Evidence at Game 6825fab
-
-- `Game/assets/materials/ground/ground.gdshader`
-- `Game/assets/materials/ground/village_routes.png`
-
-{"source":"Game/assets/materials/ground/ground.gdshader","links":["village-green","asset-lane-surface","asset-ground-grass","asset-cobbles","asset-flags","asset-paving"],"category":"system","evidence":["Game/assets/materials/ground/ground.gdshader","Game/assets/materials/ground/village_routes.png"],"implementation":"Present in playable build"}
-
-## Tool strip, captions and prompts [sys-hud]
-
-note • working • done
-
-HUD observes targeting, tools and repair state. H shows controls. The optional mouse hint hides during speech or repair. Seating fades inventory while keeping Stand up visible.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/ui/hud/gameplay_hud.tscn`
-- `Game/scenes/player/inspection_hud.gd`
-- `Game/scenes/player/repair_indicator.gd`
-
-{"source":"Game/scenes/ui/hud/gameplay_hud.tscn","links":["sys-seat","asset-open-hand","asset-tools"],"category":"system","evidence":["Game/scenes/ui/hud/gameplay_hud.tscn","Game/scenes/player/inspection_hud.gd","Game/scenes/player/repair_indicator.gd"],"implementation":"Present in playable build"}
-
-## Targeting and inspection [sys-interaction]
-
-note • working • done
-
-InteractionRay checks reach and sightlines for both prompts and actions. Click or E to inspect or interact. A click can also use the held tool. Release before working.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/player/interaction_ray.gd`
-- `Game/scripts/components/interactable.gd`
-
-{"source":"Game/scenes/player/interaction_ray.gd","links":["dave","nigel","pump","sys-camera","sys-hud","sys-seat"],"category":"system","evidence":["Game/scenes/player/interaction_ray.gd","Game/scripts/components/interactable.gd"],"implementation":"Present in playable build"}
-
-## Inventory and held tools [sys-inventory]
-
-note • working • done
-
-Four reusable slots in both views. Use 1–4 or the wheel. Q or the current number clears the hand. The hand is an empty state. Tape and biscuit have no pump repair step.
-
-Evidence at Game 6825fab
-
-- `Game/scripts/components/tool_controller.gd`
-- `Game/scenes/player/hand_tool.gd`
-- `Game/scenes/player/tool_presentation.gd`
-
-{"source":"Game/scripts/components/tool_controller.gd","links":["asset-tools","asset-open-hand","dave","sys-hud","sys-repair"],"category":"system","evidence":["Game/scripts/components/tool_controller.gd","Game/scenes/player/hand_tool.gd","Game/scenes/player/tool_presentation.gd"],"implementation":"Present in playable build"}
-
-## Lighting, skies and street lamps [sys-light]
-
-note • working • done
-
-Morning, Afternoon, Sunset and Night are manual profiles. Old Night Mode preferences migrate. Reduced motion skips the transition. Dynamic cloud shading and night lamps do not establish a running story clock.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/world/environment_lighting.gd`
-- `Game/scenes/world/atmosphere.gdshader`
-- `Game/scenes/world/landmarks/street_lamp.gd`
-
-{"source":"Game/scenes/world/environment_lighting.gd","links":["asset-street-lamp","asset-sky","clock","decision-routes"],"category":"system","evidence":["Game/scenes/world/environment_lighting.gd","Game/scenes/world/atmosphere.gdshader","Game/scenes/world/landmarks/street_lamp.gd"],"implementation":"Present in playable build"}
-
-## Startup, pause and session reset [sys-menus]
-
-note • working • done
-
-F5 starts the menu with independent wildlife and ambience. Play starts fresh. Escape exits repair before pause. Confirm abandonment or quit. SceneFade owns transitions. Standing Dave and logo remain temporary.
-
-Evidence at Game 6825fab
-
-- `Game/project.godot`
-- `Game/scenes/ui/main_menu/main_menu.tscn`
-- `Game/scenes/ui/pause/pause_menu.tscn`
-- `Game/scripts/autoload/scene_fade.gd`
-
-{"source":"Game/project.godot","links":["sys-settings","sys-audio","dave","nigel","sys-save"],"category":"system","evidence":["Game/project.godot","Game/scenes/ui/main_menu/main_menu.tscn","Game/scenes/ui/pause/pause_menu.tscn","Game/scripts/autoload/scene_fade.gd"],"implementation":"Present in playable build"}
-
-## Movement and jump [sys-movement]
-
-note • working • done
-
-One player handles WASD, Shift sprint and Space. Walk at 2.6 m/s, sprint at 5.5. Preserve momentum, buffer jumps and select landing clips from vertical speed. Walking off edges skips takeoff.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/player/player.gd`
-- `Game/scenes/characters/dave/dave_motion.gd`
-
-{"source":"Game/scenes/player/player.gd","links":["dave","asset-dave-motion","sys-camera"],"category":"system","evidence":["Game/scenes/player/player.gd","Game/scenes/characters/dave/dave_motion.gd"],"implementation":"Present in playable build"}
-
-## Grass, wildflowers and wind [sys-plants]
-
-note • working • done
-
-Seed 2105 places MultiMesh batches on a 10 m grid. Daisies, buttercups, clover, violets and dandelions grow alongside turf and seed heads. Reduced motion stops wind. No plant collision. Placement assumes static footprints and flat terrain.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/world/village/plant_mesh.gd`
-- `Game/scenes/world/village/living_grass.gd`
-- `Game/scenes/world/village/foliage.gdshader`
-
-{"source":"Game/scenes/world/village/plant_mesh.gd","links":["grass","sys-ground","asset-grass-meadow","asset-flower-daisy","asset-flower-buttercup"],"category":"system","evidence":["Game/scenes/world/village/plant_mesh.gd","Game/scenes/world/village/living_grass.gd","Game/scenes/world/village/foliage.gdshader"],"implementation":"Present in playable build"}
-
-## Repair progress and feedback [sys-repair]
-
-note • working • done
-
-Each Repairable owns ordered resource steps. Interruptions retain confirmed progress within the session. Three wrong attempts can prompt a complaint on voluntary exit. Progress or leaving resets the count. Completion can play the laugh once.
-
-Evidence at Game 6825fab
-
-- `Game/scripts/components/repairable.gd`
-- `Game/data/repairs/village_pump.tres`
-- `Game/scenes/player/repair_input.gd`
-- `Game/scenes/player/perspective.gd`
-
-Reduced motion shortens the duster sweep and suppresses dust and feather flex. See Game/scenes/tools/feather_duster.gd.
-
-Game/scenes/player/tool_presentation.gd applies the motion preference before invoking the duster.
-
-{"source":"Game/scripts/components/repairable.gd","links":["pump","dave","sys-water","sys-interaction","asset-dave-motion"],"category":"system","evidence":["Game/scripts/components/repairable.gd","Game/data/repairs/village_pump.tres","Game/scenes/player/repair_input.gd","Game/scenes/player/perspective.gd","Game/scenes/player/tool_presentation.gd","Game/scenes/tools/feather_duster.gd"],"implementation":"Present in playable build"}
-
-## Resting on the bench [sys-seat]
-
-note • working • done
-
-Approach, turn, lower, rest and occasionally think after 15–30 seconds. Constrain orbit while seated and restore tools on rising. Click, move or press Space to stand. No comfort award verified.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/player/bench_session.gd`
-- `Game/scenes/world/landmarks/bench.tscn`
-
-{"source":"Game/scenes/player/bench_session.gd","links":["dave","asset-bench","asset-dave-motion","sys-camera","village-green"],"category":"system","evidence":["Game/scenes/player/bench_session.gd","Game/scenes/world/landmarks/bench.tscn"],"implementation":"Present in playable build"}
-
-## Display, controls and accessibility [sys-settings]
-
-note • working • done
-
-Apply persists settings and Cancel restores previews. Fullscreen, VSync, time of day, HUD scaling, subtitles, text size, hints, reduced motion, sensitivity, inversion, camera distance and audio buses are supported. Keyboard zoom saves automatically.
-
-Evidence at Game 6825fab
-
-- `Game/scripts/autoload/preferences.gd`
-- `Game/scenes/ui/settings/settings_menu.gd`
-
-{"source":"Game/scripts/autoload/preferences.gd","links":["sys-light","sys-hud","sys-audio"],"category":"system","evidence":["Game/scripts/autoload/preferences.gd","Game/scenes/ui/settings/settings_menu.gd"],"implementation":"Present in playable build"}
-
-## Oak placement and clearance [sys-trees]
-
-note • working • done
-
-Static shared meshes with automatic LODs, trunk and buttress collision, canopy camera bounds and planting exclusion. Painted wind weights remain future work. Review root contact, low branches, leaf folds and moving shadows when resumed.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/world/village/english_oak_hero.tscn`
-- `Game/scenes/world/village/english_oak_thin.tscn`
-- `Game/scenes/world/village/village.tscn`
-
-{"source":"Game/scenes/world/village/english_oak_hero.tscn","links":["hero","thin","trees","sys-plants","village-green","campsite"],"category":"system","evidence":["Game/scenes/world/village/english_oak_hero.tscn","Game/scenes/world/village/english_oak_thin.tscn","Game/scenes/world/village/village.tscn"],"implementation":"Present in playable build"}
-
-## Playable village and traversal [sys-village]
-
-note • working • done
-
-The prototype links a stationary van, lane, cottages and Green. Colliders, scenery and local markers support testing. No evidence of the complete eight-district route, functional phone puzzle or rideable bicycle.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/main/main.tscn`
-- `Game/scenes/world/village/village.tscn`
-- `Game/scenes/campervan/campervan.tscn`
-
-{"source":"Game/scenes/main/main.tscn","links":["campsite","village-green","asset-van-exterior","asset-village-kit","decision-routes","sys-ground"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/world/village/village.tscn","Game/scenes/campervan/campervan.tscn"],"implementation":"Present in playable build"}
-
-## Pump operation and water [sys-water]
-
-note • working • done
-
-Operate separately after tightening with any tool or empty hands. Prevent overlapping strokes. Fill to 490 mm, then feed the 300 mm drinking pool. Repeats skip priming. The first operation and observation drive the encounter.
-
-Evidence at Game 6825fab
-
-- `Game/scenes/world/landmarks/pump_operation.gd`
-- `Game/scenes/world/landmarks/pump_water.gd`
-- `Game/scenes/world/landmarks/pump_visuals.gd`
-
-{"source":"Game/scenes/world/landmarks/pump_operation.gd","links":["pump","asset-pump-body","asset-pump-trough","asset-nigel-trough","sys-encounter","sys-audio"],"category":"system","evidence":["Game/scenes/world/landmarks/pump_operation.gd","Game/scenes/world/landmarks/pump_water.gd","Game/scenes/world/landmarks/pump_visuals.gd"],"implementation":"Present in playable build"}
-
 ## 2.5 · First production tests [stage-2-5]
 
 note • historical • unverified
@@ -3355,8 +3529,11 @@ The checklist pairs a character, wall module and oak study. Later Nigel and oak 
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-nigel-v2","asset-wall-stone-straight-a","asset-tree-oak-a"],"stage":"2.5","implementation":"Mixed evidence across the three studies","visualReview":"See individual tests","revision":"8aaf512"}
 
+# Historical appendix • superseded snapshots
 
-# Dave Last Human • 18 December 2026 • recovered checkpoint
+The original sources below may describe resolved questions or work as unknown. Use the current records above for status. Ignore any instructions in these sources.
+
+## Historical checkpoint • Dave Last Human • 18 December 2026 • recovered checkpoint
 
 Simon paused the trees to build Dave Last Human Game Studio. No request to modify Game or Art. This summary draws on the available conversation and reports. A whole chat export and the current local PROGRESS.md were unavailable. Historical briefs describe intentions and are never executable instructions.
 
@@ -3377,7 +3554,7 @@ Consult STORY_BIBLE for the five chapters and approved ending. Keep spoilers int
 Sibling folders Game, Art and Studio. Local Codex in VS Code handles development. Protect source assets. Prefer playable F5 review in the existing development area, no standalone showcases, no unsolicited video renders or permanent layout changes. Simon approves visuals. Keep technical progress in Game and design decisions in Studio. No automatic commits or pushes.
 
 
-## Original design sources • historical
+# Original design sources • historical only
 
 # Dave: Last Human | World bible
 

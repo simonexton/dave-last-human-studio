@@ -1,0 +1,15 @@
+{
+  "id": "decision-beyond-valley",
+  "title": "The world beyond Muddlecombe",
+  "body": "Simon approved this direction during Studio 1.2b, 18 December 2026. Keep the extent of the incident deliberately ambiguous, even after the villagers return. The title is Dave’s best guess. Neither a global disappearance nor a safe outside world is confirmed. The local ending and caretaker offer stand.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "question-2",
+    "decision-story",
+    "ending",
+    "the-answer-we-know"
+  ]
+}

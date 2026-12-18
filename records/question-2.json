@@ -2,11 +2,11 @@
   "id": "question-2",
   "kind": "question",
   "title": "What happened beyond the valley?",
-  "body": "What happened beyond the valley? Keep it unconfirmed for now.",
-  "decision": "open",
+  "body": "Studio 1.2b · 18 December 2026. Deliberately left unknown to the player. This settles the storytelling choice while leaving the actual extent of the event unresolved. See decision-beyond-valley.\n\n**Earlier note**\n\nWhat happened beyond the valley? Keep it unconfirmed for now.",
+  "decision": "approved",
   "source": "archive/docs/STORY_BIBLE.md",
   "links": [
     "the-answer-we-know"
   ],
-  "workflow": "ideas"
+  "workflow": "done"
 }
