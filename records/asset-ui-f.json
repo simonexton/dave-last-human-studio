@@ -1,0 +1,23 @@
+{
+  "id": "asset-ui-f",
+  "title": "HUD and repair captures",
+  "body": "Historical PNGs of Phase 1.5f. Later interface work supersedes these views.\n\nGame files\n\n- `docs/phase_1_5f/clean.png`\n- `docs/phase_1_5f/help.png`\n- `docs/phase_1_5f/intro.png`\n- `docs/phase_1_5f/nigel_ui.png`\n- `docs/phase_1_5f/repaired.png`\n- `docs/phase_1_5f/selection.png`\n- `docs/phase_1_5f/tighten.png`",
+  "kind": "asset",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/docs/phase_1_5f/clean.png",
+  "links": [
+    "sys-hud"
+  ],
+  "gamePath": "docs/phase_1_5f/clean.png",
+  "inEngine": false,
+  "gameFiles": [
+    "docs/phase_1_5f/clean.png",
+    "docs/phase_1_5f/help.png",
+    "docs/phase_1_5f/intro.png",
+    "docs/phase_1_5f/nigel_ui.png",
+    "docs/phase_1_5f/repaired.png",
+    "docs/phase_1_5f/selection.png",
+    "docs/phase_1_5f/tighten.png"
+  ]
+}

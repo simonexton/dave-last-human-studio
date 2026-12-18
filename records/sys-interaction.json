@@ -1,0 +1,23 @@
+{
+  "id": "sys-interaction",
+  "title": "Targeting and inspection",
+  "body": "InteractionRay checks reach and sightlines for both prompts and actions. Click or E to inspect or interact. A click can also use the held tool. Release before working.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/player/interaction_ray.gd`\n- `Game/scripts/components/interactable.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/player/interaction_ray.gd",
+  "links": [
+    "dave",
+    "nigel",
+    "pump",
+    "sys-camera",
+    "sys-hud",
+    "sys-seat"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/player/interaction_ray.gd",
+    "Game/scripts/components/interactable.gd"
+  ],
+  "implementation": "Present in playable build"
+}

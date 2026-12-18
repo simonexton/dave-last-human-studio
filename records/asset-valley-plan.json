@@ -1,0 +1,22 @@
+{
+  "id": "asset-valley-plan",
+  "title": "Valley plan B",
+  "body": "Working geometry. See VALLEY_PLAN.svg and VALLEY_ROUTES.json for layout and coordinates.\n\n![Valley plan B](VALLEY_PLAN.png)",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "archive/docs/VALLEY_PLAN.png",
+  "links": [
+    "decision-routes",
+    "campsite",
+    "village-green",
+    "high-street",
+    "allotments",
+    "old-mill",
+    "railway-station",
+    "woodland",
+    "observatory"
+  ],
+  "gamePath": "docs/VALLEY_PLAN.png",
+  "inEngine": false
+}

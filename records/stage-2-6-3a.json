@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-3a",
+  "title": "2.6.3a · Dave · Relaxed idle",
+  "body": "Use a 17.58 s breathing and weight-shift loop in gameplay and menu while keeping the boots planted.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-menus",
+    "asset-dave-motion"
+  ],
+  "stage": "2.6.3a",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

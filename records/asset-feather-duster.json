@@ -1,0 +1,23 @@
+{
+  "id": "asset-feather-duster",
+  "title": "Feather duster",
+  "body": "Slot 2 clears webs and grime. Both views. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend`\n- `Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png`\n- `Tools/FeatherDuster/Source/feather-duster.fbx`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Tools/FeatherDuster/INDEX.md",
+  "links": [
+    "asset-tools",
+    "sys-inventory",
+    "pump"
+  ],
+  "artPath": "Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend",
+  "gamePath": "assets/models/tools/feather_duster.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend",
+    "Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png",
+    "Tools/FeatherDuster/Source/feather-duster.fbx"
+  ],
+  "gameFiles": []
+}

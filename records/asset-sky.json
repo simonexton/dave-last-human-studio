@@ -1,0 +1,26 @@
+{
+  "id": "asset-sky",
+  "title": "Four sky studies",
+  "body": "Reference PNGs guide four approved manual skies. Game renders a procedural atmosphere. The reference images stay external.\n\nArt files\n\n- `Environment/Skies/References/01_Morning.png`\n- `Environment/Skies/References/02_Afternoon.png`\n- `Environment/Skies/References/03_Sunset.png`\n- `Environment/Skies/References/04_Night.png`\n\nGame files\n\n- `scenes/world/atmosphere.gdshader`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/docs/ART_DIRECTION.md",
+  "links": [
+    "skies",
+    "sys-light"
+  ],
+  "artPath": "Environment/Skies/References/01_Morning.png",
+  "gamePath": "scenes/main/main.tscn",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Skies/References/01_Morning.png",
+    "Environment/Skies/References/02_Afternoon.png",
+    "Environment/Skies/References/03_Sunset.png",
+    "Environment/Skies/References/04_Night.png"
+  ],
+  "gameFiles": [
+    "scenes/world/atmosphere.gdshader"
+  ],
+  "visuallyApproved": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "asset-village-kit",
+  "title": "Village greybox kit",
+  "body": "Reusable Godot scenes in the development village. These proxies do not certify the art checklist.\n\nGame files\n\n- `scenes/world/village/tree.tscn`\n- `scenes/world/village/cottage.tscn`\n- `scenes/world/village/crate.tscn`\n- `scenes/world/village/stone_wall.tscn`\n- `scenes/world/village/limestone_pavement.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/world/village/village.tscn",
+  "links": [
+    "asset-wall-stone-straight-a",
+    "asset-cottage-kit-03",
+    "asset-tree-oak-a",
+    "sys-village"
+  ],
+  "gamePath": "scenes/world/village/village.tscn",
+  "inEngine": true,
+  "gameFiles": [
+    "scenes/world/village/tree.tscn",
+    "scenes/world/village/cottage.tscn",
+    "scenes/world/village/crate.tscn",
+    "scenes/world/village/stone_wall.tscn",
+    "scenes/world/village/limestone_pavement.tscn"
+  ]
+}

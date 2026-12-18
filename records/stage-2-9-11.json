@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-11",
+  "title": "2.9.11 · Village stocks",
+  "body": "Keep both openings clear in a static test between bin and board. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c359108 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-village-stocks",
+    "village-green",
+    "sys-village",
+    "asset-green-furniture"
+  ],
+  "stage": "2.9.11",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c359108"
+}

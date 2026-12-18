@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-10-6a",
+  "title": "2.10.6a · Tree reference studies",
+  "body": "Compare oak silhouettes and multi-view depth with the Somerset species sheet. Detached sprays were a concern. Other species remain concepts.\n\n**Delivery** — References present in Art.\n\n**Review** — No model approval recorded.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/SESSION.md",
+  "links": [
+    "asset-tree-concepts",
+    "asset-tree-oak-a",
+    "hero",
+    "thin"
+  ],
+  "stage": "2.10.6a",
+  "implementation": "References present in Art",
+  "visualReview": "No model approval recorded"
+}

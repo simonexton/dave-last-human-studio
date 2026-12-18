@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-7",
+  "title": "2.7 · Remaining held tools",
+  "body": "Integrate the 480 mm duster, 106 × 49 mm tape and 70 × 5.6 mm biscuit in both views. Verify close-up materials. Sources do not assign individual substages.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c79326c and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-feather-duster",
+    "asset-duct-tape",
+    "asset-biscuit",
+    "sys-inventory"
+  ],
+  "stage": "2.7",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c79326c"
+}

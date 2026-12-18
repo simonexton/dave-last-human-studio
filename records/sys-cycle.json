@@ -1,0 +1,20 @@
+{
+  "id": "sys-cycle",
+  "title": "Future day and night cycle",
+  "body": "Allow continuous time later without forced sleep or time-gated objectives. Keep stopped story clocks distinct from the lighting profile.\n\nEvidence at Game 6825fab\n\n- `Game/docs/PROJECT_BIBLE.md`\n- `Game/docs/LEVEL_DESIGN.md`",
+  "kind": "note",
+  "decision": "proposed",
+  "workflow": "planned",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "clock",
+    "sys-light",
+    "decision-routes"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/docs/PROJECT_BIBLE.md",
+    "Game/docs/LEVEL_DESIGN.md"
+  ],
+  "implementation": "Design only"
+}

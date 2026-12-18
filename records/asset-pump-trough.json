@@ -2,9 +2,28 @@
   "id": "asset-pump-trough",
   "kind": "asset",
   "title": "pump_trough",
-  "body": "`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.",
+  "body": "`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.\n\nApproved for assembly. Main stone basin at 490 mm drains to the separate low basin. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend`\n- `Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png`\n- `Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png`\n- `Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png`\n- `Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png`\n- `Environment/Main_Trough/Source/main_trough.fbx`\n\nGame files\n\n- `scenes/world/landmarks/village_pump.tscn`\n\nEvidence — Art/Environment/Main_Trough/INDEX.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "pump",
+    "asset-nigel-trough",
+    "sys-water"
+  ],
+  "workflow": "review",
+  "artPath": "Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend",
+  "gamePath": "assets/models/environment/water_pump.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend",
+    "Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png",
+    "Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png",
+    "Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png",
+    "Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png",
+    "Environment/Main_Trough/Source/main_trough.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/village_pump.tscn"
+  ],
+  "currentSource": "Art/Environment/Main_Trough/INDEX.md"
 }

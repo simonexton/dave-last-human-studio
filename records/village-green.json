@@ -2,11 +2,14 @@
   "id": "village-green",
   "kind": "location",
   "title": "Village Green",
-  "body": "Pump, trough, pond, clock tower, parish board and village hall\n\nA fête volunteer has set out chairs for the committee. One faces away.\n\nNigel drinks here. The clock will eventually carry across the valley.",
+  "body": "Pump, trough, pond, clock tower, parish board and village hall\n\nA fête volunteer has set out chairs for the committee. One faces away.\n\nNigel drinks here. The clock will eventually carry across the valley.\n\nPlayable development Green present. Permanent layout B and final dressing remain unverified.",
   "decision": "working",
   "source": "archive/docs/WORLD_BIBLE.md",
-  "links": [],
-  "workflow": "unverified",
+  "links": [
+    "sys-village",
+    "pump"
+  ],
+  "workflow": "review",
   "anchorXYZ": [
     0,
     0,

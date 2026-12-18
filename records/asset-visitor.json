@@ -1,0 +1,22 @@
+{
+  "id": "asset-visitor",
+  "title": "Visitor illustration",
+  "body": "Atmosphere and landmark relationships only.\n\n![Visitor illustration](MUDDLECOMBE.png)",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "archive/docs/MUDDLECOMBE.png",
+  "links": [
+    "decision-routes",
+    "campsite",
+    "village-green",
+    "high-street",
+    "allotments",
+    "old-mill",
+    "railway-station",
+    "woodland",
+    "observatory"
+  ],
+  "gamePath": "docs/MUDDLECOMBE.png",
+  "inEngine": false
+}

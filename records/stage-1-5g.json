@@ -1,0 +1,18 @@
+{
+  "id": "stage-1-5g",
+  "title": "1.5g · Startup, pause and preferences",
+  "body": "F5 opens the menu and F6 on Main bypasses it. Escape leaves repairs before pausing. Check focus and fullscreen behaviour.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 8ab6ae8 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-menus",
+    "sys-settings",
+    "sys-audio"
+  ],
+  "stage": "1.5g",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "8ab6ae8"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sys-trees",
+  "title": "Oak placement and clearance",
+  "body": "Static shared meshes with automatic LODs, trunk and buttress collision, canopy camera bounds and planting exclusion. Painted wind weights remain future work. Review root contact, low branches, leaf folds and moving shadows when resumed.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/world/village/english_oak_hero.tscn`\n- `Game/scenes/world/village/english_oak_thin.tscn`\n- `Game/scenes/world/village/village.tscn`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/world/village/english_oak_hero.tscn",
+  "links": [
+    "hero",
+    "thin",
+    "trees",
+    "sys-plants",
+    "village-green",
+    "campsite"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/world/village/english_oak_hero.tscn",
+    "Game/scenes/world/village/english_oak_thin.tscn",
+    "Game/scenes/world/village/village.tscn"
+  ],
+  "implementation": "Present in playable build"
+}

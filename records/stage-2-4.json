@@ -1,0 +1,22 @@
+{
+  "id": "stage-2-4",
+  "title": "2.4 · Art direction",
+  "body": "Use six plates to judge distant silhouettes and close repair detail. Village Green is the benchmark. Production dimensions remain proposals.\n\n**Delivery** — Design documentation delivered.\n\n**Review** — Six plates approved.\n\n**Evidence** — Game commit 8aaf512 and Game/AGENTS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/AGENTS.md",
+  "links": [
+    "decision-plates",
+    "asset-plate-1",
+    "asset-plate-2",
+    "asset-plate-3",
+    "asset-plate-4",
+    "asset-plate-5",
+    "asset-plate-6"
+  ],
+  "stage": "2.4",
+  "implementation": "Design documentation delivered",
+  "visualReview": "Six plates approved",
+  "revision": "8aaf512"
+}

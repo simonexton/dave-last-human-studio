@@ -1,0 +1,16 @@
+{
+  "id": "stage-2-10-3a",
+  "title": "2.10.3a · Lighting audit",
+  "body": "Compare the day and night baseline with the concept plates. The archived report proposes improvements. See the next stage for delivery.\n\n**Delivery** — Audit recorded.\n\n**Review** — Audit only.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/history/Lighting_2.10.3a.md",
+  "links": [
+    "sys-light",
+    "decision-plates"
+  ],
+  "stage": "2.10.3a",
+  "implementation": "Audit recorded",
+  "visualReview": "Audit only"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "asset-telephone-box",
+  "title": "Red telephone box",
+  "body": "Place the kiosk at the eastern wall gap. The proposed High Street call remains unwired. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/TelephoneBox/Blender/TelephoneBox.blend`\n- `Environment/TelephoneBox/Reference/TelephoneBox_Back.png`\n- `Environment/TelephoneBox/Reference/TelephoneBox_Front.png`\n- `Environment/TelephoneBox/Reference/TelephoneBox_Left.png`\n- `Environment/TelephoneBox/Reference/TelephoneBox_Right.png`\n- `Environment/TelephoneBox/Source/phone_box.fbx`\n\nGame files\n\n- `scenes/world/landmarks/telephone_box.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/TelephoneBox/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "phone",
+    "high-street",
+    "asset-high-street-04"
+  ],
+  "artPath": "Environment/TelephoneBox/Blender/TelephoneBox.blend",
+  "gamePath": "assets/models/environment/telephone_box.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/TelephoneBox/Blender/TelephoneBox.blend",
+    "Environment/TelephoneBox/Reference/TelephoneBox_Back.png",
+    "Environment/TelephoneBox/Reference/TelephoneBox_Front.png",
+    "Environment/TelephoneBox/Reference/TelephoneBox_Left.png",
+    "Environment/TelephoneBox/Reference/TelephoneBox_Right.png",
+    "Environment/TelephoneBox/Source/phone_box.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/telephone_box.tscn"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-9",
+  "title": "2.9.9 · Barrel planter",
+  "body": "Test a barrel between board and postbox with removable soil and a planting anchor. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c359108 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-barrel-planter",
+    "village-green",
+    "sys-village",
+    "asset-soil"
+  ],
+  "stage": "2.9.9",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c359108"
+}

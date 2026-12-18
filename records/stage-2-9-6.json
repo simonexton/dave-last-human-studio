@@ -1,0 +1,20 @@
+{
+  "id": "stage-2-9-6",
+  "title": "2.9.6 · Parish noticeboard",
+  "body": "Mount a blank 950 × 550 mm cork panel north of the pump. No notices or story interaction yet. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-noticeboard",
+    "village-green",
+    "sys-village",
+    "brenda-tuppence",
+    "asset-green-furniture"
+  ],
+  "stage": "2.9.6",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "56579c1"
+}

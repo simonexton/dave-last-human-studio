@@ -1,0 +1,29 @@
+{
+  "id": "asset-bench",
+  "title": "Wooden bench",
+  "body": "Face the pump from the western Green. Set the seat at 450 mm and reserve markers for subsequent seating. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Bench/Blender/Bench.blend`\n- `Environment/Bench/Reference/Bench_Back.png`\n- `Environment/Bench/Reference/Bench_Front.png`\n- `Environment/Bench/Reference/Bench_Left.png`\n- `Environment/Bench/Reference/Bench_Right.png`\n- `Environment/Bench/Source/bench.fbx`\n\nGame files\n\n- `scenes/world/landmarks/bench.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Bench/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "sys-seat",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/Bench/Blender/Bench.blend",
+  "gamePath": "assets/models/environment/bench.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Bench/Blender/Bench.blend",
+    "Environment/Bench/Reference/Bench_Back.png",
+    "Environment/Bench/Reference/Bench_Front.png",
+    "Environment/Bench/Reference/Bench_Left.png",
+    "Environment/Bench/Reference/Bench_Right.png",
+    "Environment/Bench/Source/bench.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/bench.tscn"
+  ]
+}

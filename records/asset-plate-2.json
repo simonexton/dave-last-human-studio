@@ -1,0 +1,22 @@
+{
+  "id": "asset-plate-2",
+  "title": "Plate 02 · Campsite",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![Campsite](concepts/02_campsite.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/02_campsite.png",
+  "links": [
+    "campsite",
+    "asset-van-interior",
+    "asset-van-exterior",
+    "asset-van-radio",
+    "asset-van-tea-set",
+    "asset-camp-chair",
+    "asset-camp-props",
+    "asset-camp-reception"
+  ],
+  "gamePath": "docs/concepts/02_campsite.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "session-studio-1-1",
+  "title": "Studio 1.1 · Evidence review",
+  "body": "Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.",
+  "kind": "session",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/SESSION.md",
+  "links": [
+    "history-game",
+    "history-systems",
+    "history-audit",
+    "recovery",
+    "trees",
+    "question-review"
+  ],
+  "date": "2026-12-18",
+  "nextAction": "question-scope"
+}

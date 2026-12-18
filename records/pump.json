@@ -2,14 +2,25 @@
   "id": "pump",
   "kind": "puzzle",
   "title": "Water for tea",
-  "body": "Inspect, dust, tighten and test the pump. Water reaches the trough and Nigel drinks. Keep his lower trough clear.",
+  "body": "Inspect, dust, tighten and test the pump. Water reaches the trough and Nigel drinks. Keep his lower trough clear.\n\nThe repair and first test are separate. The completed puzzle status covers the playable pump loop. Visual review of the production assembly remains open. See Game/data/repairs/village_pump.tres and Game/PROGRESS.md.",
   "decision": "established",
   "source": "archive/docs/STORY_BIBLE.md",
   "links": [
     "ch1",
     "village-green",
-    "nigel"
+    "nigel",
+    "dave",
+    "asset-spanner",
+    "asset-feather-duster",
+    "sys-encounter"
   ],
   "workflow": "done",
-  "requires": []
+  "requires": [],
+  "tools": "2 · Feather duster, then 1 · Adjustable spanner. Any selection can operate the repaired pump.",
+  "clues": "Inspect grime and webs to reveal the brass bolt.",
+  "solution": "Hold to dust for four seconds. Aim and click three times, allowing each turn to finish. Operate the handle separately.",
+  "consequence": "The main trough fills, the spillway feeds the lower basin and Nigel arrives after Dave’s observation.",
+  "retry": "Aim loss pauses cleaning. Right click, Escape or distance exits without losing session progress. Repeat operations skip priming.",
+  "accessibility": "Harmless wrong-tool hints, captions, scalable HUD and reduced motion. E also interacts during exploration.",
+  "unresolved": "Speaker check, close-up assembly review and rendered Mac encounter check."
 }

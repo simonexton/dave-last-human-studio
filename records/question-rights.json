@@ -1,0 +1,18 @@
+{
+  "id": "question-rights",
+  "title": "Which masters and release rights can be documented?",
+  "body": "Art/START_HERE.md and the asset indexes leave rights evidence open. Confirm Dave’s editable approval and export provenance, and locate licences for character, tool and environment sources before release. The shared reel is not a dedicated Dave approval.",
+  "kind": "question",
+  "decision": "open",
+  "workflow": "review",
+  "source": "Art/START_HERE.md",
+  "links": [
+    "asset-dave-v2",
+    "asset-nigel-v2",
+    "asset-tools",
+    "asset-pump-body",
+    "asset-ground-grass",
+    "recovery"
+  ],
+  "conflict": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sys-plants",
+  "title": "Grass, wildflowers and wind",
+  "body": "Seed 2105 places MultiMesh batches on a 10 m grid. Daisies, buttercups, clover, violets and dandelions grow alongside turf and seed heads. Reduced motion stops wind. No plant collision. Placement assumes static footprints and flat terrain.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/world/village/plant_mesh.gd`\n- `Game/scenes/world/village/living_grass.gd`\n- `Game/scenes/world/village/foliage.gdshader`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/world/village/plant_mesh.gd",
+  "links": [
+    "grass",
+    "sys-ground",
+    "asset-grass-meadow",
+    "asset-flower-daisy",
+    "asset-flower-buttercup"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/world/village/plant_mesh.gd",
+    "Game/scenes/world/village/living_grass.gd",
+    "Game/scenes/world/village/foliage.gdshader"
+  ],
+  "implementation": "Present in playable build"
+}

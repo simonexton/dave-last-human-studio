@@ -1,0 +1,18 @@
+{
+  "id": "history-audit",
+  "title": "Reconciliation · evidence and exceptions",
+  "body": "The archive is a historical snapshot. Game/AGENTS.md gives the story bible precedence over the older Project Bible TBDs. The approved ending stands. Layout B supersedes A for planning. The visitor map is illustrative. The kiosk is temporarily on the Green and the chapter two High Street call remains proposed.\n\nThe old Studio README predates the working app. The archived session predates verified oak integration. Stage 2.10.4b is the Studio name for the cloud pass grouped under 2.10.4. The grass benchmark predates the oak placements. The 14-action Dave note describes an earlier checkpoint.\n\nNo duplicate original IDs. Hero and Thin shared one placeholder description but point to different GLBs. Keep checklist groups, design studies and production assets distinct. The two 2.5.7b briefs describe one stage. Asset_Organisation supersedes Asset_Workflow_and_Cleanup as a historical brief. Art/Docs/Migration.md and its Inventory.csv and Tripo.csv document the copies and texture mirrors. The Art Git commit 25823fe covers only the initial repository. Local presence does not guarantee recovery from Git.\n\nNo separate chat export found in the project material. No independent evidence for numbered 2.5.1–2, 2.7.2–4 or 2.8 deliveries. The combined 1.5f.1–2 summary does not isolate every change. Approval dates and individual authors are left unset where unknown. Technical checks in Game progress are historical. No game playtest during this audit.\n\nThe clock gates the proposed call payoff. It need not gate line repair. The pump gates proposed tea and the workshop leads into the proposed finale. These three existing prerequisite edges are design guidance. All new connections are associations.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/SESSION.md",
+  "links": [
+    "recovery",
+    "question-scope",
+    "question-review",
+    "question-rights",
+    "decision-story",
+    "decision-routes",
+    "history-game"
+  ]
+}

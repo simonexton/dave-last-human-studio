@@ -1,0 +1,26 @@
+{
+  "id": "stage-2-2",
+  "title": "2.2 · Cast",
+  "body": "Establish Dave, Nigel and Arthur. Keep the eight suggested residents and their side stories optional and provisional.\n\n**Delivery** — Design documentation delivered.\n\n**Review** — Character planning only. See individual art records.\n\n**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/AGENTS.md",
+  "links": [
+    "dave",
+    "nigel",
+    "arthur",
+    "brenda-tuppence",
+    "barry-grubb",
+    "colin-pottage",
+    "derek-sidebottom",
+    "elsie-wainwright",
+    "graham-pickles",
+    "mabel-finch",
+    "patricia-crumb"
+  ],
+  "stage": "2.2",
+  "implementation": "Design documentation delivered",
+  "visualReview": "Character planning only. See individual art records",
+  "revision": "8ab6ae8"
+}

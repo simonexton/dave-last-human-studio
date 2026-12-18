@@ -1,0 +1,28 @@
+{
+  "id": "asset-village-stocks",
+  "title": "Village stocks",
+  "body": "Keep both openings clear in a static test between bin and board. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/VillageStocks/Blender/VillageStocks.blend`\n- `Environment/VillageStocks/Reference/VillageStocks_Back.png`\n- `Environment/VillageStocks/Reference/VillageStocks_Front.png`\n- `Environment/VillageStocks/Reference/VillageStocks_Left.png`\n- `Environment/VillageStocks/Reference/VillageStocks_Right.png`\n- `Environment/VillageStocks/Source/village_stocks.fbx`\n\nGame files\n\n- `scenes/world/landmarks/village_stocks.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/VillageStocks/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/VillageStocks/Blender/VillageStocks.blend",
+  "gamePath": "assets/models/environment/village_stocks.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/VillageStocks/Blender/VillageStocks.blend",
+    "Environment/VillageStocks/Reference/VillageStocks_Back.png",
+    "Environment/VillageStocks/Reference/VillageStocks_Front.png",
+    "Environment/VillageStocks/Reference/VillageStocks_Left.png",
+    "Environment/VillageStocks/Reference/VillageStocks_Right.png",
+    "Environment/VillageStocks/Source/village_stocks.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/village_stocks.tscn"
+  ]
+}

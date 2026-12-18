@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-5f-2",
+  "title": "1.5f.2 · Interaction controls · pass 2",
+  "body": "The combined change lets left click inspect, enter or resume repair, operate and use tools. E remains available. Tooltips show keys and right-click exit. The surviving summary groups the two passes. Exact attribution remains open.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 8ab6ae8 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-interaction",
+    "sys-hud"
+  ],
+  "stage": "1.5f.2",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "8ab6ae8"
+}

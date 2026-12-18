@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-5d",
+  "title": "1.5d · Shoulder framing",
+  "body": "Add contextual markers, fade near the camera and restore exploration beyond three metres with tools and progress intact. Recheck near walls.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-camera",
+    "sys-interaction"
+  ],
+  "stage": "1.5d",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "a0c1d28"
+}

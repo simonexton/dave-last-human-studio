@@ -2,11 +2,14 @@
   "id": "dave",
   "kind": "character",
   "title": "David “Dave” Pritchard",
-  "body": "David “Dave” Pritchard · 31 · Campsite\n\n\n\nA traveller who calls his dad’s old spanner “the good one”. Dave puts an impressive amount of effort into avoiding unnecessary effort. Let him be quietly competent. When a repair gets awkward, his attention sharpens and the jokes stop for a moment.\n\n- **Voice:** Short, practical, understated. A half-finished thought can do the job.\n- **Private detail:** His dad’s biscuit tin has screws sorted by size. Dave has added a fourth compartment marked “probably important”.\n- **Arc:** He first fixes a pump for his own tea. Eventually he fixes things because he knows who needs them. Give the player a chance to feel that shift before the parish offers him a job.",
+  "body": "David “Dave” Pritchard · 31 · Campsite\n\n\n\nA traveller who calls his dad’s old spanner “the good one”. Dave puts an impressive amount of effort into avoiding unnecessary effort. Let him be quietly competent. When a repair gets awkward, his attention sharpens and the jokes stop for a moment.\n\n- **Voice:** Short, practical, understated. A half-finished thought can do the job.\n- **Private detail:** His dad’s biscuit tin has screws sorted by size. Dave has added a fourth compartment marked “probably important”.\n- **Arc:** He first fixes a pump for his own tea. Eventually he fixes things because he knows who needs them. Give the player a chance to feel that shift before the parish offers him a job.\n\nPlayable V2 is live. Character approval and outstanding visual checks are tracked separately from biography.",
   "decision": "established",
   "source": "archive/docs/CHARACTERS.md",
   "links": [
-    "campsite"
+    "campsite",
+    "asset-dave-v2",
+    "asset-dave-motion",
+    "village-green"
   ],
-  "workflow": "unverified"
+  "workflow": "review"
 }

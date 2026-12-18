@@ -1,0 +1,15 @@
+{
+  "id": "decision-routes",
+  "title": "Walkable valley and optional shortcuts",
+  "body": "Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/LEVEL_DESIGN.md",
+  "links": [
+    "asset-valley-plan",
+    "asset-visitor",
+    "sys-village"
+  ],
+  "rationale": "Keep essential routes accessible before optional unlocks."
+}

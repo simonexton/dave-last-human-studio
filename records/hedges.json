@@ -2,11 +2,16 @@
   "id": "hedges",
   "kind": "task",
   "title": "2.10.7 • Hedgerows",
-  "body": "Tentative after trees.",
+  "body": "Tentative after trees.\n\nNo implementation verified.\n\n**Review** — Proposed only.",
   "decision": "proposed",
   "source": "archive/SESSION.md",
   "links": [
-    "trees"
+    "trees",
+    "asset-hedge-box",
+    "asset-hedge-hawthorn"
   ],
-  "workflow": "ideas"
+  "workflow": "ideas",
+  "stage": "2.10.7",
+  "visualReview": "Proposed only",
+  "implementation": "Proposed"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "sys-companion",
+  "title": "Following and reactions",
+  "body": "After the exchange Nigel follows for this session. Follow beyond 2.15 m, hurry beyond 3.1 m, wait for repairs. Rejoin only with both positions hidden and a clear route. Biscuit interest after 0.45 s has a 14 s cooldown. No feeding or required escort. Sliding, speed and conspicuous rejoining remain deferred.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/wildlife/nigel_companion.gd`\n- `Game/scenes/wildlife/nigel_reactions.gd`\n- `Game/scenes/wildlife/companion_stride.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/wildlife/nigel_companion.gd",
+  "links": [
+    "nigel",
+    "dave",
+    "asset-biscuit",
+    "sys-repair"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/wildlife/nigel_companion.gd",
+    "Game/scenes/wildlife/nigel_reactions.gd",
+    "Game/scenes/wildlife/companion_stride.gd"
+  ],
+  "implementation": "Present in playable build"
+}

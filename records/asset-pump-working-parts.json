@@ -2,9 +2,17 @@
   "id": "asset-pump-working-parts",
   "kind": "asset",
   "title": "pump_working_parts",
-  "body": "`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.",
+  "body": "`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.\n\nBolt, lever and outlet share the approved assembly. Godot owns dirt, webs and water. Review the in-game presentation separately.\n\nEvidence — Art/Environment/WaterPump/INDEX.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "pump",
+    "sys-repair",
+    "sys-water"
+  ],
+  "workflow": "review",
+  "artPath": "Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
+  "gamePath": "scenes/world/landmarks/village_pump.tscn",
+  "inEngine": true,
+  "currentSource": "Art/Environment/WaterPump/INDEX.md"
 }

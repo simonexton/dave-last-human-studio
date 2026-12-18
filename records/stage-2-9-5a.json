@@ -1,0 +1,20 @@
+{
+  "id": "stage-2-9-5a",
+  "title": "2.9.5a · Wooden bench",
+  "body": "Face the pump from the western Green. Set the seat at 450 mm and reserve markers for subsequent seating. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-bench",
+    "village-green",
+    "sys-village",
+    "sys-seat",
+    "asset-green-furniture"
+  ],
+  "stage": "2.9.5a",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "56579c1"
+}

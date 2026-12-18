@@ -1,0 +1,17 @@
+{
+  "id": "asset-plate-3",
+  "title": "Plate 03 · Cottages",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![Cottages](concepts/03_cottages.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/03_cottages.png",
+  "links": [
+    "village-green",
+    "asset-cottage-kit-03",
+    "asset-resident-details-03"
+  ],
+  "gamePath": "docs/concepts/03_cottages.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

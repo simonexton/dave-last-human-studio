@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-5c",
+  "title": "1.5c · Hybrid camera",
+  "body": "Explore behind Dave and move into first person for close work. V allows development comparisons. The old second E press was superseded.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved this phase per Game progress. Approval covers the historical version.\n\n**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md at a0c1d28 and current status.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md at a0c1d28 and current status",
+  "links": [
+    "sys-camera",
+    "dave"
+  ],
+  "stage": "1.5c",
+  "implementation": "Implemented",
+  "visualReview": "Player approved this phase per Game progress. Approval covers the historical version",
+  "revision": "a0c1d28"
+}

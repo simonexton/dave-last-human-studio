@@ -1,0 +1,23 @@
+{
+  "id": "asset-ground-grass",
+  "title": "Village grass base",
+  "body": "Base colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.\n\nArt files\n\n- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`\n\nGame files\n\n- `assets/materials/ground/village_grass_detail.png`\n- `assets/materials/ground/village_ground.tres`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/GroundSurfaces/INDEX.md",
+  "links": [
+    "sys-ground",
+    "village-green"
+  ],
+  "artPath": "Environment/GroundSurfaces/Source/01_Village_Grass_BaseColor.png",
+  "gamePath": "assets/materials/ground/village_grass.png",
+  "inEngine": true,
+  "gameFiles": [
+    "assets/materials/ground/village_grass_detail.png",
+    "assets/materials/ground/village_ground.tres"
+  ],
+  "artFiles": [
+    "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ]
+}

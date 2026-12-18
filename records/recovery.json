@@ -1,10 +1,19 @@
 {
   "id": "recovery",
   "kind": "task",
-  "title": "Reconcile earlier notes",
-  "body": "Review local Game progress and Art indexes. Import missing ideas from any available chat exports. Flag contradictions.",
+  "title": "Studio 1.1 · Project history and design reconciliation",
+  "body": "Local evidence reconciled on 18 December 2026. Next, review the milestone boundary and unresolved design choices with Simon. Keep game work paused.\n\n**Earlier note**\n\nReview local Game progress and Art indexes. Import missing ideas from any available chat exports. Flag contradictions.",
   "decision": "approved",
   "source": "archive/SESSION.md",
-  "links": [],
-  "workflow": "planned"
+  "links": [
+    "history-game",
+    "history-systems",
+    "history-audit",
+    "question-scope",
+    "question-review",
+    "question-rights",
+    "studio",
+    "trees"
+  ],
+  "workflow": "active"
 }

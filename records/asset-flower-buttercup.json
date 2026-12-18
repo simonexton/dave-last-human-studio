@@ -2,9 +2,15 @@
   "id": "asset-flower-buttercup",
   "kind": "asset",
   "title": "flower_buttercup",
-  "body": "`flower_buttercup` — yellow meadow scatter.",
+  "body": "`flower_buttercup` — yellow meadow scatter.\n\nProcedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.\n\nEvidence — Game/scenes/world/village/plant_mesh.gd",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "sys-plants",
+    "grass"
+  ],
+  "workflow": "done",
+  "gamePath": "scenes/world/village/village.tscn",
+  "inEngine": true,
+  "currentSource": "Game/scenes/world/village/plant_mesh.gd"
 }

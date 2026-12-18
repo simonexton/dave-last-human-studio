@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-7",
+  "title": "2.9.7 · Village fingerpost",
+  "body": "Place two rotatable blank arrows southwest of the pump. Lettering markers only. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c359108 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-fingerpost",
+    "village-green",
+    "sys-village",
+    "asset-valley-plan"
+  ],
+  "stage": "2.9.7",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c359108"
+}

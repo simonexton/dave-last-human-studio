@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-7c",
+  "title": "2.5.7c · Companion",
+  "body": "Follow Dave after the exchange with one departure line and concealed rejoins. Catch-up remains conspicuous.\n\n**Delivery** — Implemented.\n\n**Review** — Functionally accepted. Visual refinements deferred.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-companion",
+    "nigel"
+  ],
+  "stage": "2.5.7c",
+  "implementation": "Implemented",
+  "visualReview": "Functionally accepted. Visual refinements deferred",
+  "revision": "09bbf7a"
+}

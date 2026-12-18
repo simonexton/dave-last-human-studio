@@ -1,0 +1,29 @@
+{
+  "id": "asset-street-lamp",
+  "title": "Victorian street lamps",
+  "body": "Light the campsite route with five lamps and a reversible Night Mode preview. No power puzzle. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/StreetLamp/Blender/StreetLamp.blend`\n- `Environment/StreetLamp/Reference/StreetLamp_Back.png`\n- `Environment/StreetLamp/Reference/StreetLamp_Front.png`\n- `Environment/StreetLamp/Reference/StreetLamp_Left.png`\n- `Environment/StreetLamp/Reference/StreetLamp_Right.png`\n- `Environment/StreetLamp/Source/street_lamp.fbx`\n\nGame files\n\n- `scenes/world/landmarks/street_lamp.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/StreetLamp/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "campsite",
+    "sys-light"
+  ],
+  "artPath": "Environment/StreetLamp/Blender/StreetLamp.blend",
+  "gamePath": "assets/models/environment/street_lamp.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/StreetLamp/Blender/StreetLamp.blend",
+    "Environment/StreetLamp/Reference/StreetLamp_Back.png",
+    "Environment/StreetLamp/Reference/StreetLamp_Front.png",
+    "Environment/StreetLamp/Reference/StreetLamp_Left.png",
+    "Environment/StreetLamp/Reference/StreetLamp_Right.png",
+    "Environment/StreetLamp/Source/street_lamp.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/street_lamp.tscn"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sys-ground",
+  "title": "Terrain materials and route wear",
+  "body": "World-space grass and gravel share a route mask. Three stone presets use the same ground shader. Reuse terrain samples for vegetation tint and wear.\n\nEvidence at Game 6825fab\n\n- `Game/assets/materials/ground/ground.gdshader`\n- `Game/assets/materials/ground/village_routes.png`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/assets/materials/ground/ground.gdshader",
+  "links": [
+    "village-green",
+    "asset-lane-surface",
+    "asset-ground-grass",
+    "asset-cobbles",
+    "asset-flags",
+    "asset-paving"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/assets/materials/ground/ground.gdshader",
+    "Game/assets/materials/ground/village_routes.png"
+  ],
+  "implementation": "Present in playable build"
+}

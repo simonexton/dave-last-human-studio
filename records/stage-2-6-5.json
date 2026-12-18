@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-5",
+  "title": "2.6.5 · Dave · Personality",
+  "body": "Stretch after 15–30 seconds of rest and allow a complaint after three wrong attempts. Check cooldowns and interruption.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-repair",
+    "asset-dave-motion"
+  ],
+  "stage": "2.6.5",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

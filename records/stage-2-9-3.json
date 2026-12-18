@@ -1,0 +1,20 @@
+{
+  "id": "stage-2-9-3",
+  "title": "2.9.3 · Victorian street lamps",
+  "body": "Light the campsite route with five lamps and a reversible Night Mode preview. No power puzzle. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-street-lamp",
+    "village-green",
+    "sys-village",
+    "campsite",
+    "sys-light"
+  ],
+  "stage": "2.9.3",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "56579c1"
+}

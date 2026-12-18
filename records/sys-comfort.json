@@ -1,0 +1,21 @@
+{
+  "id": "sys-comfort",
+  "title": "Comfort and tea",
+  "body": "Optional rest, biscuits and tea could restore wellbeing. Suggested 0–100 scale with no initial decay. Never block repairs or penalise exploration.\n\nEvidence at Game 6825fab\n\n- `Game/docs/PROJECT_BIBLE.md`\n- `Game/docs/LEVEL_DESIGN.md`",
+  "kind": "note",
+  "decision": "proposed",
+  "workflow": "planned",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "tea",
+    "asset-biscuit",
+    "sys-seat",
+    "asset-camp-chair"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/docs/PROJECT_BIBLE.md",
+    "Game/docs/LEVEL_DESIGN.md"
+  ],
+  "implementation": "Design only"
+}

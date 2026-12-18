@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-10-4",
+  "title": "2.10.4 · Dynamic skies",
+  "body": "Establish four manual atmosphere profiles. Compare the initial rendered measurements with the subsequent grouped cloud pass.\n\n**Delivery** — Implemented.\n\n**Review** — Approved with cloud refinement. Studio labels the refinement 2.10.4b.\n\n**Evidence** — Game commit d2e2a4d and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "skies",
+    "asset-sky",
+    "sys-light"
+  ],
+  "stage": "2.10.4",
+  "implementation": "Implemented",
+  "visualReview": "Approved with cloud refinement. Studio labels the refinement 2.10.4b",
+  "revision": "d2e2a4d"
+}

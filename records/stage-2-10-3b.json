@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-10-3b",
+  "title": "2.10.3b · Daylight and rendering",
+  "body": "Balance cool fill and lighter haze with contact shadows, half-resolution SSAO, 2× MSAA and 8× anisotropy. Preserve the night palette.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved the development baseline.\n\n**Evidence** — Game commit d2e2a4d and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-light",
+    "sys-settings",
+    "decision-plates"
+  ],
+  "stage": "2.10.3b",
+  "implementation": "Implemented",
+  "visualReview": "Player approved the development baseline",
+  "revision": "d2e2a4d"
+}

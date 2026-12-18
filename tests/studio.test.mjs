@@ -59,6 +59,8 @@ it("validates links and version and rejects duplicate IDs, unsafe requests and c
 });
 it("persists board order independently of decisions, retains unknown fields and archive links, blocks stale saves", async () => {
   const { version } = await state();
+  const originalLinks = readRecords(root).find((r) => r.id === "hedges").links;
+  expect(originalLinks).toContain("trees");
   expect(
     (
       await post("save", {
@@ -86,7 +88,7 @@ it("persists board order independently of decisions, retains unknown fields and 
     expect(readRecords(root).find((r) => r.id === "hedges")).toMatchObject({
       archived,
       decision: "proposed",
-      links: ["trees"],
+      links: originalLinks,
       extra: { abc: 1 },
       boardOrder: 0,
     });

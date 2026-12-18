@@ -2,16 +2,19 @@
   "id": "phone",
   "kind": "puzzle",
   "title": "A voice on the line",
-  "body": "Restore the line. With the clock signal restored the box rings. Retry on approach.",
+  "body": "Restore the line. With the clock signal restored the box rings. Retry on approach.\n\nThe provisional clock prerequisite applies to the ringing payoff. Story evidence does not require a fixed order for restoring the line and signal. No runtime phone interaction verified.",
   "decision": "proposed",
   "source": "archive/docs/STORY_BIBLE.md",
   "links": [
     "ch2",
     "clock",
-    "high-street"
+    "high-street",
+    "asset-telephone-box",
+    "question-3"
   ],
   "workflow": "unverified",
   "requires": [
     "clock"
-  ]
+  ],
+  "unresolved": "Confirm whether to represent the call separately from the line repair."
 }

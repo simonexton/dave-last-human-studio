@@ -1,0 +1,20 @@
+{
+  "id": "asset-ui-g",
+  "title": "Menu and settings captures",
+  "body": "Historical PNGs of Phase 1.5g. Later interface work supersedes these views.\n\nGame files\n\n- `docs/phase_1_5g/confirmation.png`\n- `docs/phase_1_5g/main_menu.png`\n- `docs/phase_1_5g/pause.png`\n- `docs/phase_1_5g/settings.png`",
+  "kind": "asset",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/docs/phase_1_5g/main_menu.png",
+  "links": [
+    "sys-menus"
+  ],
+  "gamePath": "docs/phase_1_5g/main_menu.png",
+  "inEngine": false,
+  "gameFiles": [
+    "docs/phase_1_5g/confirmation.png",
+    "docs/phase_1_5g/main_menu.png",
+    "docs/phase_1_5g/pause.png",
+    "docs/phase_1_5g/settings.png"
+  ]
+}

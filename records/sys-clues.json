@@ -1,0 +1,22 @@
+{
+  "id": "sys-clues",
+  "title": "Quests, clues and world changes",
+  "body": "Track stable IDs for clues, repairs, shortcuts and rewards. Keep essential clues recoverable without optional residents. No general quest tracker verified.\n\nEvidence at Game 6825fab\n\n- `Game/docs/PROJECT_BIBLE.md`\n- `Game/docs/LEVEL_DESIGN.md`",
+  "kind": "note",
+  "decision": "proposed",
+  "workflow": "planned",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "continuity-and-implementation",
+    "ch1",
+    "ch5",
+    "sys-save",
+    "sys-van"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/docs/PROJECT_BIBLE.md",
+    "Game/docs/LEVEL_DESIGN.md"
+  ],
+  "implementation": "Design only"
+}

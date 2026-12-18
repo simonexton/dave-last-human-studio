@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-5-7d",
+  "title": "2.5.7d · Tracking and reactions",
+  "body": "Track Dave from the sip and finish dialogue off camera. Add crowd avoidance and occasional tool reactions. Sliding, speed and reunions remain unresolved.\n\n**Delivery** — Behaviour implemented, refinement deferred.\n\n**Review** — Reviewed and deferred.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "paused",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-companion",
+    "nigel",
+    "question-review"
+  ],
+  "stage": "2.5.7d",
+  "implementation": "Behaviour implemented, refinement deferred",
+  "visualReview": "Reviewed and deferred",
+  "revision": "09bbf7a"
+}

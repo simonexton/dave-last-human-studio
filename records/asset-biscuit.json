@@ -1,0 +1,24 @@
+{
+  "id": "asset-biscuit",
+  "title": "Digestive biscuit",
+  "body": "Slot 4 can interest Nigel. Both views. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Tools/Biscuit/Blender/Biscuit_Candidate.blend`\n- `Tools/Biscuit/Reference/Biscuit_Front.png`\n- `Tools/Biscuit/Reference/Biscuit_Side.png`\n- `Tools/Biscuit/Source/biscuit.fbx`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Tools/Biscuit/INDEX.md",
+  "links": [
+    "asset-tools",
+    "sys-inventory",
+    "nigel"
+  ],
+  "artPath": "Tools/Biscuit/Blender/Biscuit_Candidate.blend",
+  "gamePath": "assets/models/tools/biscuit.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Tools/Biscuit/Blender/Biscuit_Candidate.blend",
+    "Tools/Biscuit/Reference/Biscuit_Front.png",
+    "Tools/Biscuit/Reference/Biscuit_Side.png",
+    "Tools/Biscuit/Source/biscuit.fbx"
+  ],
+  "gameFiles": []
+}

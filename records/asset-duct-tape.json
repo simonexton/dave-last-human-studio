@@ -1,0 +1,23 @@
+{
+  "id": "asset-duct-tape",
+  "title": "Duct tape",
+  "body": "Slot 3 is a held roll. Both views. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Tools/DuctTape/Blender/DuctTape.blend`\n- `Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png`\n- `Tools/DuctTape/Source/duct_tape.fbx`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Tools/DuctTape/INDEX.md",
+  "links": [
+    "asset-tools",
+    "sys-inventory",
+    "dave"
+  ],
+  "artPath": "Tools/DuctTape/Blender/DuctTape.blend",
+  "gamePath": "assets/models/tools/duct_tape.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Tools/DuctTape/Blender/DuctTape.blend",
+    "Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png",
+    "Tools/DuctTape/Source/duct_tape.fbx"
+  ],
+  "gameFiles": []
+}

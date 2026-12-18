@@ -1,0 +1,26 @@
+{
+  "id": "asset-tree-concepts",
+  "title": "Somerset tree concepts",
+  "body": "Oak, Village Green and species sheets plus modular trunk and foliage studies. Pollarded willow, horse chestnut, silver birch, apple and weeping willow remain candidates. Only the two English oak variants have verified production GLBs here.\n\nArt files\n\n- `Environment/Trees/Concepts/01_Muddlecombe_Oak.png`\n- `Environment/Trees/Concepts/02_Village_Green.png`\n- `Environment/Trees/Concepts/03_Trees_of_Somerset.png`\n- `Environment/Trees/Modular_Oak/01_Trunk.png`\n- `Environment/Trees/Modular_Oak/02_Foliage.png`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Art/Environment/Trees/INDEX.md",
+  "links": [
+    "hero",
+    "thin",
+    "asset-tree-willow-pollard",
+    "asset-tree-apple-blossom",
+    "asset-tree-birch",
+    "asset-tree-oak-a"
+  ],
+  "artPath": "Environment/Trees/Concepts/03_Trees_of_Somerset.png",
+  "artFiles": [
+    "Environment/Trees/Concepts/01_Muddlecombe_Oak.png",
+    "Environment/Trees/Concepts/02_Village_Green.png",
+    "Environment/Trees/Concepts/03_Trees_of_Somerset.png",
+    "Environment/Trees/Modular_Oak/01_Trunk.png",
+    "Environment/Trees/Modular_Oak/02_Foliage.png"
+  ],
+  "inEngine": false
+}

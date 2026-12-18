@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-3",
+  "title": "2.3 · Valley layout B",
+  "body": "Propose a 500 × 500 m route across eight districts. Test gradients, sightlines, seams and camera clearance if separately authorised.\n\n**Delivery** — Design documentation delivered.\n\n**Review** — Opening greybox awaits separate authorisation.\n\n**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/AGENTS.md",
+  "links": [
+    "decision-routes",
+    "asset-valley-plan",
+    "sys-village"
+  ],
+  "stage": "2.3",
+  "implementation": "Design documentation delivered",
+  "visualReview": "Opening greybox awaits separate authorisation",
+  "revision": "8ab6ae8"
+}

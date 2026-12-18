@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-5b",
+  "title": "1.5b · Wildlife encounter",
+  "body": "Reward successful operation with a mallard visit. Gate dialogue by distance and visibility and unlock four inspections.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved this phase per Game progress. Approval covers the historical version.\n\n**Evidence** — Game commit fc0d989 and Game/PROGRESS.md at fc0d989 and current status.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md at fc0d989 and current status",
+  "links": [
+    "sys-encounter",
+    "nigel"
+  ],
+  "stage": "1.5b",
+  "implementation": "Implemented",
+  "visualReview": "Player approved this phase per Game progress. Approval covers the historical version",
+  "revision": "fc0d989"
+}

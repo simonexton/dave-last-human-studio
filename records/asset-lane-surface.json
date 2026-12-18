@@ -2,9 +2,23 @@
   "id": "asset-lane-surface",
   "kind": "asset",
   "title": "lane_surface",
-  "body": "`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.",
+  "body": "`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.\n\nBase colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.\n\nArt files\n\n- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`\n\nGame files\n\n- `assets/materials/ground/golden_gravel_detail.png`\n- `assets/materials/ground/village_ground.tres`\n\nEvidence — Art/Environment/GroundSurfaces/INDEX.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "sys-ground",
+    "village-green"
+  ],
+  "workflow": "review",
+  "artPath": "Environment/GroundSurfaces/Source/02_Golden_Gravel_BaseColor.png",
+  "gamePath": "assets/materials/ground/golden_gravel.png",
+  "inEngine": true,
+  "gameFiles": [
+    "assets/materials/ground/golden_gravel_detail.png",
+    "assets/materials/ground/village_ground.tres"
+  ],
+  "artFiles": [
+    "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ],
+  "currentSource": "Art/Environment/GroundSurfaces/INDEX.md"
 }

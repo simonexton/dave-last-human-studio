@@ -1,0 +1,18 @@
+{
+  "id": "question-walk",
+  "title": "Whose traces belong on the first walk?",
+  "body": "The character draft suggests Brenda’s notice, Colin’s repair tag and a shelf detail. Confirm which residents to introduce while keeping the pump accessible without reading any of them.",
+  "kind": "question",
+  "decision": "open",
+  "workflow": "review",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "detail-1",
+    "detail-2",
+    "detail-3",
+    "campsite",
+    "village-green",
+    "ch1"
+  ],
+  "conflict": false
+}

@@ -2,9 +2,15 @@
   "id": "skies",
   "kind": "task",
   "title": "2.10.4b • Skies",
-  "body": "Preserve Morning, Afternoon, Sunset and Night profiles.",
+  "body": "Preserve Morning, Afternoon, Sunset and Night profiles.\n\nOverlapping cloud domes, stereographic projection and slope lighting soften sunset and night. Game groups this pass under 2.10.4.\n\n**Review** — Approved with cloud refinement. See Game/PROGRESS.md at 6825fab.",
   "decision": "approved",
   "source": "archive/SESSION.md",
-  "links": [],
-  "workflow": "done"
+  "links": [
+    "asset-sky",
+    "sys-light"
+  ],
+  "workflow": "done",
+  "stage": "2.10.4b",
+  "visualReview": "Approved with cloud refinement",
+  "implementation": "Integrated"
 }

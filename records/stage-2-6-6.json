@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-6",
+  "title": "2.6.6 · Dave · Open hand",
+  "body": "Replace the green guide with a Q tile. Hide the optional wheel reminder during speech, repair and controls help.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-hud",
+    "asset-open-hand"
+  ],
+  "stage": "2.6.6",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

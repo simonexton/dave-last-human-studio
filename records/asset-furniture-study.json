@@ -1,0 +1,15 @@
+{
+  "id": "asset-furniture-study",
+  "title": "Village furniture · study 07",
+  "body": "External PNG for comparing village props. No separate approval established.",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Art/Environment/07_Village_Furniture.png",
+  "links": [
+    "village-green",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/07_Village_Furniture.png",
+  "inEngine": false
+}

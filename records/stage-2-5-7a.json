@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-7a",
+  "title": "2.5.7a · Nigel in Godot",
+  "body": "Check the ten actions, 24 fps export, scale beside Dave and drinking contact in the F6 scene. Monitor foot slip.\n\n**Delivery** — Godot screen test delivered.\n\n**Review** — F6 approved in subsequent progress and Art index.\n\n**Evidence** — Game commit c7acf4b and Art/Characters/Nigel/INDEX.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Art/Characters/Nigel/INDEX.md",
+  "links": [
+    "asset-nigel-v2",
+    "asset-dave-v2"
+  ],
+  "stage": "2.5.7a",
+  "implementation": "Godot screen test delivered",
+  "visualReview": "F6 approved in subsequent progress and Art index",
+  "revision": "c7acf4b"
+}

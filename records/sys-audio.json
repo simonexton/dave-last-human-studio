@@ -1,0 +1,23 @@
+{
+  "id": "sys-audio",
+  "title": "Ambience, wildlife and repair audio",
+  "body": "Master mixes SFX, Ambience and UI. The pump has six positional players with generated defaults. Verify audibility on speakers. Countryside, duck and interface feedback have separate controllers.\n\nEvidence at Game 6825fab\n\n- `Game/default_bus_layout.tres`\n- `Game/scenes/world/landmarks/pump_audio.gd`\n- `Game/scenes/wildlife/duck_audio.gd`\n- `Game/scenes/ui/main_menu/countryside_audio.gd`\n- `Game/scenes/ui/hud/hud_audio.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/default_bus_layout.tres",
+  "links": [
+    "pump",
+    "nigel",
+    "sys-hud"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/default_bus_layout.tres",
+    "Game/scenes/world/landmarks/pump_audio.gd",
+    "Game/scenes/wildlife/duck_audio.gd",
+    "Game/scenes/ui/main_menu/countryside_audio.gd",
+    "Game/scenes/ui/hud/hud_audio.gd"
+  ],
+  "implementation": "Present in playable build"
+}

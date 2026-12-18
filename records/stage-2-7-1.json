@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-7-1",
+  "title": "2.7.1 · Adjustable spanner",
+  "body": "Replace the proxy in both views. Check grip, bolt alignment and unequip transitions.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-spanner",
+    "sys-inventory",
+    "pump"
+  ],
+  "stage": "2.7.1",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

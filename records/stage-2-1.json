@@ -1,0 +1,23 @@
+{
+  "id": "stage-2-1",
+  "title": "2.1 · World and story",
+  "body": "Set out five chapters and the village mystery. Preserve the local resolution and leave the world beyond the valley open.\n\n**Delivery** — Design documentation delivered.\n\n**Review** — Story arc approved. Visitor illustration guides mood.\n\n**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/AGENTS.md",
+  "links": [
+    "the-answer-we-know",
+    "continuity-and-implementation",
+    "ending",
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5"
+  ],
+  "stage": "2.1",
+  "implementation": "Design documentation delivered",
+  "visualReview": "Story arc approved. Visitor illustration guides mood",
+  "revision": "8ab6ae8"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sys-encounter",
+  "title": "Nigel’s first drink",
+  "body": "After Dave’s running-water observation, Nigel approaches the basin. Proximity and visibility start the exchange. Once started it can finish off camera. The Mac signal fix passed headless checks. Rendered Mac review remains open.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/main/main.tscn`\n- `Game/scenes/wildlife/duck_encounter.gd`\n- `Game/scenes/wildlife/nigel_route.gd`\n\nApproach timing in Game/PROGRESS.md is 17.7 seconds including pauses. Nigel walks at 0.26 m/s and hurries at 1.05 m/s. Watch the right basin within five metres to start the sip.",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/main/main.tscn",
+  "links": [
+    "nigel",
+    "pump",
+    "asset-nigel-v2",
+    "sys-companion",
+    "village-green"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/main/main.tscn",
+    "Game/scenes/wildlife/duck_encounter.gd",
+    "Game/scenes/wildlife/nigel_route.gd"
+  ],
+  "implementation": "Present in playable build"
+}

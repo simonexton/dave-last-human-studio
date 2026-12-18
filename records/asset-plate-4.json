@@ -1,0 +1,19 @@
+{
+  "id": "asset-plate-4",
+  "title": "Plate 04 · High Street",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![High Street](concepts/04_high_street.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/04_high_street.png",
+  "links": [
+    "high-street",
+    "asset-high-street-04",
+    "asset-shop-props-04",
+    "phone",
+    "bakery"
+  ],
+  "gamePath": "docs/concepts/04_high_street.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

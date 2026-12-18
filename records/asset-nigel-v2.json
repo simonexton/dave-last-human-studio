@@ -2,9 +2,29 @@
   "id": "asset-nigel-v2",
   "kind": "asset",
   "title": "nigel_v2",
-  "body": "`nigel_v2` · Plate 01 · Hero wildlife",
+  "body": "`nigel_v2` · Plate 01 · Hero wildlife\n\nApproved Blender master 2.5.6c and F6 export 2.5.7a. Ten actions, 12 bones, 550 mm at 24 fps. Separate menu and gameplay playback. Live appearance, scale and low basin initially accepted. Locomotion and companion movement remain open. Rights unresolved. Historical shared reel at Characters/Nigel/Review/Latest.mp4.\n\nArt files\n\n- `Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb`\n- `Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png`\n- `Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx`\n- `Characters/Nigel/Source/Nigel_V2.blend`\n\nGame files\n\n- `scenes/characters/nigel/nigel_v2.tscn`\n- `scenes/wildlife/nigel.tscn`\n\nEvidence — Art/Characters/Nigel/INDEX.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "nigel",
+    "sys-encounter",
+    "sys-companion",
+    "stage-2-5-6c",
+    "stage-2-5-7a"
+  ],
+  "workflow": "review",
+  "artPath": "Characters/Nigel/Blender/Nigel_V2_Approved.blend",
+  "gamePath": "assets/models/characters/nigel/nigel_v2.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb",
+    "Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png",
+    "Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx",
+    "Characters/Nigel/Source/Nigel_V2.blend"
+  ],
+  "gameFiles": [
+    "scenes/characters/nigel/nigel_v2.tscn",
+    "scenes/wildlife/nigel.tscn"
+  ],
+  "currentSource": "Art/Characters/Nigel/INDEX.md"
 }

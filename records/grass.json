@@ -2,11 +2,16 @@
   "id": "grass",
   "kind": "task",
   "title": "2.10.5b • Living vegetation",
-  "body": "Appearance and wind approved. Night 5120 × 2160 pump 8.55 ms, meadow 9.67 ms. Reported 25,338 instances, about 742k triangles before culling.",
+  "body": "Appearance and wind approved. Night 5120 × 2160 pump 8.55 ms, meadow 9.67 ms. Reported 25,338 instances, about 742k triangles before culling.\n\nFive flower species, denser turf and gentle wind in Play and menu. Figures above predate the oak pass.\n\n**Review** — Appearance and wind approved. See Game/PROGRESS.md at 6825fab.",
   "decision": "approved",
   "source": "archive/SESSION.md",
   "links": [
-    "village-green"
+    "village-green",
+    "sys-plants",
+    "asset-grass-meadow"
   ],
-  "workflow": "done"
+  "workflow": "done",
+  "stage": "2.10.5b",
+  "visualReview": "Appearance and wind approved",
+  "implementation": "Integrated"
 }

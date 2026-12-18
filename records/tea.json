@@ -2,13 +2,17 @@
   "id": "tea",
   "kind": "puzzle",
   "title": "The first mug",
-  "body": "Fill a carrier from the spout, make tea at the van and hear the delayed radio request.",
+  "body": "Fill a carrier from the spout, make tea at the van and hear the delayed radio request.\n\nReturn, brewing and radio reward remain proposals. The playable chain currently ends with water and Nigel.",
   "decision": "proposed",
   "source": "archive/docs/STORY_BIBLE.md",
   "links": [
     "ch1",
     "campsite",
-    "pump"
+    "pump",
+    "asset-van-tea-set",
+    "asset-van-radio",
+    "dave",
+    "detail-3"
   ],
   "workflow": "unverified",
   "requires": [

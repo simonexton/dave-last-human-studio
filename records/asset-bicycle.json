@@ -1,0 +1,28 @@
+{
+  "id": "asset-bicycle",
+  "title": "Vintage bicycle",
+  "body": "Park a bicycle south of the bench. Rebuilt spokes and separate parts support close inspection. Riding remains an idea. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Bicycle/Blender/Bicycle.blend`\n- `Environment/Bicycle/Reference/Bicycle_Back.png`\n- `Environment/Bicycle/Reference/Bicycle_Front.png`\n- `Environment/Bicycle/Reference/Bicycle_Left.png`\n- `Environment/Bicycle/Reference/Bicycle_Right.png`\n- `Environment/Bicycle/Source/bicycle.fbx`\n\nGame files\n\n- `scenes/world/landmarks/bicycle.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Bicycle/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "decision-routes"
+  ],
+  "artPath": "Environment/Bicycle/Blender/Bicycle.blend",
+  "gamePath": "assets/models/environment/bicycle.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Bicycle/Blender/Bicycle.blend",
+    "Environment/Bicycle/Reference/Bicycle_Back.png",
+    "Environment/Bicycle/Reference/Bicycle_Front.png",
+    "Environment/Bicycle/Reference/Bicycle_Left.png",
+    "Environment/Bicycle/Reference/Bicycle_Right.png",
+    "Environment/Bicycle/Source/bicycle.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/bicycle.tscn"
+  ]
+}

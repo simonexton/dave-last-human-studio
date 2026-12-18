@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-5b",
+  "title": "2.5.5b · Nigel · Everyday walk",
+  "body": "Compare travel and cadence for a more relaxed waddle while retaining the first test.\n\nHistorical evidence in Art/Characters/Nigel/History/2.5.5b_Waddle_comparison/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Waddle_Test_002/Review.md. See the later live stages for remaining motion issues.\n\n**Delivery** — Blender test documented by Art history.\n\n**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/history/Nigel_Stage_2.5.5b.md",
+  "links": [
+    "asset-nigel-v2",
+    "nigel",
+    "sys-encounter"
+  ],
+  "stage": "2.5.5b",
+  "implementation": "Blender test documented by Art history",
+  "visualReview": "Checkpoint preserved. Separate player sign-off unconfirmed"
+}

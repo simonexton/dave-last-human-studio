@@ -1,0 +1,18 @@
+{
+  "id": "question-review",
+  "title": "Which later visual reviews are on record?",
+  "body": "Game progress records 2.5.7a approval after the older Art/Characters/Nigel/Review/Review.md marked it pending. The character index still calls 2.5.7d pending. Game records deferral after review. Sitting is listed as deferred in technical debt despite 2.9.5b initial acceptance. Confirm any later movement, seating, pump, tool, ground or furniture verdicts. Keep oak review paused.",
+  "kind": "question",
+  "decision": "open",
+  "workflow": "review",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "nigel",
+    "dave",
+    "sys-seat",
+    "trees",
+    "asset-tools",
+    "asset-pump-body"
+  ],
+  "conflict": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "sys-seat",
+  "title": "Resting on the bench",
+  "body": "Approach, turn, lower, rest and occasionally think after 15–30 seconds. Constrain orbit while seated and restore tools on rising. Click, move or press Space to stand. No comfort award verified.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/player/bench_session.gd`\n- `Game/scenes/world/landmarks/bench.tscn`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/player/bench_session.gd",
+  "links": [
+    "dave",
+    "asset-bench",
+    "asset-dave-motion",
+    "sys-camera",
+    "village-green"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/player/bench_session.gd",
+    "Game/scenes/world/landmarks/bench.tscn"
+  ],
+  "implementation": "Present in playable build"
+}

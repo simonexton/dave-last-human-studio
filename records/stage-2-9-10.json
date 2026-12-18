@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-10",
+  "title": "2.9.10 · Vintage bicycle",
+  "body": "Park a bicycle south of the bench. Rebuilt spokes and separate parts support close inspection. Riding remains an idea. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c359108 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-bicycle",
+    "village-green",
+    "sys-village",
+    "decision-routes"
+  ],
+  "stage": "2.9.10",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c359108"
+}

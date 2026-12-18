@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-10-2",
+  "title": "2.10.2 · Stone surfaces",
+  "body": "Test cobbles and flags at Mill Cottage and irregular paving at the pump with shared shader presets. Check scale and repetition.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 4b0f427 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-cobbles",
+    "asset-flags",
+    "asset-paving",
+    "sys-ground"
+  ],
+  "stage": "2.10.2",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "4b0f427"
+}

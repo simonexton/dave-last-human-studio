@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-6c",
+  "title": "2.5.6c · Nigel · Gestures",
+  "body": "Add tail wiggle and wing ruffle while preserving the measured drink. This is the approved Blender checkpoint.\n\nHistorical evidence in Art/Characters/Nigel/History/2.5.6c_Gestures/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Gestures_Test_001/Review.md. See the later live stages for remaining motion issues.\n\n**Delivery** — Blender test documented by Art history.\n\n**Review** — Blender master approved.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/history/Nigel_Stage_2.5.6c.md",
+  "links": [
+    "asset-nigel-v2",
+    "nigel",
+    "sys-encounter"
+  ],
+  "stage": "2.5.6c",
+  "implementation": "Blender test documented by Art history",
+  "visualReview": "Blender master approved"
+}

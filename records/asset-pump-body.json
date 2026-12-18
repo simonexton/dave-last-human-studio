@@ -2,9 +2,30 @@
   "id": "asset-pump-body",
   "kind": "asset",
   "title": "pump_body",
-  "body": "`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.",
+  "body": "`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.\n\nThe approved 2.7.5b assembly replaced 2.7.5a. The F5 version is 2.7.5c. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/WaterPump/Blender/WaterPump_2.7.5a.blend`\n- `Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend`\n- `Environment/WaterPump/References/Green and gold pump side view-4.png`\n- `Environment/WaterPump/References/Mirrored green prop with brass spout-8.png`\n- `Environment/WaterPump/References/Plain-back view of green pump body-6.png`\n- `Environment/WaterPump/References/Victorian teal water pump body-1.png`\n- `Environment/WaterPump/Source/pump.fbx`\n\nGame files\n\n- `scenes/world/landmarks/village_pump.tscn`\n\nEvidence — Art/Environment/WaterPump/INDEX.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "pump",
+    "village-green",
+    "asset-pump-working-parts",
+    "detail-2"
+  ],
+  "workflow": "review",
+  "artPath": "Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
+  "gamePath": "assets/models/environment/water_pump.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/WaterPump/Blender/WaterPump_2.7.5a.blend",
+    "Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
+    "Environment/WaterPump/References/Green and gold pump side view-4.png",
+    "Environment/WaterPump/References/Mirrored green prop with brass spout-8.png",
+    "Environment/WaterPump/References/Plain-back view of green pump body-6.png",
+    "Environment/WaterPump/References/Victorian teal water pump body-1.png",
+    "Environment/WaterPump/Source/pump.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/village_pump.tscn"
+  ],
+  "currentSource": "Art/Environment/WaterPump/INDEX.md"
 }

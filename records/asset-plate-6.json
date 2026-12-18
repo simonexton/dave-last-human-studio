@@ -1,0 +1,28 @@
+{
+  "id": "asset-plate-6",
+  "title": "Plate 06 · Boundaries",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![Boundaries](concepts/06_boundaries.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/06_boundaries.png",
+  "links": [
+    "asset-wall-stone-corner",
+    "asset-wall-stone-slope",
+    "asset-wall-stone-straight-a",
+    "asset-gate-cottage",
+    "asset-gate-farm",
+    "asset-gate-footpath",
+    "asset-gate-iron",
+    "asset-post-limestone",
+    "asset-stile-timber",
+    "asset-hedge-box",
+    "asset-hedge-hawthorn",
+    "asset-fence-hazel",
+    "asset-fence-picket",
+    "asset-fence-rail"
+  ],
+  "gamePath": "docs/concepts/06_boundaries.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

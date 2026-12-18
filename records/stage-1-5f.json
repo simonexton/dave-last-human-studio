@@ -1,0 +1,16 @@
+{
+  "id": "stage-1-5f",
+  "title": "1.5f · Gameplay HUD",
+  "body": "Make illustrated slots, H controls, subtitles and repair progress legible at different scales. Check hint timing.\n\n**Delivery** — Implemented.\n\n**Review** — Pending at a0c1d28. Later approval names 1.5f.1 only.\n\n**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-hud"
+  ],
+  "stage": "1.5f",
+  "implementation": "Implemented",
+  "visualReview": "Pending at a0c1d28. Later approval names 1.5f.1 only",
+  "revision": "a0c1d28"
+}

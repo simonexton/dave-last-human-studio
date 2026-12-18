@@ -2,9 +2,13 @@
   "id": "asset-green-furniture",
   "kind": "asset",
   "title": "green_furniture",
-  "body": "`green_furniture` — parish board, bench and editable repair tag. Leave Nigel’s path open.",
+  "body": "`green_furniture` — parish board, bench and editable repair tag. Leave Nigel’s path open.\n\nBench and blank board are live. The proposed repair tag remains unverified.",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
+  "links": [
+    "asset-bench",
+    "asset-noticeboard",
+    "detail-2"
+  ],
   "workflow": "unverified"
 }

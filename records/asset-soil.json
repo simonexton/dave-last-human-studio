@@ -1,0 +1,15 @@
+{
+  "id": "asset-soil",
+  "title": "Planter soil",
+  "body": "Optional separate mesh mounted in the barrel scene.",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/BarrelPlanter/INDEX.md",
+  "links": [
+    "asset-barrel-planter"
+  ],
+  "artPath": "Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
+  "gamePath": "assets/models/environment/barrel_soil.glb",
+  "inEngine": true
+}

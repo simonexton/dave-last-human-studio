@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-2",
+  "title": "2.6.2 · Dave · Repair laugh",
+  "body": "Hide the tool for an interruptible 5.58 s reaction after third-person completion. Keep the selected slot.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-repair",
+    "asset-dave-motion"
+  ],
+  "stage": "2.6.2",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

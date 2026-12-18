@@ -2,12 +2,21 @@
   "id": "hero",
   "kind": "asset",
   "title": "English Oak Hero",
-  "body": "Original GLB reported by Simon. Verify locally.",
+  "body": "Verified GLB and editable derivative. 209,896 runtime triangles. Broad canopy on the Green approach and east of the meadow. Two temporary instances. Review paused.\n\nArt files\n\n- `Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend`\n- `Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png`\n\nEvidence — Art/Environment/Trees/INDEX.md\n\n**Earlier note**\n\nOriginal GLB reported by Simon. Verify locally.",
   "decision": "working",
   "source": "archive/SESSION.md",
   "links": [
-    "trees"
+    "trees",
+    "sys-trees",
+    "asset-tree-oak-a"
   ],
   "workflow": "paused",
-  "artPath": "Environment/Trees/English_Oak_Hero/english_oak_hero.glb"
+  "artPath": "Environment/Trees/English_Oak_Hero/english_oak_hero.glb",
+  "gamePath": "assets/models/environment/english_oak_hero.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend",
+    "Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png"
+  ],
+  "currentSource": "Art/Environment/Trees/INDEX.md"
 }

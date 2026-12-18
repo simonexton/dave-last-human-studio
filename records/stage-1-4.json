@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-4",
+  "title": "1.4 · Tactile repair",
+  "body": "Restore the pump through four seconds of cleaning followed by three aimed turns. Losing aim pauses progress.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved this phase per Game progress. Approval covers the historical version.\n\n**Evidence** — Game commit d653d68 and Game/PROGRESS.md at b3aade7 and current status.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md at b3aade7 and current status",
+  "links": [
+    "sys-repair",
+    "pump"
+  ],
+  "stage": "1.4",
+  "implementation": "Implemented",
+  "visualReview": "Player approved this phase per Game progress. Approval covers the historical version",
+  "revision": "d653d68"
+}

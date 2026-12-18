@@ -1,0 +1,20 @@
+{
+  "id": "sys-movement",
+  "title": "Movement and jump",
+  "body": "One player handles WASD, Shift sprint and Space. Walk at 2.6 m/s, sprint at 5.5. Preserve momentum, buffer jumps and select landing clips from vertical speed. Walking off edges skips takeoff.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/player/player.gd`\n- `Game/scenes/characters/dave/dave_motion.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/player/player.gd",
+  "links": [
+    "dave",
+    "asset-dave-motion",
+    "sys-camera"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/player/player.gd",
+    "Game/scenes/characters/dave/dave_motion.gd"
+  ],
+  "implementation": "Present in playable build"
+}

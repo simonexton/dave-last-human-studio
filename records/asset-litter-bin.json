@@ -1,0 +1,28 @@
+{
+  "id": "asset-litter-bin",
+  "title": "Litter bin",
+  "body": "Test a recessed liner and cylindrical collider between board and bench. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/LitterBin/Blender/LitterBin.blend`\n- `Environment/LitterBin/Reference/LitterBin_Back.png`\n- `Environment/LitterBin/Reference/LitterBin_Front.png`\n- `Environment/LitterBin/Reference/LitterBin_Left.png`\n- `Environment/LitterBin/Reference/LitterBin_Right.png`\n- `Environment/LitterBin/Source/litter_bin.fbx`\n\nGame files\n\n- `scenes/world/landmarks/litter_bin.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/LitterBin/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/LitterBin/Blender/LitterBin.blend",
+  "gamePath": "assets/models/environment/litter_bin.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/LitterBin/Blender/LitterBin.blend",
+    "Environment/LitterBin/Reference/LitterBin_Back.png",
+    "Environment/LitterBin/Reference/LitterBin_Front.png",
+    "Environment/LitterBin/Reference/LitterBin_Left.png",
+    "Environment/LitterBin/Reference/LitterBin_Right.png",
+    "Environment/LitterBin/Source/litter_bin.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/litter_bin.tscn"
+  ]
+}

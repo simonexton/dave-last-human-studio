@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-5b",
+  "title": "2.9.5b · Sitting and standing",
+  "body": "Fade the inventory, constrain the seated orbit and ease the thoughtful elbow towards the thigh. Verify transitions and repeat seating.\n\n**Delivery** — Implemented.\n\n**Review** — Initial pass accepted. Revised camera, HUD and elbow await review.\n\n**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-bench",
+    "asset-dave-motion",
+    "sys-seat",
+    "dave"
+  ],
+  "stage": "2.9.5b",
+  "implementation": "Implemented",
+  "visualReview": "Initial pass accepted. Revised camera, HUD and elbow await review",
+  "revision": "56579c1"
+}

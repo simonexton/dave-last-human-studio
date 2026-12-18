@@ -1,0 +1,22 @@
+{
+  "id": "sys-camera",
+  "title": "Exploration and repair cameras",
+  "body": "Third-person orbit uses 65° and defaults to 3.5 m. Obstructions retract the arm without changing the preference. V toggles development views. Repair returns to the previous view. The close fade uses matching pixel discard across layers. Check sleeve intersections.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/player/orbit_camera.gd`\n- `Game/scenes/player/perspective.gd`\n- `Game/scenes/characters/dave/close_fade.gdshader`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/player/orbit_camera.gd",
+  "links": [
+    "dave",
+    "pump",
+    "sys-settings",
+    "asset-dave-v2"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/player/orbit_camera.gd",
+    "Game/scenes/player/perspective.gd",
+    "Game/scenes/characters/dave/close_fade.gdshader"
+  ],
+  "implementation": "Present in playable build"
+}

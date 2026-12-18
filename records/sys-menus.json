@@ -1,0 +1,24 @@
+{
+  "id": "sys-menus",
+  "title": "Startup, pause and session reset",
+  "body": "F5 starts the menu with independent wildlife and ambience. Play starts fresh. Escape exits repair before pause. Confirm abandonment or quit. SceneFade owns transitions. Standing Dave and logo remain temporary.\n\nEvidence at Game 6825fab\n\n- `Game/project.godot`\n- `Game/scenes/ui/main_menu/main_menu.tscn`\n- `Game/scenes/ui/pause/pause_menu.tscn`\n- `Game/scripts/autoload/scene_fade.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/project.godot",
+  "links": [
+    "sys-settings",
+    "sys-audio",
+    "dave",
+    "nigel",
+    "sys-save"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/project.godot",
+    "Game/scenes/ui/main_menu/main_menu.tscn",
+    "Game/scenes/ui/pause/pause_menu.tscn",
+    "Game/scripts/autoload/scene_fade.gd"
+  ],
+  "implementation": "Present in playable build"
+}

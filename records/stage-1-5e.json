@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-5e",
+  "title": "1.5e · Dave V2",
+  "body": "Blend four actions on the 1.75 m rig and retain procedural fallback. Original export chain remains uncertain.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-dave-v2",
+    "dave"
+  ],
+  "stage": "1.5e",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "a0c1d28"
+}

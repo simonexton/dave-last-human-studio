@@ -1,0 +1,22 @@
+{
+  "id": "sys-van",
+  "title": "Campervan upgrades",
+  "body": "A return loop could reveal a radio, kettle, souvenirs and workbench rewards. Van relocation remains undecided.\n\nEvidence at Game 6825fab\n\n- `Game/docs/PROJECT_BIBLE.md`\n- `Game/docs/LEVEL_DESIGN.md`",
+  "kind": "note",
+  "decision": "proposed",
+  "workflow": "planned",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "tea",
+    "asset-van-radio",
+    "asset-van-interior",
+    "asset-van-tea-set",
+    "campsite"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/docs/PROJECT_BIBLE.md",
+    "Game/docs/LEVEL_DESIGN.md"
+  ],
+  "implementation": "Design only"
+}

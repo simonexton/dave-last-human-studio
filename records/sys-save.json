@@ -1,0 +1,20 @@
+{
+  "id": "sys-save",
+  "title": "Saving game progress",
+  "body": "Preferences persist today. Repairs, water and companionship reset between sessions. Local versioned saves and later cloud support remain design goals.\n\nEvidence at Game 6825fab\n\n- `Game/docs/PROJECT_BIBLE.md`\n- `Game/docs/LEVEL_DESIGN.md`",
+  "kind": "note",
+  "decision": "proposed",
+  "workflow": "planned",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "pump",
+    "sys-companion",
+    "sys-settings"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/docs/PROJECT_BIBLE.md",
+    "Game/docs/LEVEL_DESIGN.md"
+  ],
+  "implementation": "Design only"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "decision-tone",
+  "title": "Quiet Somerset mystery",
+  "body": "Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.",
+  "kind": "decision",
+  "decision": "established",
+  "workflow": "unverified",
+  "source": "archive/SESSION.md",
+  "links": [
+    "dave",
+    "nigel",
+    "tea",
+    "pump",
+    "ending"
+  ],
+  "rationale": "Support unhurried exploration and harmless experimentation."
+}

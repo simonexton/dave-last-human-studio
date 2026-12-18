@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-5c",
+  "title": "2.5.5c · Nigel · Rest",
+  "body": "Introduce idle motion and test transitions at selected contact phases on flat ground.\n\nHistorical evidence in Art/Characters/Nigel/History/2.5.5c_Idle/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Idle_Test_001/Review.md. See the later live stages for remaining motion issues.\n\n**Delivery** — Blender test documented by Art history.\n\n**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/history/Nigel_Stage_2.5.5c.md",
+  "links": [
+    "asset-nigel-v2",
+    "nigel",
+    "sys-encounter"
+  ],
+  "stage": "2.5.5c",
+  "implementation": "Blender test documented by Art history",
+  "visualReview": "Checkpoint preserved. Separate player sign-off unconfirmed"
+}

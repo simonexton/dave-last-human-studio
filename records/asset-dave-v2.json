@@ -1,0 +1,30 @@
+{
+  "id": "asset-dave-v2",
+  "title": "Dave V2 · playable rig",
+  "body": "65-joint Tripo rig scaled to 1.75 m. Editable and source GLB preserved separately from the animation candidate. Prior Blender sign-off, exact export chain, rights and a dedicated reel remain unconfirmed. Shared footage in Characters/Dave/Review/Latest.mp4 is Nigel’s scale test.\n\nArt files\n\n- `Characters/Dave/History/1.5e_Dave_V2/dave_v2_animated.blend`\n- `Characters/Dave/References/Dave’s Last Morning-5.png`\n- `Characters/Dave/References/Dave’s stop-motion character study-4.png`\n- `Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png`\n- `Characters/Dave/Source/dave_v2.glb`\n\nGame files\n\n- `scenes/characters/dave/dave_v2.tscn`\n- `scenes/player/dave_placeholder.tscn`\n\nThe separate Game/assets/models/player/dave_placeholder.glb is referenced by the older placeholder scene. The player scene selects Dave V2.\n\nThe selectable fallback uses Game/scenes/characters/dave/dave_placeholder.tscn per Game/scenes/player/player.gd. It is separate from the older player placeholder.",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Characters/Dave/INDEX.md",
+  "links": [
+    "dave",
+    "asset-dave-v3",
+    "asset-dave-motion"
+  ],
+  "artPath": "Characters/Dave/Blender/Dave_V2_Editable.blend",
+  "gamePath": "assets/models/characters/dave/dave_v2.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Characters/Dave/History/1.5e_Dave_V2/dave_v2_animated.blend",
+    "Characters/Dave/References/Dave’s Last Morning-5.png",
+    "Characters/Dave/References/Dave’s stop-motion character study-4.png",
+    "Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png",
+    "Characters/Dave/Source/dave_v2.glb"
+  ],
+  "gameFiles": [
+    "scenes/characters/dave/dave_v2.tscn",
+    "scenes/player/dave_placeholder.tscn",
+    "assets/models/player/dave_placeholder.glb",
+    "scenes/characters/dave/dave_placeholder.tscn"
+  ]
+}

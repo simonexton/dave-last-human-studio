@@ -5,6 +5,18 @@
   "body": "| Reveal | Earliest point | Recovery if missed |\n|---|---|---|\n| Clocks stopped together | Chapter 1, second clock | Keep the reception clock accessible after the tower restarts. |\n| Someone asked for the repair | First return to van | Replay the radio fragment. |\n| A live person answers | Chapter 2, telephone | Ring again until answered. |\n| Almost no time has passed | Chapter 3, second contact | Replay through the radio with subtitles. |\n| Arthur’s motive | Chapter 4, workshop | Leave the notebook open and available. |\n| The offer | Chapter 5, morning after | Let the player dismiss the letter at their own pace. |\n\nKeep repair completion, first operation, encounter, clue discovery and reward separate. Do not tie key progression to a subtitle finishing or require the player to face Nigel. When saves arrive, store stable IDs and restore durable changes without replaying one-off beats. Existing identifiers take precedence over any design shorthand.\n\n**Still open:** precise cause of Dave’s exemption, geography beyond the valley, caller identity, the final machine puzzle and post-credits scope. The opening can be built without committing to those answers.",
   "decision": "mixed",
   "source": "archive/docs/STORY_BIBLE.md",
-  "links": [],
+  "links": [
+    "clock",
+    "phone",
+    "tea",
+    "workshop",
+    "ending",
+    "sys-encounter",
+    "question-1",
+    "question-2",
+    "question-3",
+    "question-4",
+    "question-5"
+  ],
   "workflow": "unverified"
 }

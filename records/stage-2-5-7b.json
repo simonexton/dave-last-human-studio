@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-5-7b",
+  "title": "2.5.7b · Live Nigel",
+  "body": "Separate gameplay and menu playback. Align drinking with the lower basin. Both archived briefs describe one integration.\n\n**Delivery** — Implemented.\n\n**Review** — Appearance, scale and low basin initially accepted. Motion remains open.\n\n**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.\n\nThe [live brief](../history/Nigel_Stage_2.5.7b_Live.md) supersedes the [earlier brief](../history/Nigel_Stage_2.5.7b.md). The current Game progress ledger records acceptance.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-nigel-v2",
+    "asset-nigel-trough",
+    "sys-encounter",
+    "sys-menus"
+  ],
+  "stage": "2.5.7b",
+  "implementation": "Implemented",
+  "visualReview": "Appearance, scale and low basin initially accepted. Motion remains open",
+  "revision": "8fff4ca"
+}

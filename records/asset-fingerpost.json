@@ -1,0 +1,28 @@
+{
+  "id": "asset-fingerpost",
+  "title": "Village fingerpost",
+  "body": "Place two rotatable blank arrows southwest of the pump. Lettering markers only. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Fingerpost/Blender/Fingerpost.blend`\n- `Environment/Fingerpost/Reference/Fingerpost_Back.png`\n- `Environment/Fingerpost/Reference/Fingerpost_Front.png`\n- `Environment/Fingerpost/Reference/Fingerpost_Left.png`\n- `Environment/Fingerpost/Reference/Fingerpost_Right.png`\n- `Environment/Fingerpost/Source/finger_post.fbx`\n\nGame files\n\n- `scenes/world/landmarks/fingerpost.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Fingerpost/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "asset-valley-plan"
+  ],
+  "artPath": "Environment/Fingerpost/Blender/Fingerpost.blend",
+  "gamePath": "assets/models/environment/fingerpost.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Fingerpost/Blender/Fingerpost.blend",
+    "Environment/Fingerpost/Reference/Fingerpost_Back.png",
+    "Environment/Fingerpost/Reference/Fingerpost_Front.png",
+    "Environment/Fingerpost/Reference/Fingerpost_Left.png",
+    "Environment/Fingerpost/Reference/Fingerpost_Right.png",
+    "Environment/Fingerpost/Source/finger_post.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/fingerpost.tscn"
+  ]
+}

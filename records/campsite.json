@@ -2,10 +2,13 @@
   "id": "campsite",
   "kind": "location",
   "title": "Campsite",
-  "body": "Cream and seafoam campervan, striped deckchair, little reception hut\n\nA sign says “Ring for assistance”. The bell is in a box marked “For repair”.\n\nMake tea, use the workbench and listen to the restored radio.",
+  "body": "Cream and seafoam campervan, striped deckchair, little reception hut\n\nA sign says “Ring for assistance”. The bell is in a box marked “For repair”.\n\nMake tea, use the workbench and listen to the restored radio.\n\nDevelopment spawn by the van is live. Reception, interiors and full opening route are separate design work.",
   "decision": "working",
   "source": "archive/docs/WORLD_BIBLE.md",
-  "links": [],
+  "links": [
+    "sys-village",
+    "asset-van-exterior"
+  ],
   "workflow": "unverified",
   "anchorXYZ": [
     -58,

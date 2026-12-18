@@ -1,0 +1,14 @@
+{
+  "id": "asset-open-hand",
+  "title": "Open hand icon",
+  "body": "SVG highlights the empty selection beside four tools.",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Game/scenes/player/inspection_hud.gd",
+  "links": [
+    "sys-inventory"
+  ],
+  "gamePath": "assets/ui/icons/tools/open_hand.svg",
+  "inEngine": true
+}

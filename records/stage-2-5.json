@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-5",
+  "title": "2.5 · First production tests",
+  "body": "The checklist pairs a character, wall module and oak study. Later Nigel and oak stages have separate evidence. An existing greybox wall does not establish completion of the specified module.\n\n**Delivery** — Mixed evidence across the three studies.\n\n**Review** — See individual tests.\n\n**Evidence** — Game commit 8aaf512 and archive/docs/ASSET_LIBRARY.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "unverified",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [
+    "asset-nigel-v2",
+    "asset-wall-stone-straight-a",
+    "asset-tree-oak-a"
+  ],
+  "stage": "2.5",
+  "implementation": "Mixed evidence across the three studies",
+  "visualReview": "See individual tests",
+  "revision": "8aaf512"
+}

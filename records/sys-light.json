@@ -1,0 +1,22 @@
+{
+  "id": "sys-light",
+  "title": "Lighting, skies and street lamps",
+  "body": "Morning, Afternoon, Sunset and Night are manual profiles. Old Night Mode preferences migrate. Reduced motion skips the transition. Dynamic cloud shading and night lamps do not establish a running story clock.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/world/environment_lighting.gd`\n- `Game/scenes/world/atmosphere.gdshader`\n- `Game/scenes/world/landmarks/street_lamp.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/world/environment_lighting.gd",
+  "links": [
+    "asset-street-lamp",
+    "asset-sky",
+    "clock",
+    "decision-routes"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/world/environment_lighting.gd",
+    "Game/scenes/world/atmosphere.gdshader",
+    "Game/scenes/world/landmarks/street_lamp.gd"
+  ],
+  "implementation": "Present in playable build"
+}

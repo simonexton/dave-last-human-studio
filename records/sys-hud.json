@@ -1,0 +1,21 @@
+{
+  "id": "sys-hud",
+  "title": "Tool strip, captions and prompts",
+  "body": "HUD observes targeting, tools and repair state. H shows controls. The optional mouse hint hides during speech or repair. Seating fades inventory while keeping Stand up visible.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/ui/hud/gameplay_hud.tscn`\n- `Game/scenes/player/inspection_hud.gd`\n- `Game/scenes/player/repair_indicator.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/ui/hud/gameplay_hud.tscn",
+  "links": [
+    "sys-seat",
+    "asset-open-hand",
+    "asset-tools"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/ui/hud/gameplay_hud.tscn",
+    "Game/scenes/player/inspection_hud.gd",
+    "Game/scenes/player/repair_indicator.gd"
+  ],
+  "implementation": "Present in playable build"
+}

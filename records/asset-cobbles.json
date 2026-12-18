@@ -1,0 +1,23 @@
+{
+  "id": "asset-cobbles",
+  "title": "Somerset cobbles",
+  "body": "Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.\n\nArt files\n\n- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`\n\nGame files\n\n- `assets/materials/ground/somerset_cobbles_detail.png`\n- `assets/materials/ground/somerset_cobbles.tres`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/GroundSurfaces/INDEX.md",
+  "links": [
+    "sys-ground",
+    "village-green"
+  ],
+  "artPath": "Environment/GroundSurfaces/Source/03_Somerset_Cobbles_BaseColor.png",
+  "gamePath": "assets/materials/ground/somerset_cobbles.png",
+  "inEngine": true,
+  "gameFiles": [
+    "assets/materials/ground/somerset_cobbles_detail.png",
+    "assets/materials/ground/somerset_cobbles.tres"
+  ],
+  "artFiles": [
+    "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ]
+}

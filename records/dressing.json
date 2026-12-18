@@ -2,11 +2,16 @@
   "id": "dressing",
   "kind": "task",
   "title": "2.10.8 • Ground dressing",
-  "body": "Tentative environmental polish.",
+  "body": "Tentative environmental polish.\n\nNo implementation verified.\n\n**Review** — Proposed only.",
   "decision": "proposed",
   "source": "archive/SESSION.md",
   "links": [
-    "hedges"
+    "hedges",
+    "asset-fern-bracken",
+    "asset-shrub-dog-rose"
   ],
-  "workflow": "ideas"
+  "workflow": "ideas",
+  "stage": "2.10.8",
+  "visualReview": "Proposed only",
+  "implementation": "Proposed"
 }

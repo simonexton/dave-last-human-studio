@@ -5,6 +5,8 @@
   "body": "**Shop props · 04** — striped awning, two paper bags, loaves, brush, watering cans, post bike, panniers, pub bench and drake sign.",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
+  "links": [
+    "asset-bicycle"
+  ],
   "workflow": "unverified"
 }

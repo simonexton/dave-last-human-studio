@@ -1,0 +1,17 @@
+{
+  "id": "stage-1-3",
+  "title": "1.3 · Held tools",
+  "body": "Use four animated first-person tools. Numbers and wheel select a tool, Q clears the hand.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved this phase per Game progress. Approval covers the historical version.\n\n**Evidence** — Game commit d653d68 and Game/PROGRESS.md at b3aade7 and current status.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md at b3aade7 and current status",
+  "links": [
+    "sys-inventory",
+    "asset-tools"
+  ],
+  "stage": "1.3",
+  "implementation": "Implemented",
+  "visualReview": "Player approved this phase per Game progress. Approval covers the historical version",
+  "revision": "d653d68"
+}

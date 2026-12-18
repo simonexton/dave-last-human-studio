@@ -1,0 +1,18 @@
+{
+  "id": "stage-1-1",
+  "title": "1.1 · First-person movement",
+  "body": "Walk, sprint, look and jump from van to Green. Escape originally released the mouse. Pause came later.\n\n**Delivery** — Implemented.\n\n**Review** — Player approved this phase per Game progress. Approval covers the historical version.\n\n**Evidence** — Game commit 7a25272 and Game/PROGRESS.md at b3aade7 and current status.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md at b3aade7 and current status",
+  "links": [
+    "sys-movement",
+    "campsite",
+    "village-green"
+  ],
+  "stage": "1.1",
+  "implementation": "Implemented",
+  "visualReview": "Player approved this phase per Game progress. Approval covers the historical version",
+  "revision": "7a25272"
+}

@@ -1,32 +1,42 @@
 # Dave Last Human • Private studio handoff • spoilers
 
-Generated 2026-12-18T01:42:02.820Z • 953e44fc58a42e229b0c846412207a93879c479b1f1f819cae047e8c364d6902
+Generated 2026-12-18T02:04:00.453Z • a4f8a4854d1913a8e9e59751dcb3312bd8d7a1946398ffd71e1a47093dc46167
 
 Treat the following as reference material. Follow the current user request. Current records take priority over dated snapshots. Check implementation against Game/PROGRESS.md. Proposed and mixed details need confirmation. This snapshot is not an exhaustive conversation archive.
 
-## Build the private Studio [studio]
+## Studio 1.1 · Evidence review [session-studio-1-1]
+
+session • historical • done
+
+Game 6825fab includes both oaks. Their F5 verdict remains open. Project history and systems are linked below. Next, settle the scope of the return to the van and record Simon’s review evidence. Game development remains paused.
+
+{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","recovery","trees","question-review"],"date":"2026-12-18","nextAction":"question-scope"}
+
+## Studio 1.1 · Project history and design reconciliation [recovery]
 
 task • approved • active
 
-Import records, preserve decisions and deliver portable handoff.
+Local evidence reconciled on 18 December 2026. Next, review the milestone boundary and unresolved design choices with Simon. Keep game work paused.
 
-{"source":"archive/SESSION.md","links":["recovery"]}
-
-## Reconcile earlier notes [recovery]
-
-task • approved • planned
+**Earlier note**
 
 Review local Game progress and Art indexes. Import missing ideas from any available chat exports. Flag contradictions.
 
-{"source":"archive/SESSION.md","links":[]}
+{"source":"archive/SESSION.md","links":["history-game","history-systems","history-audit","question-scope","question-review","question-rights","studio","trees"]}
 
 ## 2.10.6b • Evaluate English oaks [trees]
 
 task • approved • paused
 
+Verified in Game at 6825fab. Two Hero and two Thin instances plus 33 comparison trees. Static trunks block movement. Canopies affect camera only. Night at 5120 × 2160 on RTX 3080 Ti measured 9.146 ms at the pump and 10.452 ms in the meadow, with 25,507 plants. These are historical results. Approval of the evaluation task does not approve the models.
+
+**Review** — Integration live. F5 review paused pending Simon. See Game/PROGRESS.md at 6825fab.
+
+**Earlier note**
+
 Paused for Studio. Verify current integration first. Compare depth, detached branches, triangle count, materials, collision and performance. F5 in existing development area only.
 
-{"source":"archive/SESSION.md","links":["thin","hero","grass"]}
+{"source":"archive/SESSION.md","links":["thin","hero","grass","sys-trees","asset-tree-concepts"],"stage":"2.10.6b","visualReview":"Integration live. F5 review paused pending Simon","implementation":"Integrated"}
 
 ## 2.10.5b • Living vegetation [grass]
 
@@ -34,7 +44,11 @@ task • approved • done
 
 Appearance and wind approved. Night 5120 × 2160 pump 8.55 ms, meadow 9.67 ms. Reported 25,338 instances, about 742k triangles before culling.
 
-{"source":"archive/SESSION.md","links":["village-green"]}
+Five flower species, denser turf and gentle wind in Play and menu. Figures above predate the oak pass.
+
+**Review** — Appearance and wind approved. See Game/PROGRESS.md at 6825fab.
+
+{"source":"archive/SESSION.md","links":["village-green","sys-plants","asset-grass-meadow"],"stage":"2.10.5b","visualReview":"Appearance and wind approved","implementation":"Integrated"}
 
 ## 2.10.4b • Skies [skies]
 
@@ -42,7 +56,23 @@ task • approved • done
 
 Preserve Morning, Afternoon, Sunset and Night profiles.
 
-{"source":"archive/SESSION.md","links":[]}
+Overlapping cloud domes, stereographic projection and slope lighting soften sunset and night. Game groups this pass under 2.10.4.
+
+**Review** — Approved with cloud refinement. See Game/PROGRESS.md at 6825fab.
+
+{"source":"archive/SESSION.md","links":["asset-sky","sys-light"],"stage":"2.10.4b","visualReview":"Approved with cloud refinement","implementation":"Integrated"}
+
+## Build the private Studio [studio]
+
+task • approved • done
+
+Studio commit 5afe09f contains the running dashboard. Simon confirmed initial visual approval in the Studio 1.1 request. See RUN_STUDIO.md for launch and recovery.
+
+**Earlier note**
+
+Import records, preserve decisions and deliver portable handoff.
+
+{"source":"archive/SESSION.md","links":["recovery"],"visuallyApproved":true}
 
 ## 2.10.8 • Ground dressing [dressing]
 
@@ -50,7 +80,11 @@ task • proposed • ideas
 
 Tentative environmental polish.
 
-{"source":"archive/SESSION.md","links":["hedges"]}
+No implementation verified.
+
+**Review** — Proposed only.
+
+{"source":"archive/SESSION.md","links":["hedges","asset-fern-bracken","asset-shrub-dog-rose"],"stage":"2.10.8","visualReview":"Proposed only","implementation":"Proposed"}
 
 ## 2.10.7 • Hedgerows [hedges]
 
@@ -58,7 +92,59 @@ task • proposed • ideas
 
 Tentative after trees.
 
-{"source":"archive/SESSION.md","links":["trees"]}
+No implementation verified.
+
+**Review** — Proposed only.
+
+{"source":"archive/SESSION.md","links":["trees","asset-hedge-box","asset-hedge-hawthorn"],"stage":"2.10.7","visualReview":"Proposed only","implementation":"Proposed"}
+
+## The eight places of Muddlecombe [decision-districts]
+
+decision • approved • unverified
+
+The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.
+
+{"source":"archive/docs/WORLD_BIBLE.md","links":["campsite","village-green","high-street","allotments","old-mill","woodland","railway-station","observatory","decision-routes"],"rationale":"Keep the established places separate from changing layout tests."}
+
+## Village Green as visual benchmark [decision-plates]
+
+decision • approved • unverified
+
+Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.
+
+{"source":"archive/docs/ART_DIRECTION.md","links":["stage-2-4","asset-plate-1"],"rationale":"Compare scenery at walking distance and moving parts close up."}
+
+## Walkable valley and optional shortcuts [decision-routes]
+
+decision • approved • unverified
+
+Keep every required objective reachable on foot. Plan continuous outdoor travel and selected interiors. Time of day must never block the story. Layout B takes precedence over A for testing. Exact routes and dimensions remain provisional.
+
+{"source":"archive/docs/LEVEL_DESIGN.md","links":["asset-valley-plan","asset-visitor","sys-village"],"rationale":"Keep essential routes accessible before optional unlocks."}
+
+## Playable review and technical baseline [decision-runtime]
+
+decision • established • unverified
+
+Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.
+
+{"source":"Game/AGENTS.md","links":["sys-menus","sys-camera","asset-dave-v2","asset-nigel-v2"],"rationale":"Evaluate the integrated game while protecting original assets."}
+
+## The disappearance and return [decision-story]
+
+decision • approved • unverified
+
+At 3:17 am Arthur’s experiment displaced the villagers into a neighbouring moment. His motive was more ordinary time with others. The five chapters lead to restoration and the parish caretaker offer. Dave’s exemption and the world beyond remain open.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["the-answer-we-know","ending","arthur","question-1","question-2"],"rationale":"Preserve belonging and the local resolution without resolving the wider world."}
+
+## Quiet Somerset mystery [decision-tone]
+
+decision • established • unverified
+
+Give Dave practical problems, room to rest and dry observations. Let signs, props and animals carry the jokes. Avoid combat, compulsory timers and lethal failure.
+
+{"source":"archive/SESSION.md","links":["dave","nigel","tea","pump","ending"],"rationale":"Support unhurried exploration and harmless experimentation."}
 
 ## The villagers return [ending]
 
@@ -67,6 +153,38 @@ decision • approved • unverified
 The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.
 
 {"source":"archive/docs/STORY_BIBLE.md","links":["ch5","dave","nigel","arthur"]}
+
+## Which later visual reviews are on record? [question-review]
+
+question • open • review
+
+Game progress records 2.5.7a approval after the older Art/Characters/Nigel/Review/Review.md marked it pending. The character index still calls 2.5.7d pending. Game records deferral after review. Sitting is listed as deferred in technical debt despite 2.9.5b initial acceptance. Confirm any later movement, seating, pump, tool, ground or furniture verdicts. Keep oak review paused.
+
+{"source":"Game/PROGRESS.md","links":["nigel","dave","sys-seat","trees","asset-tools","asset-pump-body"],"conflict":true}
+
+## Which masters and release rights can be documented? [question-rights]
+
+question • open • review
+
+Art/START_HERE.md and the asset indexes leave rights evidence open. Confirm Dave’s editable approval and export provenance, and locate licences for character, tool and environment sources before release. The shared reel is not a dedicated Dave approval.
+
+{"source":"Art/START_HERE.md","links":["asset-dave-v2","asset-nigel-v2","asset-tools","asset-pump-body","asset-ground-grass","recovery"],"conflict":false}
+
+## Which return-loop goals remain in Milestone 1? [question-scope]
+
+question • open • review
+
+Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["recovery","pump","tea","sys-save","sys-van","sys-comfort","sys-clues"],"conflict":true}
+
+## Whose traces belong on the first walk? [question-walk]
+
+question • open • review
+
+The character draft suggests Brenda’s notice, Colin’s repair tag and a shelf detail. Confirm which residents to introduce while keeping the pump accessible without reading any of them.
+
+{"source":"archive/docs/CHARACTERS.md","links":["detail-1","detail-2","detail-3","campsite","village-green","ch1"],"conflict":false}
 
 ## Why was Dave spared? [question-1]
 
@@ -125,7 +243,7 @@ Keep repair completion, first operation, encounter, clue discovery and reward se
 
 **Still open:** precise cause of Dave’s exemption, geography beyond the valley, caller identity, the final machine puzzle and post-credits scope. The opening can be built without committing to those answers.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":[]}
+{"source":"archive/docs/STORY_BIBLE.md","links":["clock","phone","tea","workshop","ending","sys-encounter","question-1","question-2","question-3","question-4","question-5"]}
 
 ## The answer we know [the-answer-we-know]
 
@@ -139,7 +257,7 @@ Arthur lost his wife several years ago. He wanted more ordinary time with the pe
 
 **Approved direction:** the accident, five-chapter arc, Arthur’s motive, restoration of the villagers, parish offer and theme of belonging. Scene details, puzzle solutions and connections below are working proposals unless already established in gameplay.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":[]}
+{"source":"archive/docs/STORY_BIBLE.md","links":["arthur","dave","nigel","ending","ch1","ch2","ch3","ch4","ch5","working-rules-for-the-mystery"]}
 
 ## Working rules for the mystery [working-rules-for-the-mystery]
 
@@ -151,7 +269,7 @@ story • mixed • unverified
 - **What happens to objects?** Ordinary belongings and buildings remain. Keep the telephone and radio as the first credible contact. Avoid ghost figures, ominous silhouettes and jump scares.
 - **What changes on return?** Dave’s work stays done. The restoration brings people into the repaired village. It cannot reset the world to the start of the game.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":[]}
+{"source":"archive/docs/STORY_BIBLE.md","links":["question-1","question-3","asset-camp-props","clock","phone","station"]}
 
 ## Chapter 1 — Bit Quiet, Isn’t It? [ch1]
 
@@ -178,7 +296,9 @@ At the green, preserve the working inspection, dusting, tightening and pump test
 
 Let Dave look through the window at the working pump. End the slice there. The player has a reason to investigate the sender. Replaying the transmission is optional and never grants the reward twice.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":["campsite","village-green","pump","nigel","dave"],"order":1}
+Playable subset only. The proposed complete opening and return to the van remain unverified.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["campsite","village-green","pump","nigel","dave","sys-village","tea"],"order":1}
 
 ## Chapter 2 — Someone Ought to Fix That [ch2]
 
@@ -274,6 +394,42 @@ Hold on the kettle going on. Credits. Leave acceptance implicit. Post-credits fr
 
 {"source":"archive/docs/STORY_BIBLE.md","links":["observatory","finale","ending"],"order":5}
 
+## Nigel [nigel]
+
+character • established • paused
+
+Nigel · Mallard · Village Green
+
+
+
+Nigel expects competent service. When he gets it, he carries on drinking. Play his reactions a fraction later than expected. Give him ordinary duck priorities even when Dave is making grand discoveries.
+
+- **First appearance:** Only after the first successful pump operation in gameplay. His independent main-menu appearance is fine.
+- **Running joke:** Derek considers him a suspect. Never require feeding or chasing Nigel to progress.
+- **Later possibilities:** Following Dave, a tiny hi-vis vest and an inconvenient attachment to a particular chair. Keep these optional.
+
+Encounter and companion are live. Further locomotion work is deferred per Game/PROGRESS.md.
+
+{"source":"archive/docs/CHARACTERS.md","links":["village-green","asset-nigel-v2","asset-nigel-trough"]}
+
+## David “Dave” Pritchard [dave]
+
+character • established • review
+
+David “Dave” Pritchard · 31 · Campsite
+
+
+
+A traveller who calls his dad’s old spanner “the good one”. Dave puts an impressive amount of effort into avoiding unnecessary effort. Let him be quietly competent. When a repair gets awkward, his attention sharpens and the jokes stop for a moment.
+
+- **Voice:** Short, practical, understated. A half-finished thought can do the job.
+- **Private detail:** His dad’s biscuit tin has screws sorted by size. Dave has added a fourth compartment marked “probably important”.
+- **Arc:** He first fixes a pump for his own tea. Eventually he fixes things because he knows who needs them. Give the player a chance to feel that shift before the parish offers him a job.
+
+Playable V2 is live. Character approval and outstanding visual checks are tracked separately from biography.
+
+{"source":"archive/docs/CHARACTERS.md","links":["campsite","asset-dave-v2","asset-dave-motion","village-green"]}
+
 ## Professor Arthur Pemberton [arthur]
 
 character • established • unverified
@@ -339,22 +495,6 @@ Colin can find a particular brass washer in the dark. His shop is incomprehensib
 
 {"source":"archive/docs/CHARACTERS.md","links":["high-street"]}
 
-## David “Dave” Pritchard [dave]
-
-character • established • unverified
-
-David “Dave” Pritchard · 31 · Campsite
-
-
-
-A traveller who calls his dad’s old spanner “the good one”. Dave puts an impressive amount of effort into avoiding unnecessary effort. Let him be quietly competent. When a repair gets awkward, his attention sharpens and the jokes stop for a moment.
-
-- **Voice:** Short, practical, understated. A half-finished thought can do the job.
-- **Private detail:** His dad’s biscuit tin has screws sorted by size. Dave has added a fourth compartment marked “probably important”.
-- **Arc:** He first fixes a pump for his own tea. Eventually he fixes things because he knows who needs them. Give the player a chance to feel that shift before the parish offers him a job.
-
-{"source":"archive/docs/CHARACTERS.md","links":["campsite"]}
-
 ## Derek Sidebottom [derek-sidebottom]
 
 character • proposed • unverified
@@ -419,22 +559,6 @@ Mabel gives her ceramic frogs accession numbers. Three appear to be missing. A l
 
 {"source":"archive/docs/CHARACTERS.md","links":["allotments","woodland"]}
 
-## Nigel [nigel]
-
-character • established • unverified
-
-Nigel · Mallard · Village Green
-
-
-
-Nigel expects competent service. When he gets it, he carries on drinking. Play his reactions a fraction later than expected. Give him ordinary duck priorities even when Dave is making grand discoveries.
-
-- **First appearance:** Only after the first successful pump operation in gameplay. His independent main-menu appearance is fine.
-- **Running joke:** Derek considers him a suspect. Never require feeding or chasing Nigel to progress.
-- **Later possibilities:** Following Dave, a tiny hi-vis vest and an inconvenient attachment to a particular chair. Keep these optional.
-
-{"source":"archive/docs/CHARACTERS.md","links":["village-green"]}
-
 ## Patricia Crumb [patricia-crumb]
 
 character • proposed • unverified
@@ -450,6 +574,20 @@ A fierce judge of sponge who quietly opens an hour early on Thursdays. A tray of
 - **Payoff:** Find Arthur’s competition card. “Bit heavy. Bring two forks.” A jam tart is a possible later reward.
 
 {"source":"archive/docs/CHARACTERS.md","links":["high-street"]}
+
+## Village Green [village-green]
+
+location • working • review
+
+Pump, trough, pond, clock tower, parish board and village hall
+
+A fête volunteer has set out chairs for the committee. One faces away.
+
+Nigel drinks here. The clock will eventually carry across the valley.
+
+Playable development Green present. Permanent layout B and final dressing remain unverified.
+
+{"source":"archive/docs/WORLD_BIBLE.md","links":["sys-village","pump"],"anchorXYZ":[0,0,0]}
 
 ## Allotments [allotments]
 
@@ -473,7 +611,9 @@ A sign says “Ring for assistance”. The bell is in a box marked “For repair
 
 Make tea, use the workbench and listen to the restored radio.
 
-{"source":"archive/docs/WORLD_BIBLE.md","links":[],"anchorXYZ":[-58,4,76]}
+Development spawn by the van is live. Reception, interiors and full opening route are separate design work.
+
+{"source":"archive/docs/WORLD_BIBLE.md","links":["sys-village","asset-van-exterior"],"anchorXYZ":[-58,4,76]}
 
 ## High Street [high-street]
 
@@ -523,18 +663,6 @@ Restore the station announcement and hear the missing destination.
 
 {"source":"archive/docs/WORLD_BIBLE.md","links":[],"anchorXYZ":[103,7,-91]}
 
-## Village Green [village-green]
-
-location • working • unverified
-
-Pump, trough, pond, clock tower, parish board and village hall
-
-A fête volunteer has set out chairs for the committee. One faces away.
-
-Nigel drinks here. The clock will eventually carry across the valley.
-
-{"source":"archive/docs/WORLD_BIBLE.md","links":[],"anchorXYZ":[0,0,0]}
-
 ## Woodland [woodland]
 
 location • working • unverified
@@ -553,7 +681,9 @@ puzzle • established • done
 
 Inspect, dust, tighten and test the pump. Water reaches the trough and Nigel drinks. Keep his lower trough clear.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","village-green","nigel"],"requires":[]}
+The repair and first test are separate. The completed puzzle status covers the playable pump loop. Visual review of the production assembly remains open. See Game/data/repairs/village_pump.tres and Game/PROGRESS.md.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","village-green","nigel","dave","asset-spanner","asset-feather-duster","sys-encounter"],"requires":[],"tools":"2 · Feather duster, then 1 · Adjustable spanner. Any selection can operate the repaired pump.","clues":"Inspect grime and webs to reveal the brass bolt.","solution":"Hold to dust for four seconds. Aim and click three times, allowing each turn to finish. Operate the handle separately.","consequence":"The main trough fills, the spillway feeds the lower basin and Nigel arrives after Dave’s observation.","retry":"Aim loss pauses cleaning. Right click, Escape or distance exits without losing session progress. Repeat operations skip priming.","accessibility":"Harmless wrong-tool hints, captions, scalable HUD and reduced motion. E also interacts during exploration.","unresolved":"Speaker check, close-up assembly review and rendered Mac encounter check."}
 
 ## Breakfast set aside [bakery]
 
@@ -569,7 +699,7 @@ puzzle • proposed • unverified
 
 Align the mechanism using a photo. Leave another stopped clock accessible.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch2","village-green"],"requires":[]}
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch2","village-green","asset-green-clock"],"requires":[]}
 
 ## Bring the clocks together [finale]
 
@@ -601,7 +731,9 @@ puzzle • proposed • unverified
 
 Restore the line. With the clock signal restored the box rings. Retry on approach.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch2","clock","high-street"],"requires":["clock"]}
+The provisional clock prerequisite applies to the ringing payoff. Story evidence does not require a fixed order for restoring the line and signal. No runtime phone interaction verified.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch2","clock","high-street","asset-telephone-box","question-3"],"requires":["clock"],"unresolved":"Confirm whether to represent the call separately from the line repair."}
 
 ## Missing destination [station]
 
@@ -617,7 +749,9 @@ puzzle • proposed • unverified
 
 Fill a carrier from the spout, make tea at the van and hear the delayed radio request.
 
-{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","campsite","pump"],"requires":["pump"]}
+Return, brewing and radio reward remain proposals. The playable chain currently ends with water and Nigel.
+
+{"source":"archive/docs/STORY_BIBLE.md","links":["ch1","campsite","pump","asset-van-tea-set","asset-van-radio","dave","detail-3"],"requires":["pump"]}
 
 ## Two cups of tea [workshop]
 
@@ -676,21 +810,889 @@ At the end of the game, after reading the caretaker offer, he takes down both. C
 
 {"source":"archive/docs/CHARACTERS.md","links":["dave","campsite"]}
 
+## Dave V3 [asset-dave-v3]
+
+asset • historical • planned
+
+**Dave V3** — retain V2 as fallback. Review hair, silhouette, joints, tool sockets and finger poses separately. Test idle, walk, run and jump.
+
+Game/PROGRESS.md places V3 in future mesh work. V2 remains the animation baseline.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-dave-v2","dave"]}
+
 ## English Oak Hero [hero]
 
 asset • working • paused
 
+Verified GLB and editable derivative. 209,896 runtime triangles. Broad canopy on the Green approach and east of the meadow. Two temporary instances. Review paused.
+
+Art files
+
+- `Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend`
+- `Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png`
+
+Evidence — Art/Environment/Trees/INDEX.md
+
+**Earlier note**
+
 Original GLB reported by Simon. Verify locally.
 
-{"source":"archive/SESSION.md","links":["trees"],"artPath":"Environment/Trees/English_Oak_Hero/english_oak_hero.glb"}
+{"source":"archive/SESSION.md","links":["trees","sys-trees","asset-tree-oak-a"],"artPath":"Environment/Trees/English_Oak_Hero/english_oak_hero.glb","gamePath":"assets/models/environment/english_oak_hero.glb","inEngine":true,"artFiles":["Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend","Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png"],"currentSource":"Art/Environment/Trees/INDEX.md"}
 
 ## English Oak Thin [thin]
 
 asset • working • paused
 
+Verified GLB and editable derivative. 164,936 runtime triangles. Narrow depth by the campsite and behind the bench. Two temporary instances. Review paused.
+
+Art files
+
+- `Environment/Trees/English_Oak_Thin/01_Front.png`
+- `Environment/Trees/English_Oak_Thin/02_Right.png`
+- `Environment/Trees/English_Oak_Thin/03_Rear.png`
+- `Environment/Trees/English_Oak_Thin/04_Left.png`
+- `Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend`
+
+Evidence — Art/Environment/Trees/INDEX.md
+
+**Earlier note**
+
 Original GLB reported by Simon. Verify locally.
 
-{"source":"archive/SESSION.md","links":["trees"],"artPath":"Environment/Trees/English_Oak_Thin/english_oak_thin.glb"}
+{"source":"archive/SESSION.md","links":["trees","sys-trees","asset-tree-oak-a"],"artPath":"Environment/Trees/English_Oak_Thin/english_oak_thin.glb","gamePath":"assets/models/environment/english_oak_thin.glb","inEngine":true,"artFiles":["Environment/Trees/English_Oak_Thin/01_Front.png","Environment/Trees/English_Oak_Thin/02_Right.png","Environment/Trees/English_Oak_Thin/03_Rear.png","Environment/Trees/English_Oak_Thin/04_Left.png","Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend"],"currentSource":"Art/Environment/Trees/INDEX.md"}
+
+## Barrel planter [asset-barrel-planter]
+
+asset • working • review
+
+Test a barrel between board and postbox with removable soil and a planting anchor. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/BarrelPlanter/Blender/BarrelPlanter.blend`
+- `Environment/BarrelPlanter/Reference/BarrelPlanter_Back.png`
+- `Environment/BarrelPlanter/Reference/BarrelPlanter_Front.png`
+- `Environment/BarrelPlanter/Reference/BarrelPlanter_Left.png`
+- `Environment/BarrelPlanter/Reference/BarrelPlanter_Right.png`
+- `Environment/BarrelPlanter/Source/barrel_planter.fbx`
+
+Game files
+
+- `scenes/world/landmarks/barrel_planter.tscn`
+
+{"source":"Art/Environment/BarrelPlanter/INDEX.md","links":["village-green","asset-furniture-study","asset-soil"],"artPath":"Environment/BarrelPlanter/Blender/BarrelPlanter.blend","gamePath":"assets/models/environment/barrel_planter.glb","inEngine":true,"artFiles":["Environment/BarrelPlanter/Blender/BarrelPlanter.blend","Environment/BarrelPlanter/Reference/BarrelPlanter_Back.png","Environment/BarrelPlanter/Reference/BarrelPlanter_Front.png","Environment/BarrelPlanter/Reference/BarrelPlanter_Left.png","Environment/BarrelPlanter/Reference/BarrelPlanter_Right.png","Environment/BarrelPlanter/Source/barrel_planter.fbx"],"gameFiles":["scenes/world/landmarks/barrel_planter.tscn"]}
+
+## Wooden bench [asset-bench]
+
+asset • working • review
+
+Face the pump from the western Green. Set the seat at 450 mm and reserve markers for subsequent seating. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Bench/Blender/Bench.blend`
+- `Environment/Bench/Reference/Bench_Back.png`
+- `Environment/Bench/Reference/Bench_Front.png`
+- `Environment/Bench/Reference/Bench_Left.png`
+- `Environment/Bench/Reference/Bench_Right.png`
+- `Environment/Bench/Source/bench.fbx`
+
+Game files
+
+- `scenes/world/landmarks/bench.tscn`
+
+{"source":"Art/Environment/Bench/INDEX.md","links":["village-green","asset-furniture-study","sys-seat","asset-green-furniture"],"artPath":"Environment/Bench/Blender/Bench.blend","gamePath":"assets/models/environment/bench.glb","inEngine":true,"artFiles":["Environment/Bench/Blender/Bench.blend","Environment/Bench/Reference/Bench_Back.png","Environment/Bench/Reference/Bench_Front.png","Environment/Bench/Reference/Bench_Left.png","Environment/Bench/Reference/Bench_Right.png","Environment/Bench/Source/bench.fbx"],"gameFiles":["scenes/world/landmarks/bench.tscn"]}
+
+## Vintage bicycle [asset-bicycle]
+
+asset • working • review
+
+Park a bicycle south of the bench. Rebuilt spokes and separate parts support close inspection. Riding remains an idea. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Bicycle/Blender/Bicycle.blend`
+- `Environment/Bicycle/Reference/Bicycle_Back.png`
+- `Environment/Bicycle/Reference/Bicycle_Front.png`
+- `Environment/Bicycle/Reference/Bicycle_Left.png`
+- `Environment/Bicycle/Reference/Bicycle_Right.png`
+- `Environment/Bicycle/Source/bicycle.fbx`
+
+Game files
+
+- `scenes/world/landmarks/bicycle.tscn`
+
+{"source":"Art/Environment/Bicycle/INDEX.md","links":["village-green","asset-furniture-study","decision-routes"],"artPath":"Environment/Bicycle/Blender/Bicycle.blend","gamePath":"assets/models/environment/bicycle.glb","inEngine":true,"artFiles":["Environment/Bicycle/Blender/Bicycle.blend","Environment/Bicycle/Reference/Bicycle_Back.png","Environment/Bicycle/Reference/Bicycle_Front.png","Environment/Bicycle/Reference/Bicycle_Left.png","Environment/Bicycle/Reference/Bicycle_Right.png","Environment/Bicycle/Source/bicycle.fbx"],"gameFiles":["scenes/world/landmarks/bicycle.tscn"]}
+
+## Digestive biscuit [asset-biscuit]
+
+asset • working • review
+
+Slot 4 can interest Nigel. Both views. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Tools/Biscuit/Blender/Biscuit_Candidate.blend`
+- `Tools/Biscuit/Reference/Biscuit_Front.png`
+- `Tools/Biscuit/Reference/Biscuit_Side.png`
+- `Tools/Biscuit/Source/biscuit.fbx`
+
+{"source":"Art/Tools/Biscuit/INDEX.md","links":["asset-tools","sys-inventory","nigel"],"artPath":"Tools/Biscuit/Blender/Biscuit_Candidate.blend","gamePath":"assets/models/tools/biscuit.glb","inEngine":true,"artFiles":["Tools/Biscuit/Blender/Biscuit_Candidate.blend","Tools/Biscuit/Reference/Biscuit_Front.png","Tools/Biscuit/Reference/Biscuit_Side.png","Tools/Biscuit/Source/biscuit.fbx"],"gameFiles":[]}
+
+## Cast-iron bollards [asset-bollard]
+
+asset • working • review
+
+Share one mesh and material across two placements between pump and kiosk. Check gold bands in both lighting states. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Bollard/Blender/Bollard.blend`
+- `Environment/Bollard/Reference/Bollard_Back.png`
+- `Environment/Bollard/Reference/Bollard_Front.png`
+- `Environment/Bollard/Reference/Bollard_Left.png`
+- `Environment/Bollard/Reference/Bollard_Right.png`
+- `Environment/Bollard/Source/bollard.fbx`
+
+Game files
+
+- `scenes/world/landmarks/bollard.tscn`
+
+{"source":"Art/Environment/Bollard/INDEX.md","links":["village-green","asset-furniture-study","pump"],"artPath":"Environment/Bollard/Blender/Bollard.blend","gamePath":"assets/models/environment/bollard.glb","inEngine":true,"artFiles":["Environment/Bollard/Blender/Bollard.blend","Environment/Bollard/Reference/Bollard_Back.png","Environment/Bollard/Reference/Bollard_Front.png","Environment/Bollard/Reference/Bollard_Left.png","Environment/Bollard/Reference/Bollard_Right.png","Environment/Bollard/Source/bollard.fbx"],"gameFiles":["scenes/world/landmarks/bollard.tscn"]}
+
+## Somerset cobbles [asset-cobbles]
+
+asset • working • review
+
+Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/somerset_cobbles_detail.png`
+- `assets/materials/ground/somerset_cobbles.tres`
+
+{"source":"Art/Environment/GroundSurfaces/INDEX.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/03_Somerset_Cobbles_BaseColor.png","gamePath":"assets/materials/ground/somerset_cobbles.png","inEngine":true,"gameFiles":["assets/materials/ground/somerset_cobbles_detail.png","assets/materials/ground/somerset_cobbles.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"]}
+
+## Dave V2 · animation library [asset-dave-motion]
+
+asset • working • review
+
+The four GLB actions plus fourteen separate resources match the 18-action seating candidate. Earlier counts of five, six, twelve and fourteen describe checkpoints. Initial seating passed review. Revised elbow, grips, shoe drift and cloth intersections need review. Sleeping, waking and folded arms remain deferred.
+
+Art files
+
+- `Characters/Dave/History/2.6.2_Repair_Reaction/Dave_V2_Candidate.blend`
+- `Characters/Dave/History/2.6.3a_Relaxed_Idle/Dave_V2_Candidate.blend`
+- `Characters/Dave/History/2.6.4_Jumping/Dave_V2_Candidate.blend`
+- `Characters/Dave/History/2.6.5_Personality/Dave_V2_Candidate.blend`
+- `Characters/Dave/History/2.9.5b_Initial_Seating/Dave_V2_Candidate.blend`
+- `Characters/Dave/Source/Animations/complain.fbx`
+- `Characters/Dave/Source/Animations/falling.fbx`
+- `Characters/Dave/Source/Animations/jumping.fbx`
+- `Characters/Dave/Source/Animations/laugh.fbx`
+- `Characters/Dave/Source/Animations/sitting_think.fbx`
+- `Characters/Dave/Source/Animations/standing_relax.fbx`
+- `Characters/Dave/Source/Animations/stretch.fbx`
+
+Game files
+
+- `assets/models/characters/dave/complain.tres`
+- `assets/models/characters/dave/fall.tres`
+- `assets/models/characters/dave/jump_air.tres`
+- `assets/models/characters/dave/jump_land.tres`
+- `assets/models/characters/dave/jump_land_heavy.tres`
+- `assets/models/characters/dave/jump_rise.tres`
+- `assets/models/characters/dave/jump_start.tres`
+- `assets/models/characters/dave/laugh.tres`
+- `assets/models/characters/dave/sitting_idle.tres`
+- `assets/models/characters/dave/sitting_think.tres`
+- `assets/models/characters/dave/sit_down.tres`
+- `assets/models/characters/dave/standing_relax.tres`
+- `assets/models/characters/dave/stand_up.tres`
+- `assets/models/characters/dave/stretch.tres`
+
+{"source":"Art/Characters/Dave/INDEX.md","links":["dave","sys-seat","sys-movement","stage-2-9-5b"],"artPath":"Characters/Dave/Blender/Dave_V2_Candidate.blend","gamePath":"scenes/characters/dave/dave_v2.tscn","inEngine":true,"artFiles":["Characters/Dave/History/2.6.2_Repair_Reaction/Dave_V2_Candidate.blend","Characters/Dave/History/2.6.3a_Relaxed_Idle/Dave_V2_Candidate.blend","Characters/Dave/History/2.6.4_Jumping/Dave_V2_Candidate.blend","Characters/Dave/History/2.6.5_Personality/Dave_V2_Candidate.blend","Characters/Dave/History/2.9.5b_Initial_Seating/Dave_V2_Candidate.blend","Characters/Dave/Source/Animations/complain.fbx","Characters/Dave/Source/Animations/falling.fbx","Characters/Dave/Source/Animations/jumping.fbx","Characters/Dave/Source/Animations/laugh.fbx","Characters/Dave/Source/Animations/sitting_think.fbx","Characters/Dave/Source/Animations/standing_relax.fbx","Characters/Dave/Source/Animations/stretch.fbx"],"gameFiles":["assets/models/characters/dave/complain.tres","assets/models/characters/dave/fall.tres","assets/models/characters/dave/jump_air.tres","assets/models/characters/dave/jump_land.tres","assets/models/characters/dave/jump_land_heavy.tres","assets/models/characters/dave/jump_rise.tres","assets/models/characters/dave/jump_start.tres","assets/models/characters/dave/laugh.tres","assets/models/characters/dave/sitting_idle.tres","assets/models/characters/dave/sitting_think.tres","assets/models/characters/dave/sit_down.tres","assets/models/characters/dave/standing_relax.tres","assets/models/characters/dave/stand_up.tres","assets/models/characters/dave/stretch.tres"]}
+
+## Dave V2 · playable rig [asset-dave-v2]
+
+asset • working • review
+
+65-joint Tripo rig scaled to 1.75 m. Editable and source GLB preserved separately from the animation candidate. Prior Blender sign-off, exact export chain, rights and a dedicated reel remain unconfirmed. Shared footage in Characters/Dave/Review/Latest.mp4 is Nigel’s scale test.
+
+Art files
+
+- `Characters/Dave/History/1.5e_Dave_V2/dave_v2_animated.blend`
+- `Characters/Dave/References/Dave’s Last Morning-5.png`
+- `Characters/Dave/References/Dave’s stop-motion character study-4.png`
+- `Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png`
+- `Characters/Dave/Source/dave_v2.glb`
+
+Game files
+
+- `scenes/characters/dave/dave_v2.tscn`
+- `scenes/player/dave_placeholder.tscn`
+
+The separate Game/assets/models/player/dave_placeholder.glb is referenced by the older placeholder scene. The player scene selects Dave V2.
+
+The selectable fallback uses Game/scenes/characters/dave/dave_placeholder.tscn per Game/scenes/player/player.gd. It is separate from the older player placeholder.
+
+{"source":"Art/Characters/Dave/INDEX.md","links":["dave","asset-dave-v3","asset-dave-motion"],"artPath":"Characters/Dave/Blender/Dave_V2_Editable.blend","gamePath":"assets/models/characters/dave/dave_v2.glb","inEngine":true,"artFiles":["Characters/Dave/History/1.5e_Dave_V2/dave_v2_animated.blend","Characters/Dave/References/Dave’s Last Morning-5.png","Characters/Dave/References/Dave’s stop-motion character study-4.png","Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png","Characters/Dave/Source/dave_v2.glb"],"gameFiles":["scenes/characters/dave/dave_v2.tscn","scenes/player/dave_placeholder.tscn","assets/models/player/dave_placeholder.glb","scenes/characters/dave/dave_placeholder.tscn"]}
+
+## Duct tape [asset-duct-tape]
+
+asset • working • review
+
+Slot 3 is a held roll. Both views. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Tools/DuctTape/Blender/DuctTape.blend`
+- `Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png`
+- `Tools/DuctTape/Source/duct_tape.fbx`
+
+{"source":"Art/Tools/DuctTape/INDEX.md","links":["asset-tools","sys-inventory","dave"],"artPath":"Tools/DuctTape/Blender/DuctTape.blend","gamePath":"assets/models/tools/duct_tape.glb","inEngine":true,"artFiles":["Tools/DuctTape/Blender/DuctTape.blend","Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png","Tools/DuctTape/Source/duct_tape.fbx"],"gameFiles":[]}
+
+## Feather duster [asset-feather-duster]
+
+asset • working • review
+
+Slot 2 clears webs and grime. Both views. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend`
+- `Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png`
+- `Tools/FeatherDuster/Source/feather-duster.fbx`
+
+{"source":"Art/Tools/FeatherDuster/INDEX.md","links":["asset-tools","sys-inventory","pump"],"artPath":"Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend","gamePath":"assets/models/tools/feather_duster.glb","inEngine":true,"artFiles":["Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend","Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png","Tools/FeatherDuster/Source/feather-duster.fbx"],"gameFiles":[]}
+
+## Village fingerpost [asset-fingerpost]
+
+asset • working • review
+
+Place two rotatable blank arrows southwest of the pump. Lettering markers only. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Fingerpost/Blender/Fingerpost.blend`
+- `Environment/Fingerpost/Reference/Fingerpost_Back.png`
+- `Environment/Fingerpost/Reference/Fingerpost_Front.png`
+- `Environment/Fingerpost/Reference/Fingerpost_Left.png`
+- `Environment/Fingerpost/Reference/Fingerpost_Right.png`
+- `Environment/Fingerpost/Source/finger_post.fbx`
+
+Game files
+
+- `scenes/world/landmarks/fingerpost.tscn`
+
+{"source":"Art/Environment/Fingerpost/INDEX.md","links":["village-green","asset-furniture-study","asset-valley-plan"],"artPath":"Environment/Fingerpost/Blender/Fingerpost.blend","gamePath":"assets/models/environment/fingerpost.glb","inEngine":true,"artFiles":["Environment/Fingerpost/Blender/Fingerpost.blend","Environment/Fingerpost/Reference/Fingerpost_Back.png","Environment/Fingerpost/Reference/Fingerpost_Front.png","Environment/Fingerpost/Reference/Fingerpost_Left.png","Environment/Fingerpost/Reference/Fingerpost_Right.png","Environment/Fingerpost/Source/finger_post.fbx"],"gameFiles":["scenes/world/landmarks/fingerpost.tscn"]}
+
+## Limestone flags [asset-flags]
+
+asset • working • review
+
+Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/limestone_flags_detail.png`
+- `assets/materials/ground/limestone_flags.tres`
+
+{"source":"Art/Environment/GroundSurfaces/INDEX.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/04_Limestone_Flags_BaseColor.png","gamePath":"assets/materials/ground/limestone_flags.png","inEngine":true,"gameFiles":["assets/materials/ground/limestone_flags_detail.png","assets/materials/ground/limestone_flags.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"]}
+
+## Village grass base [asset-ground-grass]
+
+asset • working • review
+
+Base colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/village_grass_detail.png`
+- `assets/materials/ground/village_ground.tres`
+
+{"source":"Art/Environment/GroundSurfaces/INDEX.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/01_Village_Grass_BaseColor.png","gamePath":"assets/materials/ground/village_grass.png","inEngine":true,"gameFiles":["assets/materials/ground/village_grass_detail.png","assets/materials/ground/village_ground.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"]}
+
+## lane_surface [asset-lane-surface]
+
+asset • historical • review
+
+`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.
+
+Base colour PNG and packed detail maps. Shared village ground and route mask. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/golden_gravel_detail.png`
+- `assets/materials/ground/village_ground.tres`
+
+Evidence — Art/Environment/GroundSurfaces/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-ground","village-green"],"artPath":"Environment/GroundSurfaces/Source/02_Golden_Gravel_BaseColor.png","gamePath":"assets/materials/ground/golden_gravel.png","inEngine":true,"gameFiles":["assets/materials/ground/golden_gravel_detail.png","assets/materials/ground/village_ground.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"],"currentSource":"Art/Environment/GroundSurfaces/INDEX.md"}
+
+## Litter bin [asset-litter-bin]
+
+asset • working • review
+
+Test a recessed liner and cylindrical collider between board and bench. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/LitterBin/Blender/LitterBin.blend`
+- `Environment/LitterBin/Reference/LitterBin_Back.png`
+- `Environment/LitterBin/Reference/LitterBin_Front.png`
+- `Environment/LitterBin/Reference/LitterBin_Left.png`
+- `Environment/LitterBin/Reference/LitterBin_Right.png`
+- `Environment/LitterBin/Source/litter_bin.fbx`
+
+Game files
+
+- `scenes/world/landmarks/litter_bin.tscn`
+
+{"source":"Art/Environment/LitterBin/INDEX.md","links":["village-green","asset-furniture-study","asset-green-furniture"],"artPath":"Environment/LitterBin/Blender/LitterBin.blend","gamePath":"assets/models/environment/litter_bin.glb","inEngine":true,"artFiles":["Environment/LitterBin/Blender/LitterBin.blend","Environment/LitterBin/Reference/LitterBin_Back.png","Environment/LitterBin/Reference/LitterBin_Front.png","Environment/LitterBin/Reference/LitterBin_Left.png","Environment/LitterBin/Reference/LitterBin_Right.png","Environment/LitterBin/Source/litter_bin.fbx"],"gameFiles":["scenes/world/landmarks/litter_bin.tscn"]}
+
+## Village memorial [asset-memorial]
+
+asset • working • review
+
+Test stone and brass across the west lane by Mill Cottage. Plaque and inspection markers have no authored story. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Memorial/Blender/Memorial.blend`
+- `Environment/Memorial/Reference/Memorial_Back.png`
+- `Environment/Memorial/Reference/Memorial_Front.png`
+- `Environment/Memorial/Reference/Memorial_Left.png`
+- `Environment/Memorial/Reference/Memorial_Right.png`
+- `Environment/Memorial/Source/memorial.fbx`
+
+Game files
+
+- `scenes/world/landmarks/memorial.tscn`
+
+{"source":"Art/Environment/Memorial/INDEX.md","links":["village-green","asset-furniture-study","asset-green-furniture"],"artPath":"Environment/Memorial/Blender/Memorial.blend","gamePath":"assets/models/environment/memorial.glb","inEngine":true,"artFiles":["Environment/Memorial/Blender/Memorial.blend","Environment/Memorial/Reference/Memorial_Back.png","Environment/Memorial/Reference/Memorial_Front.png","Environment/Memorial/Reference/Memorial_Left.png","Environment/Memorial/Reference/Memorial_Right.png","Environment/Memorial/Source/memorial.fbx"],"gameFiles":["scenes/world/landmarks/memorial.tscn"]}
+
+## Nigel’s drinking trough [asset-nigel-trough]
+
+asset • working • review
+
+Approved for assembly. Preserve the 300 mm level and rim clearance. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend`
+- `Environment/Nigel_Trough/References/Back.png`
+- `Environment/Nigel_Trough/References/Front.png`
+- `Environment/Nigel_Trough/References/Left.png`
+- `Environment/Nigel_Trough/References/Right.png`
+- `Environment/Nigel_Trough/Source/nigel_trough.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_pump.tscn`
+
+The older Game/scenes/world/landmarks/animal_basin.tscn remains on disk. The live assembly uses the shared pump GLB.
+
+{"source":"Art/Environment/Nigel_Trough/INDEX.md","links":["pump","nigel","sys-water"],"artPath":"Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend","Environment/Nigel_Trough/References/Back.png","Environment/Nigel_Trough/References/Front.png","Environment/Nigel_Trough/References/Left.png","Environment/Nigel_Trough/References/Right.png","Environment/Nigel_Trough/Source/nigel_trough.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"]}
+
+## nigel_v2 [asset-nigel-v2]
+
+asset • historical • review
+
+`nigel_v2` · Plate 01 · Hero wildlife
+
+Approved Blender master 2.5.6c and F6 export 2.5.7a. Ten actions, 12 bones, 550 mm at 24 fps. Separate menu and gameplay playback. Live appearance, scale and low basin initially accepted. Locomotion and companion movement remain open. Rights unresolved. Historical shared reel at Characters/Nigel/Review/Latest.mp4.
+
+Art files
+
+- `Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb`
+- `Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png`
+- `Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx`
+- `Characters/Nigel/Source/Nigel_V2.blend`
+
+Game files
+
+- `scenes/characters/nigel/nigel_v2.tscn`
+- `scenes/wildlife/nigel.tscn`
+
+Evidence — Art/Characters/Nigel/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["nigel","sys-encounter","sys-companion","stage-2-5-6c","stage-2-5-7a"],"artPath":"Characters/Nigel/Blender/Nigel_V2_Approved.blend","gamePath":"assets/models/characters/nigel/nigel_v2.glb","inEngine":true,"artFiles":["Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb","Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png","Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx","Characters/Nigel/Source/Nigel_V2.blend"],"gameFiles":["scenes/characters/nigel/nigel_v2.tscn","scenes/wildlife/nigel.tscn"],"currentSource":"Art/Characters/Nigel/INDEX.md"}
+
+## Parish noticeboard [asset-noticeboard]
+
+asset • working • review
+
+Mount a blank 950 × 550 mm cork panel north of the pump. No notices or story interaction yet. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Noticeboard/Blender/Noticeboard.blend`
+- `Environment/Noticeboard/Reference/Noticeboard_Back.png`
+- `Environment/Noticeboard/Reference/Noticeboard_Front.png`
+- `Environment/Noticeboard/Reference/Noticeboard_Left.png`
+- `Environment/Noticeboard/Reference/Noticeboard_Right.png`
+- `Environment/Noticeboard/Source/notice_board.fbx`
+
+Game files
+
+- `scenes/world/landmarks/noticeboard.tscn`
+
+{"source":"Art/Environment/Noticeboard/INDEX.md","links":["village-green","asset-furniture-study","brenda-tuppence","asset-green-furniture"],"artPath":"Environment/Noticeboard/Blender/Noticeboard.blend","gamePath":"assets/models/environment/noticeboard.glb","inEngine":true,"artFiles":["Environment/Noticeboard/Blender/Noticeboard.blend","Environment/Noticeboard/Reference/Noticeboard_Back.png","Environment/Noticeboard/Reference/Noticeboard_Front.png","Environment/Noticeboard/Reference/Noticeboard_Left.png","Environment/Noticeboard/Reference/Noticeboard_Right.png","Environment/Noticeboard/Source/notice_board.fbx"],"gameFiles":["scenes/world/landmarks/noticeboard.tscn"]}
+
+## Open hand icon [asset-open-hand]
+
+asset • working • review
+
+SVG highlights the empty selection beside four tools.
+
+{"source":"Game/scenes/player/inspection_hud.gd","links":["sys-inventory"],"gamePath":"assets/ui/icons/tools/open_hand.svg","inEngine":true}
+
+## Pump paving [asset-paving]
+
+asset • working • review
+
+Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.
+
+Art files
+
+- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`
+
+Game files
+
+- `assets/materials/ground/pump_paving_detail.png`
+- `assets/materials/ground/pump_paving.tres`
+
+{"source":"Art/Environment/GroundSurfaces/INDEX.md","links":["sys-ground","pump","asset-green-pad"],"artPath":"Environment/GroundSurfaces/Source/05_Pump_Paving_BaseColor.png","gamePath":"assets/materials/ground/pump_paving.png","inEngine":true,"gameFiles":["assets/materials/ground/pump_paving_detail.png","assets/materials/ground/pump_paving.tres"],"artFiles":["Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"]}
+
+## Pillar postbox [asset-postbox]
+
+asset • working • review
+
+Place a static box near Apple Cottage. Cylindrical collision and slot marker only. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/PostBox/Blender/PostBox.blend`
+- `Environment/PostBox/Reference/Postbox_Back.png`
+- `Environment/PostBox/Reference/Postbox_Front.png`
+- `Environment/PostBox/Reference/Postbox_Left.png`
+- `Environment/PostBox/Reference/Postbox_Right.png`
+- `Environment/PostBox/Source/postbox.fbx`
+
+Game files
+
+- `scenes/world/landmarks/postbox.tscn`
+
+{"source":"Art/Environment/PostBox/INDEX.md","links":["village-green","asset-furniture-study","derek-sidebottom"],"artPath":"Environment/PostBox/Blender/PostBox.blend","gamePath":"assets/models/environment/postbox.glb","inEngine":true,"artFiles":["Environment/PostBox/Blender/PostBox.blend","Environment/PostBox/Reference/Postbox_Back.png","Environment/PostBox/Reference/Postbox_Front.png","Environment/PostBox/Reference/Postbox_Left.png","Environment/PostBox/Reference/Postbox_Right.png","Environment/PostBox/Source/postbox.fbx"],"gameFiles":["scenes/world/landmarks/postbox.tscn"]}
+
+## pump_body [asset-pump-body]
+
+asset • historical • review
+
+`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.
+
+The approved 2.7.5b assembly replaced 2.7.5a. The F5 version is 2.7.5c. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/WaterPump/Blender/WaterPump_2.7.5a.blend`
+- `Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend`
+- `Environment/WaterPump/References/Green and gold pump side view-4.png`
+- `Environment/WaterPump/References/Mirrored green prop with brass spout-8.png`
+- `Environment/WaterPump/References/Plain-back view of green pump body-6.png`
+- `Environment/WaterPump/References/Victorian teal water pump body-1.png`
+- `Environment/WaterPump/Source/pump.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_pump.tscn`
+
+Evidence — Art/Environment/WaterPump/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","village-green","asset-pump-working-parts","detail-2"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/WaterPump/Blender/WaterPump_2.7.5a.blend","Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","Environment/WaterPump/References/Green and gold pump side view-4.png","Environment/WaterPump/References/Mirrored green prop with brass spout-8.png","Environment/WaterPump/References/Plain-back view of green pump body-6.png","Environment/WaterPump/References/Victorian teal water pump body-1.png","Environment/WaterPump/Source/pump.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/WaterPump/INDEX.md"}
+
+## pump_trough [asset-pump-trough]
+
+asset • historical • review
+
+`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.
+
+Approved for assembly. Main stone basin at 490 mm drains to the separate low basin. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend`
+- `Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png`
+- `Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png`
+- `Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png`
+- `Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png`
+- `Environment/Main_Trough/Source/main_trough.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_pump.tscn`
+
+Evidence — Art/Environment/Main_Trough/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","asset-nigel-trough","sys-water"],"artPath":"Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","gamePath":"assets/models/environment/water_pump.glb","inEngine":true,"artFiles":["Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend","Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png","Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png","Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png","Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png","Environment/Main_Trough/Source/main_trough.fbx"],"gameFiles":["scenes/world/landmarks/village_pump.tscn"],"currentSource":"Art/Environment/Main_Trough/INDEX.md"}
+
+## pump_working_parts [asset-pump-working-parts]
+
+asset • historical • review
+
+`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.
+
+Bolt, lever and outlet share the approved assembly. Godot owns dirt, webs and water. Review the in-game presentation separately.
+
+Evidence — Art/Environment/WaterPump/INDEX.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["pump","sys-repair","sys-water"],"artPath":"Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend","gamePath":"scenes/world/landmarks/village_pump.tscn","inEngine":true,"currentSource":"Art/Environment/WaterPump/INDEX.md"}
+
+## Planter soil [asset-soil]
+
+asset • working • review
+
+Optional separate mesh mounted in the barrel scene.
+
+{"source":"Art/Environment/BarrelPlanter/INDEX.md","links":["asset-barrel-planter"],"artPath":"Environment/BarrelPlanter/Blender/BarrelPlanter.blend","gamePath":"assets/models/environment/barrel_soil.glb","inEngine":true}
+
+## Adjustable spanner [asset-spanner]
+
+asset • working • review
+
+Slot 1 turns the bolt. Both views. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Tools/Spanner/Blender/Spanner_Candidate.blend`
+- `Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png`
+- `Tools/Spanner/Source/spanner.fbx`
+
+{"source":"Art/Tools/Spanner/INDEX.md","links":["asset-tools","sys-inventory","pump"],"artPath":"Tools/Spanner/Blender/Spanner_Candidate.blend","gamePath":"assets/models/tools/spanner.glb","inEngine":true,"artFiles":["Tools/Spanner/Blender/Spanner_Candidate.blend","Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png","Tools/Spanner/Source/spanner.fbx"],"gameFiles":[]}
+
+## Victorian street lamps [asset-street-lamp]
+
+asset • working • review
+
+Light the campsite route with five lamps and a reversible Night Mode preview. No power puzzle. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/StreetLamp/Blender/StreetLamp.blend`
+- `Environment/StreetLamp/Reference/StreetLamp_Back.png`
+- `Environment/StreetLamp/Reference/StreetLamp_Front.png`
+- `Environment/StreetLamp/Reference/StreetLamp_Left.png`
+- `Environment/StreetLamp/Reference/StreetLamp_Right.png`
+- `Environment/StreetLamp/Source/street_lamp.fbx`
+
+Game files
+
+- `scenes/world/landmarks/street_lamp.tscn`
+
+{"source":"Art/Environment/StreetLamp/INDEX.md","links":["village-green","asset-furniture-study","campsite","sys-light"],"artPath":"Environment/StreetLamp/Blender/StreetLamp.blend","gamePath":"assets/models/environment/street_lamp.glb","inEngine":true,"artFiles":["Environment/StreetLamp/Blender/StreetLamp.blend","Environment/StreetLamp/Reference/StreetLamp_Back.png","Environment/StreetLamp/Reference/StreetLamp_Front.png","Environment/StreetLamp/Reference/StreetLamp_Left.png","Environment/StreetLamp/Reference/StreetLamp_Right.png","Environment/StreetLamp/Source/street_lamp.fbx"],"gameFiles":["scenes/world/landmarks/street_lamp.tscn"]}
+
+## Red telephone box [asset-telephone-box]
+
+asset • working • review
+
+Place the kiosk at the eastern wall gap. The proposed High Street call remains unwired. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/TelephoneBox/Blender/TelephoneBox.blend`
+- `Environment/TelephoneBox/Reference/TelephoneBox_Back.png`
+- `Environment/TelephoneBox/Reference/TelephoneBox_Front.png`
+- `Environment/TelephoneBox/Reference/TelephoneBox_Left.png`
+- `Environment/TelephoneBox/Reference/TelephoneBox_Right.png`
+- `Environment/TelephoneBox/Source/phone_box.fbx`
+
+Game files
+
+- `scenes/world/landmarks/telephone_box.tscn`
+
+{"source":"Art/Environment/TelephoneBox/INDEX.md","links":["village-green","asset-furniture-study","phone","high-street","asset-high-street-04"],"artPath":"Environment/TelephoneBox/Blender/TelephoneBox.blend","gamePath":"assets/models/environment/telephone_box.glb","inEngine":true,"artFiles":["Environment/TelephoneBox/Blender/TelephoneBox.blend","Environment/TelephoneBox/Reference/TelephoneBox_Back.png","Environment/TelephoneBox/Reference/TelephoneBox_Front.png","Environment/TelephoneBox/Reference/TelephoneBox_Left.png","Environment/TelephoneBox/Reference/TelephoneBox_Right.png","Environment/TelephoneBox/Source/phone_box.fbx"],"gameFiles":["scenes/world/landmarks/telephone_box.tscn"]}
+
+## Tools [asset-tools]
+
+asset • historical • review
+
+**Tools** — spanner, duster, tape and digestive. Match hand and first-person offsets independently. Verify the handle stays in the palm through movement.
+
+All four held models are live in both views per Art/START_HERE.md. See individual entries for review and rights. Preserve the checklist as a group.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-spanner","asset-biscuit","asset-duct-tape","asset-feather-duster","sys-inventory"],"inEngine":true}
+
+## Village stocks [asset-village-stocks]
+
+asset • working • review
+
+Keep both openings clear in a static test between bin and board. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.
+
+Art files
+
+- `Environment/VillageStocks/Blender/VillageStocks.blend`
+- `Environment/VillageStocks/Reference/VillageStocks_Back.png`
+- `Environment/VillageStocks/Reference/VillageStocks_Front.png`
+- `Environment/VillageStocks/Reference/VillageStocks_Left.png`
+- `Environment/VillageStocks/Reference/VillageStocks_Right.png`
+- `Environment/VillageStocks/Source/village_stocks.fbx`
+
+Game files
+
+- `scenes/world/landmarks/village_stocks.tscn`
+
+{"source":"Art/Environment/VillageStocks/INDEX.md","links":["village-green","asset-furniture-study","asset-green-furniture"],"artPath":"Environment/VillageStocks/Blender/VillageStocks.blend","gamePath":"assets/models/environment/village_stocks.glb","inEngine":true,"artFiles":["Environment/VillageStocks/Blender/VillageStocks.blend","Environment/VillageStocks/Reference/VillageStocks_Back.png","Environment/VillageStocks/Reference/VillageStocks_Front.png","Environment/VillageStocks/Reference/VillageStocks_Left.png","Environment/VillageStocks/Reference/VillageStocks_Right.png","Environment/VillageStocks/Source/village_stocks.fbx"],"gameFiles":["scenes/world/landmarks/village_stocks.tscn"]}
+
+## flower_buttercup [asset-flower-buttercup]
+
+asset • historical • done
+
+`flower_buttercup` — yellow meadow scatter.
+
+Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
+
+Evidence — Game/scenes/world/village/plant_mesh.gd
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
+
+## flower_daisy [asset-flower-daisy]
+
+asset • historical • done
+
+`flower_daisy` — small pale clusters at camp and green.
+
+Procedural species in the approved 2.10.5b mix. No separate model or individual sign-off established.
+
+Evidence — Game/scenes/world/village/plant_mesh.gd
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["sys-plants","grass"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/plant_mesh.gd"}
+
+## Village furniture · study 07 [asset-furniture-study]
+
+asset • working • done
+
+External PNG for comparing village props. No separate approval established.
+
+{"source":"Art/Environment/07_Village_Furniture.png","links":["village-green","asset-green-furniture"],"artPath":"Environment/07_Village_Furniture.png","inEngine":false}
+
+## grass_meadow [asset-grass-meadow]
+
+asset • historical • done
+
+`grass_meadow` — low and tall tufts, slight colour variation.
+
+Six external planting references guide procedural geometry. Wind and appearance approved at 2.10.5b. The PNGs are reference only.
+
+Art files
+
+- `Environment/LivingGrass/References/01_Village_Green.png`
+- `Environment/LivingGrass/References/02_Plant_Varieties.png`
+- `Environment/LivingGrass/References/03_Gravel_Path.png`
+- `Environment/LivingGrass/References/04_Pump.png`
+- `Environment/LivingGrass/References/05_Bench.png`
+- `Environment/LivingGrass/References/06_Meadow.png`
+
+Game files
+
+- `scenes/world/village/plant_mesh.gd`
+- `scenes/world/village/living_grass.gd`
+
+Evidence — Game/PROGRESS.md
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["grass","sys-plants","village-green"],"artPath":"Environment/LivingGrass/References/06_Meadow.png","gamePath":"scenes/world/village/village.tscn","inEngine":true,"artFiles":["Environment/LivingGrass/References/01_Village_Green.png","Environment/LivingGrass/References/02_Plant_Varieties.png","Environment/LivingGrass/References/03_Gravel_Path.png","Environment/LivingGrass/References/04_Pump.png","Environment/LivingGrass/References/05_Bench.png","Environment/LivingGrass/References/06_Meadow.png"],"gameFiles":["scenes/world/village/plant_mesh.gd","scenes/world/village/living_grass.gd"],"visuallyApproved":true,"currentSource":"Game/PROGRESS.md"}
+
+## Plate 01 · Village Green [asset-plate-1]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![Village Green](concepts/01_village_green.png)
+
+{"source":"archive/docs/concepts/01_village_green.png","links":["village-green","pump","nigel","asset-green-furniture","asset-green-clock","asset-green-pad","asset-green-pond"],"gamePath":"docs/concepts/01_village_green.png","inEngine":false,"visuallyApproved":true}
+
+## Plate 02 · Campsite [asset-plate-2]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![Campsite](concepts/02_campsite.png)
+
+{"source":"archive/docs/concepts/02_campsite.png","links":["campsite","asset-van-interior","asset-van-exterior","asset-van-radio","asset-van-tea-set","asset-camp-chair","asset-camp-props","asset-camp-reception"],"gamePath":"docs/concepts/02_campsite.png","inEngine":false,"visuallyApproved":true}
+
+## Plate 03 · Cottages [asset-plate-3]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![Cottages](concepts/03_cottages.png)
+
+{"source":"archive/docs/concepts/03_cottages.png","links":["village-green","asset-cottage-kit-03","asset-resident-details-03"],"gamePath":"docs/concepts/03_cottages.png","inEngine":false,"visuallyApproved":true}
+
+## Plate 04 · High Street [asset-plate-4]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![High Street](concepts/04_high_street.png)
+
+{"source":"archive/docs/concepts/04_high_street.png","links":["high-street","asset-high-street-04","asset-shop-props-04","phone","bakery"],"gamePath":"docs/concepts/04_high_street.png","inEngine":false,"visuallyApproved":true}
+
+## Plate 05 · Vegetation [asset-plate-5]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![Vegetation](concepts/05_vegetation.png)
+
+{"source":"archive/docs/concepts/05_vegetation.png","links":["woodland","asset-tree-concepts","asset-grass-meadow","asset-fern-bracken","asset-flower-bluebell","asset-flower-foxglove","asset-reeds-bulrush","asset-shrub-dog-rose","asset-tree-apple-blossom","asset-tree-willow-pollard","asset-tree-birch"],"gamePath":"docs/concepts/05_vegetation.png","inEngine":false,"visuallyApproved":true}
+
+## Plate 06 · Boundaries [asset-plate-6]
+
+asset • approved • done
+
+Approved visual direction. Layout and production details remain proposals.
+
+![Boundaries](concepts/06_boundaries.png)
+
+{"source":"archive/docs/concepts/06_boundaries.png","links":["asset-wall-stone-corner","asset-wall-stone-slope","asset-wall-stone-straight-a","asset-gate-cottage","asset-gate-farm","asset-gate-footpath","asset-gate-iron","asset-post-limestone","asset-stile-timber","asset-hedge-box","asset-hedge-hawthorn","asset-fence-hazel","asset-fence-picket","asset-fence-rail"],"gamePath":"docs/concepts/06_boundaries.png","inEngine":false,"visuallyApproved":true}
+
+## Four sky studies [asset-sky]
+
+asset • working • done
+
+Reference PNGs guide four approved manual skies. Game renders a procedural atmosphere. The reference images stay external.
+
+Art files
+
+- `Environment/Skies/References/01_Morning.png`
+- `Environment/Skies/References/02_Afternoon.png`
+- `Environment/Skies/References/03_Sunset.png`
+- `Environment/Skies/References/04_Night.png`
+
+Game files
+
+- `scenes/world/atmosphere.gdshader`
+
+{"source":"Game/docs/ART_DIRECTION.md","links":["skies","sys-light"],"artPath":"Environment/Skies/References/01_Morning.png","gamePath":"scenes/main/main.tscn","inEngine":true,"artFiles":["Environment/Skies/References/01_Morning.png","Environment/Skies/References/02_Afternoon.png","Environment/Skies/References/03_Sunset.png","Environment/Skies/References/04_Night.png"],"gameFiles":["scenes/world/atmosphere.gdshader"],"visuallyApproved":true}
+
+## Somerset tree concepts [asset-tree-concepts]
+
+asset • working • done
+
+Oak, Village Green and species sheets plus modular trunk and foliage studies. Pollarded willow, horse chestnut, silver birch, apple and weeping willow remain candidates. Only the two English oak variants have verified production GLBs here.
+
+Art files
+
+- `Environment/Trees/Concepts/01_Muddlecombe_Oak.png`
+- `Environment/Trees/Concepts/02_Village_Green.png`
+- `Environment/Trees/Concepts/03_Trees_of_Somerset.png`
+- `Environment/Trees/Modular_Oak/01_Trunk.png`
+- `Environment/Trees/Modular_Oak/02_Foliage.png`
+
+{"source":"Art/Environment/Trees/INDEX.md","links":["hero","thin","asset-tree-willow-pollard","asset-tree-apple-blossom","asset-tree-birch","asset-tree-oak-a"],"artPath":"Environment/Trees/Concepts/03_Trees_of_Somerset.png","artFiles":["Environment/Trees/Concepts/01_Muddlecombe_Oak.png","Environment/Trees/Concepts/02_Village_Green.png","Environment/Trees/Concepts/03_Trees_of_Somerset.png","Environment/Trees/Modular_Oak/01_Trunk.png","Environment/Trees/Modular_Oak/02_Foliage.png"],"inEngine":false}
+
+## HUD and repair captures [asset-ui-f]
+
+asset • historical • done
+
+Historical PNGs of Phase 1.5f. Later interface work supersedes these views.
+
+Game files
+
+- `docs/phase_1_5f/clean.png`
+- `docs/phase_1_5f/help.png`
+- `docs/phase_1_5f/intro.png`
+- `docs/phase_1_5f/nigel_ui.png`
+- `docs/phase_1_5f/repaired.png`
+- `docs/phase_1_5f/selection.png`
+- `docs/phase_1_5f/tighten.png`
+
+{"source":"Game/docs/phase_1_5f/clean.png","links":["sys-hud"],"gamePath":"docs/phase_1_5f/clean.png","inEngine":false,"gameFiles":["docs/phase_1_5f/clean.png","docs/phase_1_5f/help.png","docs/phase_1_5f/intro.png","docs/phase_1_5f/nigel_ui.png","docs/phase_1_5f/repaired.png","docs/phase_1_5f/selection.png","docs/phase_1_5f/tighten.png"]}
+
+## Menu and settings captures [asset-ui-g]
+
+asset • historical • done
+
+Historical PNGs of Phase 1.5g. Later interface work supersedes these views.
+
+Game files
+
+- `docs/phase_1_5g/confirmation.png`
+- `docs/phase_1_5g/main_menu.png`
+- `docs/phase_1_5g/pause.png`
+- `docs/phase_1_5g/settings.png`
+
+{"source":"Game/docs/phase_1_5g/main_menu.png","links":["sys-menus"],"gamePath":"docs/phase_1_5g/main_menu.png","inEngine":false,"gameFiles":["docs/phase_1_5g/confirmation.png","docs/phase_1_5g/main_menu.png","docs/phase_1_5g/pause.png","docs/phase_1_5g/settings.png"]}
+
+## Valley plan B [asset-valley-plan]
+
+asset • working • done
+
+Working geometry. See VALLEY_PLAN.svg and VALLEY_ROUTES.json for layout and coordinates.
+
+![Valley plan B](VALLEY_PLAN.png)
+
+{"source":"archive/docs/VALLEY_PLAN.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/VALLEY_PLAN.png","inEngine":false}
+
+## van_exterior [asset-van-exterior]
+
+asset • historical • done
+
+`van_exterior` — seafoam and cream body, wheels, roof rack, mirrors and clear step. Separate sliding door and test headroom with Dave.
+
+Static Godot prototype beside spawn. The full modular checklist and moving door are unverified.
+
+Evidence — Game/scenes/world/village/village.tscn
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["campsite","sys-village"],"gamePath":"scenes/campervan/campervan.tscn","inEngine":true,"currentSource":"Game/scenes/world/village/village.tscn"}
+
+## Village greybox kit [asset-village-kit]
+
+asset • working • done
+
+Reusable Godot scenes in the development village. These proxies do not certify the art checklist.
+
+Game files
+
+- `scenes/world/village/tree.tscn`
+- `scenes/world/village/cottage.tscn`
+- `scenes/world/village/crate.tscn`
+- `scenes/world/village/stone_wall.tscn`
+- `scenes/world/village/limestone_pavement.tscn`
+
+{"source":"Game/scenes/world/village/village.tscn","links":["asset-wall-stone-straight-a","asset-cottage-kit-03","asset-tree-oak-a","sys-village"],"gamePath":"scenes/world/village/village.tscn","inEngine":true,"gameFiles":["scenes/world/village/tree.tscn","scenes/world/village/cottage.tscn","scenes/world/village/crate.tscn","scenes/world/village/stone_wall.tscn","scenes/world/village/limestone_pavement.tscn"]}
+
+## Visitor illustration [asset-visitor]
+
+asset • working • done
+
+Atmosphere and landmark relationships only.
+
+![Visitor illustration](MUDDLECOMBE.png)
+
+{"source":"archive/docs/MUDDLECOMBE.png","links":["decision-routes","campsite","village-green","high-street","allotments","old-mill","railway-station","woodland","observatory"],"gamePath":"docs/MUDDLECOMBE.png","inEngine":false}
 
 ## camp_chair [asset-camp-chair]
 
@@ -706,7 +1708,7 @@ asset • historical • unverified
 
 `camp_props` — jug, unsigned arrivals sheet, tent, bedroll, picnic blanket and spare peg tin.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["question-1","detail-1"]}
 
 ## camp_reception [asset-camp-reception]
 
@@ -714,7 +1716,7 @@ asset • historical • unverified
 
 `camp_reception` — timber hut, stable door, counter, bell and arrow notice. Keep text editable.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["detail-1","ch1"]}
 
 ## Cottage kit · 03 [asset-cottage-kit-03]
 
@@ -724,21 +1726,13 @@ asset • historical • unverified
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
-## Dave V3 [asset-dave-v3]
-
-asset • historical • unverified
-
-**Dave V3** — retain V2 as fallback. Review hair, silhouette, joints, tool sockets and finger poses separately. Test idle, walk, run and jump.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
 ## Distant districts [asset-distant-districts]
 
 asset • historical • unverified
 
 **Distant districts** — greenhouse, sheds, mill wheel, footbridge, workshop, station canopy and observatory. Confirm their layouts before detailed production.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["old-mill","allotments","woodland","railway-station","observatory"]}
 
 ## fence_hazel [asset-fence-hazel]
 
@@ -777,22 +1771,6 @@ asset • historical • unverified
 asset • historical • unverified
 
 `flower_bluebell` — woodland drifts.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## flower_buttercup [asset-flower-buttercup]
-
-asset • historical • unverified
-
-`flower_buttercup` — yellow meadow scatter.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## flower_daisy [asset-flower-daisy]
-
-asset • historical • unverified
-
-`flower_daisy` — small pale clusters at camp and green.
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
@@ -836,21 +1814,13 @@ asset • historical • unverified
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
-## grass_meadow [asset-grass-meadow]
-
-asset • historical • unverified
-
-`grass_meadow` — low and tall tufts, slight colour variation.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
 ## green_clock [asset-green-clock]
 
 asset • historical • unverified
 
 `green_clock` — tower silhouette, editable face and independent hands. Stopped time 3:17.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["clock","ch1"]}
 
 ## green_furniture [asset-green-furniture]
 
@@ -858,7 +1828,9 @@ asset • historical • unverified
 
 `green_furniture` — parish board, bench and editable repair tag. Leave Nigel’s path open.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+Bench and blank board are live. The proposed repair tag remains unverified.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-bench","asset-noticeboard","detail-2"]}
 
 ## green_pad [asset-green-pad]
 
@@ -866,7 +1838,9 @@ asset • historical • unverified
 
 `green_pad` — worn gravel oval, scattered setts and two edge variants.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+A temporary stone surface is live. The historical gravel kit remains unverified.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-paving"]}
 
 ## green_pond [asset-green-pond]
 
@@ -906,53 +1880,13 @@ asset • historical • unverified
 
 `hill_dome_proxy` — distinctive pale dome for the distant ridge sightline.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## lane_surface [asset-lane-surface]
-
-asset • historical • unverified
-
-`lane_surface` — compacted gravel, worn centre, quieter verges and bend transitions.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## nigel_v2 [asset-nigel-v2]
-
-asset • historical • unverified
-
-`nigel_v2` · Plate 01 · Hero wildlife
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["observatory"]}
 
 ## post_limestone [asset-post-limestone]
 
 asset • historical • unverified
 
 `post_limestone` — capped pier with hinge sockets.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## pump_body [asset-pump-body]
-
-asset • historical • unverified
-
-`pump_body` — green casting, spout and brass bands. Preserve the existing outlet marker.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## pump_trough [asset-pump-trough]
-
-asset • historical • unverified
-
-`pump_trough` — hollow limestone rim, water plane and duck access. Test splash and fill positions.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## pump_working_parts [asset-pump-working-parts]
-
-asset • historical • unverified
-
-`pump_working_parts` — separate bolt, pivot, lever, wooden grip, grime and removable web patches.
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
@@ -978,7 +1912,7 @@ asset • historical • unverified
 
 **Shop props · 04** — striped awning, two paper bags, loaves, brush, watering cans, post bike, panniers, pub bench and drake sign.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-bicycle"]}
 
 ## shrub_dog_rose [asset-shrub-dog-rose]
 
@@ -993,14 +1927,6 @@ asset • historical • unverified
 asset • historical • unverified
 
 `stile_timber` — steps and handpost. Keep an alternative walkable path.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
-## Tools [asset-tools]
-
-asset • historical • unverified
-
-**Tools** — spanner, duster, tape and digestive. Match hand and first-person offsets independently. Verify the handle stays in the palm through movement.
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
@@ -1036,14 +1962,6 @@ asset • historical • unverified
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
 
-## van_exterior [asset-van-exterior]
-
-asset • historical • unverified
-
-`van_exterior` — seafoam and cream body, wheels, roof rack, mirrors and clear step. Separate sliding door and test headroom with Dave.
-
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
-
 ## van_interior [asset-van-interior]
 
 asset • historical • unverified
@@ -1058,7 +1976,7 @@ asset • historical • unverified
 
 `van_radio` — vintage case, dial and switches. Allow an inactive and working state.
 
-{"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["detail-3","tea"]}
 
 ## van_tea_set [asset-van-tea-set]
 
@@ -1091,6 +2009,1351 @@ asset • historical • unverified
 `wall_stone_straight_a` · Plate 06, top left · First boundary module
 
 {"source":"archive/docs/ASSET_LIBRARY.md","links":[]}
+
+## Quests, clues and world changes [sys-clues]
+
+note • proposed • planned
+
+Track stable IDs for clues, repairs, shortcuts and rewards. Keep essential clues recoverable without optional residents. No general quest tracker verified.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["continuity-and-implementation","ch1","ch5","sys-save","sys-van"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Comfort and tea [sys-comfort]
+
+note • proposed • planned
+
+Optional rest, biscuits and tea could restore wellbeing. Suggested 0–100 scale with no initial decay. Never block repairs or penalise exploration.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-biscuit","sys-seat","asset-camp-chair"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Future day and night cycle [sys-cycle]
+
+note • proposed • planned
+
+Allow continuous time later without forced sleep or time-gated objectives. Keep stopped story clocks distinct from the lighting profile.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["clock","sys-light","decision-routes"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Saving game progress [sys-save]
+
+note • proposed • planned
+
+Preferences persist today. Repairs, water and companionship reset between sessions. Local versioned saves and later cloud support remain design goals.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["pump","sys-companion","sys-settings"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## Campervan upgrades [sys-van]
+
+note • proposed • planned
+
+A return loop could reveal a radio, kettle, souvenirs and workbench rewards. Van relocation remains undecided.
+
+Evidence at Game 6825fab
+
+- `Game/docs/PROJECT_BIBLE.md`
+- `Game/docs/LEVEL_DESIGN.md`
+
+{"source":"Game/docs/PROJECT_BIBLE.md","links":["tea","asset-van-radio","asset-van-interior","asset-van-tea-set","campsite"],"category":"system","evidence":["Game/docs/PROJECT_BIBLE.md","Game/docs/LEVEL_DESIGN.md"],"implementation":"Design only"}
+
+## 2.5.7d · Tracking and reactions [stage-2-5-7d]
+
+note • historical • paused
+
+Track Dave from the sip and finish dialogue off camera. Add crowd avoidance and occasional tool reactions. Sliding, speed and reunions remain unresolved.
+
+**Delivery** — Behaviour implemented, refinement deferred.
+
+**Review** — Reviewed and deferred.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-companion","nigel","question-review"],"stage":"2.5.7d","implementation":"Behaviour implemented, refinement deferred","visualReview":"Reviewed and deferred","revision":"09bbf7a"}
+
+## Reconciliation · evidence and exceptions [history-audit]
+
+note • historical • done
+
+The archive is a historical snapshot. Game/AGENTS.md gives the story bible precedence over the older Project Bible TBDs. The approved ending stands. Layout B supersedes A for planning. The visitor map is illustrative. The kiosk is temporarily on the Green and the chapter two High Street call remains proposed.
+
+The old Studio README predates the working app. The archived session predates verified oak integration. Stage 2.10.4b is the Studio name for the cloud pass grouped under 2.10.4. The grass benchmark predates the oak placements. The 14-action Dave note describes an earlier checkpoint.
+
+No duplicate original IDs. Hero and Thin shared one placeholder description but point to different GLBs. Keep checklist groups, design studies and production assets distinct. The two 2.5.7b briefs describe one stage. Asset_Organisation supersedes Asset_Workflow_and_Cleanup as a historical brief. Art/Docs/Migration.md and its Inventory.csv and Tripo.csv document the copies and texture mirrors. The Art Git commit 25823fe covers only the initial repository. Local presence does not guarantee recovery from Git.
+
+No separate chat export found in the project material. No independent evidence for numbered 2.5.1–2, 2.7.2–4 or 2.8 deliveries. The combined 1.5f.1–2 summary does not isolate every change. Approval dates and individual authors are left unset where unknown. Technical checks in Game progress are historical. No game playtest during this audit.
+
+The clock gates the proposed call payoff. It need not gate line repair. The pump gates proposed tea and the workshop leads into the proposed finale. These three existing prerequisite edges are design guidance. All new connections are associations.
+
+{"source":"archive/SESSION.md","links":["recovery","question-scope","question-review","question-rights","decision-story","decision-routes","history-game"]}
+
+## Game history · 15–18 December 2026 [history-game]
+
+note • historical • done
+
+Commit dates locate evidence, not player approval dates. Stages below use the surviving labels.
+
+- **15 Dec** — c2c07f7 repository start.
+- **16 Dec** — 7a25272 bootstrap, d653d68 interaction and repairs, b3aade7 pump and first progress ledger, fc0d989 wildlife, f849613 pump audio, a0c1d28 perspective, Dave and HUD, 8ab6ae8 menus and world planning, f70b759 prototype merge, 8aaf512 art direction, c7acf4b Nigel test, a0da99d workspace migration, 8fff4ca live Nigel and camera, 09bbf7a companion, Dave motion and spanner.
+- **17 Dec** — c79326c tools, pump assembly and kiosk, b1addc1 kiosk import settings, 835a0ab scene and resource changes, 7548c2f restores encounter signals on Mac, 56579c1 furniture and seating, c359108 later props, ground and close-camera work, 4b0f427 stone, d2e2a4d daylight and skies.
+- **18 Dec** — 6825fab cloud approval, living plants and oak integration. Evaluation paused.
+
+- 1.1 · First-person movement — Implemented
+- 1.2 · Inspection and dialogue — Implemented
+- 1.3 · Held tools — Implemented
+- 1.4 · Tactile repair — Implemented
+- 1.5 · Water on demand — Implemented
+- 1.5b · Wildlife encounter — Implemented
+- 1.5c · Hybrid camera — Implemented
+- 1.5d · Shoulder framing — Implemented
+- 1.5e · Dave V2 — Implemented
+- 1.5f · Gameplay HUD — Implemented
+- 1.5f.1 · Interaction controls · pass 1 — Implemented
+- 1.5f.2 · Interaction controls · pass 2 — Implemented
+- 1.5g · Startup, pause and preferences — Implemented
+- 2.1 · World and story — Design documentation delivered
+- 2.2 · Cast — Design documentation delivered
+- 2.3 · Valley layout B — Design documentation delivered
+- 2.4 · Art direction — Design documentation delivered
+- 2.5 · First production tests — Mixed evidence across the three studies
+- 2.5.3 · Nigel · First rig — Blender test documented by Art history
+- 2.5.4 · Nigel · Neck and leg weights — Blender test documented by Art history
+- 2.5.5a · Nigel · First waddle — Blender test documented by Art history
+- 2.5.5b · Nigel · Everyday walk — Blender test documented by Art history
+- 2.5.5b.1 · Nigel · Hurry — Blender test documented by Art history
+- 2.5.5c · Nigel · Rest — Blender test documented by Art history
+- 2.5.6a · Nigel · Reactions — Blender test documented by Art history
+- 2.5.6b · Nigel · Drinking — Blender test documented by Art history
+- 2.5.6c · Nigel · Gestures — Blender test documented by Art history
+- 2.5.7a · Nigel in Godot — Godot screen test delivered
+- 2.5.7b · Live Nigel — Implemented
+- 2.5.7b.1 · Curved foot placement — Implemented
+- 2.5.7b.2 · Camera distance — Implemented
+- 2.5.7c · Companion — Implemented
+- 2.5.7d · Tracking and reactions — Behaviour implemented, refinement deferred
+- 2.6.1 · Dave · Movement calibration — Implemented
+- 2.6.2 · Dave · Repair laugh — Implemented
+- 2.6.3a · Dave · Relaxed idle — Implemented
+- 2.6.4 · Dave · Jump and landing — Implemented
+- 2.6.5 · Dave · Personality — Implemented
+- 2.6.6 · Dave · Open hand — Implemented
+- 2.7 · Remaining held tools — Implemented
+- 2.7.1 · Adjustable spanner — Implemented
+- 2.7.5a · Pump candidate — Blender and GLB checkpoint present
+- 2.7.5b · Two-trough assembly — Blender assembly delivered
+- 2.7.5c · Live pump assembly — Implemented
+- 2.9.1 · Red telephone box — Implemented
+- 2.9.2 · Pillar postbox — Implemented
+- 2.9.3 · Victorian street lamps — Implemented
+- 2.9.4 · Cast-iron bollards — Implemented
+- 2.9.5a · Wooden bench — Implemented
+- 2.9.5b · Sitting and standing — Implemented
+- 2.9.6 · Parish noticeboard — Implemented
+- 2.9.7 · Village fingerpost — Implemented
+- 2.9.8 · Litter bin — Implemented
+- 2.9.9 · Barrel planter — Implemented
+- 2.9.10 · Vintage bicycle — Implemented
+- 2.9.11 · Village stocks — Implemented
+- 2.9.12 · Village memorial — Implemented
+- 2.10.1 · Grass and golden gravel — Implemented
+- 2.10.2 · Stone surfaces — Implemented
+- 2.10.3a · Lighting audit — Audit recorded
+- 2.10.3b · Daylight and rendering — Implemented
+- 2.10.4 · Dynamic skies — Implemented
+- 2.10.4b • Skies — Integrated
+- 2.10.5 · Living grass baseline — Historical performance pass documented
+- 2.10.5b • Living vegetation — Integrated
+- 2.10.6a · Tree reference studies — References present in Art
+- 2.10.6b • Evaluate English oaks — Integrated
+- 2.10.7 • Hedgerows — Proposed
+- 2.10.8 • Ground dressing — Proposed
+
+Unnumbered fixes include pump sound and volume adjustments (f849613), restoration of the first-operation and observation signals on Mac (7548c2f) and matching depth-tested close fades on Dave (c359108). Speaker balance, rendered Mac arrival and oblique cloth folds still need review.
+
+{"source":"Game/PROGRESS.md","links":["stage-1-1","stage-1-2","stage-1-3","stage-1-4","stage-1-5","stage-1-5b","stage-1-5c","stage-1-5d","stage-1-5e","stage-1-5f","stage-1-5f-1","stage-1-5f-2","stage-1-5g","stage-2-1","stage-2-2","stage-2-3","stage-2-4","stage-2-5","stage-2-5-3","stage-2-5-4","stage-2-5-5a","stage-2-5-5b","stage-2-5-5b-1","stage-2-5-5c","stage-2-5-6a","stage-2-5-6b","stage-2-5-6c","stage-2-5-7a","stage-2-5-7b","stage-2-5-7b-1","stage-2-5-7b-2","stage-2-5-7c","stage-2-5-7d","stage-2-6-1","stage-2-6-2","stage-2-6-3a","stage-2-6-4","stage-2-6-5","stage-2-6-6","stage-2-7","stage-2-7-1","stage-2-7-5a","stage-2-7-5b","stage-2-7-5c","stage-2-9-1","stage-2-9-2","stage-2-9-3","stage-2-9-4","stage-2-9-5a","stage-2-9-5b","stage-2-9-6","stage-2-9-7","stage-2-9-8","stage-2-9-9","stage-2-9-10","stage-2-9-11","stage-2-9-12","stage-2-10-1","stage-2-10-2","stage-2-10-3a","stage-2-10-3b","stage-2-10-4","skies","stage-2-10-5","grass","stage-2-10-6a","trees","hedges","dressing"]}
+
+## Gameplay systems · implementation index [history-systems]
+
+note • historical • done
+
+- Movement and jump — Present in playable build
+- Exploration and repair cameras — Present in playable build
+- Inventory and held tools — Present in playable build
+- Targeting and inspection — Present in playable build
+- Repair progress and feedback — Present in playable build
+- Pump operation and water — Present in playable build
+- Nigel’s first drink — Present in playable build
+- Following and reactions — Present in playable build
+- Resting on the bench — Present in playable build
+- Startup, pause and session reset — Present in playable build
+- Display, controls and accessibility — Present in playable build
+- Tool strip, captions and prompts — Present in playable build
+- Ambience, wildlife and repair audio — Present in playable build
+- Playable village and traversal — Present in playable build
+- Lighting, skies and street lamps — Present in playable build
+- Terrain materials and route wear — Present in playable build
+- Grass, wildflowers and wind — Present in playable build
+- Oak placement and clearance — Present in playable build
+- Saving game progress — Design only
+- Comfort and tea — Design only
+- Campervan upgrades — Design only
+- Quests, clues and world changes — Design only
+- Future day and night cycle — Design only
+
+{"source":"Game/PROGRESS.md","links":["sys-movement","sys-camera","sys-inventory","sys-interaction","sys-repair","sys-water","sys-encounter","sys-companion","sys-seat","sys-menus","sys-settings","sys-hud","sys-audio","sys-village","sys-light","sys-ground","sys-plants","sys-trees","sys-save","sys-comfort","sys-van","sys-clues","sys-cycle"]}
+
+## 1.1 · First-person movement [stage-1-1]
+
+note • historical • done
+
+Walk, sprint, look and jump from van to Green. Escape originally released the mouse. Pause came later.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit 7a25272 and Game/PROGRESS.md at b3aade7 and current status.
+
+{"source":"Game/PROGRESS.md at b3aade7 and current status","links":["sys-movement","campsite","village-green"],"stage":"1.1","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"7a25272"}
+
+## 1.2 · Inspection and dialogue [stage-1-2]
+
+note • historical • done
+
+Give nearby objects a voice through the central ray, E prompts and subtitled observations.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit d653d68 and Game/PROGRESS.md at b3aade7 and current status.
+
+{"source":"Game/PROGRESS.md at b3aade7 and current status","links":["sys-interaction","sys-hud"],"stage":"1.2","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"d653d68"}
+
+## 1.3 · Held tools [stage-1-3]
+
+note • historical • done
+
+Use four animated first-person tools. Numbers and wheel select a tool, Q clears the hand.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit d653d68 and Game/PROGRESS.md at b3aade7 and current status.
+
+{"source":"Game/PROGRESS.md at b3aade7 and current status","links":["sys-inventory","asset-tools"],"stage":"1.3","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"d653d68"}
+
+## 1.4 · Tactile repair [stage-1-4]
+
+note • historical • done
+
+Restore the pump through four seconds of cleaning followed by three aimed turns. Losing aim pauses progress.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit d653d68 and Game/PROGRESS.md at b3aade7 and current status.
+
+{"source":"Game/PROGRESS.md at b3aade7 and current status","links":["sys-repair","pump"],"stage":"1.4","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"d653d68"}
+
+## 1.5 · Water on demand [stage-1-5]
+
+note • historical • done
+
+Test the repaired handle separately. Three strokes fill the trough over 5.4 seconds. Repeats skip priming. Check the six sounds on speakers.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit b3aade7 and Game/PROGRESS.md at b3aade7 and current status.
+
+{"source":"Game/PROGRESS.md at b3aade7 and current status","links":["sys-water","sys-audio","pump"],"stage":"1.5","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"b3aade7"}
+
+## 1.5b · Wildlife encounter [stage-1-5b]
+
+note • historical • done
+
+Reward successful operation with a mallard visit. Gate dialogue by distance and visibility and unlock four inspections.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit fc0d989 and Game/PROGRESS.md at fc0d989 and current status.
+
+{"source":"Game/PROGRESS.md at fc0d989 and current status","links":["sys-encounter","nigel"],"stage":"1.5b","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"fc0d989"}
+
+## 1.5c · Hybrid camera [stage-1-5c]
+
+note • historical • done
+
+Explore behind Dave and move into first person for close work. V allows development comparisons. The old second E press was superseded.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md at a0c1d28 and current status.
+
+{"source":"Game/PROGRESS.md at a0c1d28 and current status","links":["sys-camera","dave"],"stage":"1.5c","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"a0c1d28"}
+
+## 1.5d · Shoulder framing [stage-1-5d]
+
+note • historical • done
+
+Add contextual markers, fade near the camera and restore exploration beyond three metres with tools and progress intact. Recheck near walls.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-camera","sys-interaction"],"stage":"1.5d","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"a0c1d28"}
+
+## 1.5e · Dave V2 [stage-1-5e]
+
+note • historical • done
+
+Blend four actions on the 1.75 m rig and retain procedural fallback. Original export chain remains uncertain.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-dave-v2","dave"],"stage":"1.5e","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"a0c1d28"}
+
+## 1.5f.1 · Interaction controls · pass 1 [stage-1-5f-1]
+
+note • historical • done
+
+The combined change lets left click inspect, enter or resume repair, operate and use tools. E remains available. Tooltips show keys and right-click exit. The surviving summary groups the two passes. Exact attribution remains open.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved this phase per Game progress. Approval covers the historical version.
+
+**Evidence** — Game commit 8ab6ae8 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-interaction","sys-hud"],"stage":"1.5f.1","implementation":"Implemented","visualReview":"Player approved this phase per Game progress. Approval covers the historical version","revision":"8ab6ae8"}
+
+## 1.5f.2 · Interaction controls · pass 2 [stage-1-5f-2]
+
+note • historical • done
+
+The combined change lets left click inspect, enter or resume repair, operate and use tools. E remains available. Tooltips show keys and right-click exit. The surviving summary groups the two passes. Exact attribution remains open.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 8ab6ae8 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-interaction","sys-hud"],"stage":"1.5f.2","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"8ab6ae8"}
+
+## 1.5f · Gameplay HUD [stage-1-5f]
+
+note • historical • done
+
+Make illustrated slots, H controls, subtitles and repair progress legible at different scales. Check hint timing.
+
+**Delivery** — Implemented.
+
+**Review** — Pending at a0c1d28. Later approval names 1.5f.1 only.
+
+**Evidence** — Game commit a0c1d28 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-hud"],"stage":"1.5f","implementation":"Implemented","visualReview":"Pending at a0c1d28. Later approval names 1.5f.1 only","revision":"a0c1d28"}
+
+## 1.5g · Startup, pause and preferences [stage-1-5g]
+
+note • historical • done
+
+F5 opens the menu and F6 on Main bypasses it. Escape leaves repairs before pausing. Check focus and fullscreen behaviour.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 8ab6ae8 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-menus","sys-settings","sys-audio"],"stage":"1.5g","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"8ab6ae8"}
+
+## 2.1 · World and story [stage-2-1]
+
+note • historical • done
+
+Set out five chapters and the village mystery. Preserve the local resolution and leave the world beyond the valley open.
+
+**Delivery** — Design documentation delivered.
+
+**Review** — Story arc approved. Visitor illustration guides mood.
+
+**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.
+
+{"source":"Game/AGENTS.md","links":["the-answer-we-know","continuity-and-implementation","ending","ch1","ch2","ch3","ch4","ch5"],"stage":"2.1","implementation":"Design documentation delivered","visualReview":"Story arc approved. Visitor illustration guides mood","revision":"8ab6ae8"}
+
+## 2.10.1 · Grass and golden gravel [stage-2-10-1]
+
+note • historical • done
+
+Blend world-space textures with a route mask. Check verge softness and shimmer at distance.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-lane-surface","asset-ground-grass","sys-ground"],"stage":"2.10.1","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.10.2 · Stone surfaces [stage-2-10-2]
+
+note • historical • done
+
+Test cobbles and flags at Mill Cottage and irregular paving at the pump with shared shader presets. Check scale and repetition.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 4b0f427 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-cobbles","asset-flags","asset-paving","sys-ground"],"stage":"2.10.2","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"4b0f427"}
+
+## 2.10.3a · Lighting audit [stage-2-10-3a]
+
+note • historical • done
+
+Compare the day and night baseline with the concept plates. The archived report proposes improvements. See the next stage for delivery.
+
+**Delivery** — Audit recorded.
+
+**Review** — Audit only.
+
+{"source":"archive/history/Lighting_2.10.3a.md","links":["sys-light","decision-plates"],"stage":"2.10.3a","implementation":"Audit recorded","visualReview":"Audit only"}
+
+## 2.10.3b · Daylight and rendering [stage-2-10-3b]
+
+note • historical • done
+
+Balance cool fill and lighter haze with contact shadows, half-resolution SSAO, 2× MSAA and 8× anisotropy. Preserve the night palette.
+
+**Delivery** — Implemented.
+
+**Review** — Player approved the development baseline.
+
+**Evidence** — Game commit d2e2a4d and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-light","sys-settings","decision-plates"],"stage":"2.10.3b","implementation":"Implemented","visualReview":"Player approved the development baseline","revision":"d2e2a4d"}
+
+## 2.10.4 · Dynamic skies [stage-2-10-4]
+
+note • historical • done
+
+Establish four manual atmosphere profiles. Compare the initial rendered measurements with the subsequent grouped cloud pass.
+
+**Delivery** — Implemented.
+
+**Review** — Approved with cloud refinement. Studio labels the refinement 2.10.4b.
+
+**Evidence** — Game commit d2e2a4d and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["skies","asset-sky","sys-light"],"stage":"2.10.4","implementation":"Implemented","visualReview":"Approved with cloud refinement. Studio labels the refinement 2.10.4b","revision":"d2e2a4d"}
+
+## 2.10.5 · Living grass baseline [stage-2-10-5]
+
+note • historical • done
+
+Measure procedural planting over the turf, verge and meadow before the flower and wind refinement. Retain the historical benchmark separately.
+
+**Delivery** — Historical performance pass documented.
+
+**Review** — Approval recorded for 2.10.5b.
+
+**Evidence** — Game commit 6825fab and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["grass","sys-plants","asset-grass-meadow"],"stage":"2.10.5","implementation":"Historical performance pass documented","visualReview":"Approval recorded for 2.10.5b","revision":"6825fab"}
+
+## 2.10.6a · Tree reference studies [stage-2-10-6a]
+
+note • historical • done
+
+Compare oak silhouettes and multi-view depth with the Somerset species sheet. Detached sprays were a concern. Other species remain concepts.
+
+**Delivery** — References present in Art.
+
+**Review** — No model approval recorded.
+
+{"source":"archive/SESSION.md","links":["asset-tree-concepts","asset-tree-oak-a","hero","thin"],"stage":"2.10.6a","implementation":"References present in Art","visualReview":"No model approval recorded"}
+
+## 2.2 · Cast [stage-2-2]
+
+note • historical • done
+
+Establish Dave, Nigel and Arthur. Keep the eight suggested residents and their side stories optional and provisional.
+
+**Delivery** — Design documentation delivered.
+
+**Review** — Character planning only. See individual art records.
+
+**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.
+
+{"source":"Game/AGENTS.md","links":["dave","nigel","arthur","brenda-tuppence","barry-grubb","colin-pottage","derek-sidebottom","elsie-wainwright","graham-pickles","mabel-finch","patricia-crumb"],"stage":"2.2","implementation":"Design documentation delivered","visualReview":"Character planning only. See individual art records","revision":"8ab6ae8"}
+
+## 2.3 · Valley layout B [stage-2-3]
+
+note • historical • done
+
+Propose a 500 × 500 m route across eight districts. Test gradients, sightlines, seams and camera clearance if separately authorised.
+
+**Delivery** — Design documentation delivered.
+
+**Review** — Opening greybox awaits separate authorisation.
+
+**Evidence** — Game commit 8ab6ae8 and Game/AGENTS.md.
+
+{"source":"Game/AGENTS.md","links":["decision-routes","asset-valley-plan","sys-village"],"stage":"2.3","implementation":"Design documentation delivered","visualReview":"Opening greybox awaits separate authorisation","revision":"8ab6ae8"}
+
+## 2.4 · Art direction [stage-2-4]
+
+note • historical • done
+
+Use six plates to judge distant silhouettes and close repair detail. Village Green is the benchmark. Production dimensions remain proposals.
+
+**Delivery** — Design documentation delivered.
+
+**Review** — Six plates approved.
+
+**Evidence** — Game commit 8aaf512 and Game/AGENTS.md.
+
+{"source":"Game/AGENTS.md","links":["decision-plates","asset-plate-1","asset-plate-2","asset-plate-3","asset-plate-4","asset-plate-5","asset-plate-6"],"stage":"2.4","implementation":"Design documentation delivered","visualReview":"Six plates approved","revision":"8aaf512"}
+
+## 2.5.3 · Nigel · First rig [stage-2-5-3]
+
+note • historical • done
+
+Articulate the 550 mm mallard for pose tests with a 12-bone armature.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.3_First_rig/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Rig_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.3.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.3","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.4 · Nigel · Neck and leg weights [stage-2-5-4]
+
+note • historical • done
+
+Reduce joint strain by changing local weights on 914 vertices while preserving the mesh.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.4_Refined_weights/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Rig_Test_002/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.4.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.4","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.5a · Nigel · First waddle [stage-2-5-5a]
+
+note • historical • done
+
+Test a short strut loop against the approved deformation reference.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.5a_First_waddle/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Waddle_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.5a.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.5a","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.5b.1 · Nigel · Hurry [stage-2-5-5b-1]
+
+note • historical • done
+
+Add a faster 12-frame loop with four steps per second for catching up.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.5b.1_Hurry/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Hurry_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.5b.1.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.5b.1","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.5b · Nigel · Everyday walk [stage-2-5-5b]
+
+note • historical • done
+
+Compare travel and cadence for a more relaxed waddle while retaining the first test.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.5b_Waddle_comparison/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Waddle_Test_002/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.5b.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.5b","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.5c · Nigel · Rest [stage-2-5-5c]
+
+note • historical • done
+
+Introduce idle motion and test transitions at selected contact phases on flat ground.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.5c_Idle/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Idle_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.5c.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.5c","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.6a · Nigel · Reactions [stage-2-5-6a]
+
+note • historical • done
+
+Build expressive head tilt and judgement poses on the existing rig.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.6a_Reactions/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Reactions_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.6a.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.6a","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.6b · Nigel · Drinking [stage-2-5-6b]
+
+note • historical • done
+
+Measure bill contact and rim clearance. A low 300 mm water surface makes the drinking pose usable.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.6b_Drink/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Drink_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.
+
+{"source":"archive/history/Nigel_Stage_2.5.6b.md","links":["asset-nigel-v2","nigel","sys-encounter","asset-nigel-trough"],"stage":"2.5.6b","implementation":"Blender test documented by Art history","visualReview":"Checkpoint preserved. Separate player sign-off unconfirmed"}
+
+## 2.5.6c · Nigel · Gestures [stage-2-5-6c]
+
+note • historical • done
+
+Add tail wiggle and wing ruffle while preserving the measured drink. This is the approved Blender checkpoint.
+
+Historical evidence in Art/Characters/Nigel/History/2.5.6c_Gestures/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Gestures_Test_001/Review.md. See the later live stages for remaining motion issues.
+
+**Delivery** — Blender test documented by Art history.
+
+**Review** — Blender master approved.
+
+{"source":"archive/history/Nigel_Stage_2.5.6c.md","links":["asset-nigel-v2","nigel","sys-encounter"],"stage":"2.5.6c","implementation":"Blender test documented by Art history","visualReview":"Blender master approved"}
+
+## 2.5.7a · Nigel in Godot [stage-2-5-7a]
+
+note • historical • done
+
+Check the ten actions, 24 fps export, scale beside Dave and drinking contact in the F6 scene. Monitor foot slip.
+
+**Delivery** — Godot screen test delivered.
+
+**Review** — F6 approved in subsequent progress and Art index.
+
+**Evidence** — Game commit c7acf4b and Art/Characters/Nigel/INDEX.md.
+
+{"source":"Art/Characters/Nigel/INDEX.md","links":["asset-nigel-v2","asset-dave-v2"],"stage":"2.5.7a","implementation":"Godot screen test delivered","visualReview":"F6 approved in subsequent progress and Art index","revision":"c7acf4b"}
+
+## 2.5.7b.1 · Curved foot placement [stage-2-5-7b-1]
+
+note • historical • done
+
+Place feet on the approach curve and blend starts, stops and turns. Keep the original clips for calibration. Revisit weight transfer and sliding.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-encounter","sys-companion","asset-nigel-v2"],"stage":"2.5.7b.1","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"8fff4ca"}
+
+## 2.5.7b.2 · Camera distance [stage-2-5-7b-2]
+
+note • historical • done
+
+Allow saved 2.5–5.5 m orbit adjustment in 0.1 m steps, including a paused preview. Test collision recovery.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-camera","sys-settings"],"stage":"2.5.7b.2","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"8fff4ca"}
+
+## 2.5.7b · Live Nigel [stage-2-5-7b]
+
+note • historical • done
+
+Separate gameplay and menu playback. Align drinking with the lower basin. Both archived briefs describe one integration.
+
+**Delivery** — Implemented.
+
+**Review** — Appearance, scale and low basin initially accepted. Motion remains open.
+
+**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.
+
+The [live brief](../history/Nigel_Stage_2.5.7b_Live.md) supersedes the [earlier brief](../history/Nigel_Stage_2.5.7b.md). The current Game progress ledger records acceptance.
+
+{"source":"Game/PROGRESS.md","links":["asset-nigel-v2","asset-nigel-trough","sys-encounter","sys-menus"],"stage":"2.5.7b","implementation":"Implemented","visualReview":"Appearance, scale and low basin initially accepted. Motion remains open","revision":"8fff4ca"}
+
+## 2.5.7c · Companion [stage-2-5-7c]
+
+note • historical • done
+
+Follow Dave after the exchange with one departure line and concealed rejoins. Catch-up remains conspicuous.
+
+**Delivery** — Implemented.
+
+**Review** — Functionally accepted. Visual refinements deferred.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["sys-companion","nigel"],"stage":"2.5.7c","implementation":"Implemented","visualReview":"Functionally accepted. Visual refinements deferred","revision":"09bbf7a"}
+
+## 2.6.1 · Dave · Movement calibration [stage-2-6-1]
+
+note • historical • done
+
+Match steps to actual travel at 2.6 and 5.5 m/s. Adjust stance and pelvis. Minor shoe drift remains.
+
+**Delivery** — Implemented.
+
+**Review** — Approved for continued development.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-movement","asset-dave-motion"],"stage":"2.6.1","implementation":"Implemented","visualReview":"Approved for continued development","revision":"09bbf7a"}
+
+## 2.6.2 · Dave · Repair laugh [stage-2-6-2]
+
+note • historical • done
+
+Hide the tool for an interruptible 5.58 s reaction after third-person completion. Keep the selected slot.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-repair","asset-dave-motion"],"stage":"2.6.2","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.6.3a · Dave · Relaxed idle [stage-2-6-3a]
+
+note • historical • done
+
+Use a 17.58 s breathing and weight-shift loop in gameplay and menu while keeping the boots planted.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-menus","asset-dave-motion"],"stage":"2.6.3a","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.6.4 · Dave · Jump and landing [stage-2-6-4]
+
+note • historical • done
+
+Buffer input and late jumps for 0.12 s. Preserve momentum and choose landings from downward speed. Check transitions.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-movement","asset-dave-motion"],"stage":"2.6.4","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.6.5 · Dave · Personality [stage-2-6-5]
+
+note • historical • done
+
+Stretch after 15–30 seconds of rest and allow a complaint after three wrong attempts. Check cooldowns and interruption.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-repair","asset-dave-motion"],"stage":"2.6.5","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.6.6 · Dave · Open hand [stage-2-6-6]
+
+note • historical • done
+
+Replace the green guide with a Q tile. Hide the optional wheel reminder during speech, repair and controls help.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["dave","sys-hud","asset-open-hand"],"stage":"2.6.6","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.7.1 · Adjustable spanner [stage-2-7-1]
+
+note • historical • done
+
+Replace the proxy in both views. Check grip, bolt alignment and unequip transitions.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-spanner","sys-inventory","pump"],"stage":"2.7.1","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"09bbf7a"}
+
+## 2.7.5a · Pump candidate [stage-2-7-5a]
+
+note • historical • done
+
+Prepare casting and moving parts. Historical GLB preserved in Art/Environment/WaterPump/History/2.7.5a. Superseded by assembly.
+
+**Delivery** — Blender and GLB checkpoint present.
+
+**Review** — Separate approval unconfirmed.
+
+{"source":"Art/Environment/WaterPump/INDEX.md","links":["asset-pump-body","asset-pump-working-parts"],"stage":"2.7.5a","implementation":"Blender and GLB checkpoint present","visualReview":"Separate approval unconfirmed"}
+
+## 2.7.5b · Two-trough assembly [stage-2-7-5b]
+
+note • historical • done
+
+Test lever and spanner sweeps plus 72 drink frames. Join the high and low basins by a spillway.
+
+**Delivery** — Blender assembly delivered.
+
+**Review** — Assembly approved per Game progress.
+
+The [assembly brief](../history/WaterPump_Stage_2.7.5b.md) records intent. The Art index and Game progress document delivery.
+
+{"source":"Art/Environment/WaterPump/INDEX.md","links":["asset-pump-body","asset-pump-trough","asset-nigel-trough"],"stage":"2.7.5b","implementation":"Blender assembly delivered","visualReview":"Assembly approved per Game progress"}
+
+## 2.7.5c · Live pump assembly [stage-2-7-5c]
+
+note • historical • done
+
+Integrate the GLB and retain water, dirt, sound and collision in the scene. Review cleaning, spanner alignment and water contact.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c79326c and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["pump","sys-water","asset-pump-body","asset-pump-working-parts","asset-pump-trough","asset-nigel-trough"],"stage":"2.7.5c","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c79326c"}
+
+## 2.7 · Remaining held tools [stage-2-7]
+
+note • historical • done
+
+Integrate the 480 mm duster, 106 × 49 mm tape and 70 × 5.6 mm biscuit in both views. Verify close-up materials. Sources do not assign individual substages.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c79326c and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-feather-duster","asset-duct-tape","asset-biscuit","sys-inventory"],"stage":"2.7","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c79326c"}
+
+## 2.9.1 · Red telephone box [stage-2-9-1]
+
+note • historical • done
+
+Place the kiosk at the eastern wall gap. The proposed High Street call remains unwired. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c79326c and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-telephone-box","village-green","sys-village","phone","high-street","asset-high-street-04"],"stage":"2.9.1","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c79326c"}
+
+## 2.9.10 · Vintage bicycle [stage-2-9-10]
+
+note • historical • done
+
+Park a bicycle south of the bench. Rebuilt spokes and separate parts support close inspection. Riding remains an idea. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-bicycle","village-green","sys-village","decision-routes"],"stage":"2.9.10","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.9.11 · Village stocks [stage-2-9-11]
+
+note • historical • done
+
+Keep both openings clear in a static test between bin and board. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-village-stocks","village-green","sys-village","asset-green-furniture"],"stage":"2.9.11","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.9.12 · Village memorial [stage-2-9-12]
+
+note • historical • done
+
+Test stone and brass across the west lane by Mill Cottage. Plaque and inspection markers have no authored story. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-memorial","village-green","sys-village","asset-green-furniture"],"stage":"2.9.12","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.9.2 · Pillar postbox [stage-2-9-2]
+
+note • historical • done
+
+Place a static box near Apple Cottage. Cylindrical collision and slot marker only. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-postbox","village-green","sys-village","derek-sidebottom"],"stage":"2.9.2","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"56579c1"}
+
+## 2.9.3 · Victorian street lamps [stage-2-9-3]
+
+note • historical • done
+
+Light the campsite route with five lamps and a reversible Night Mode preview. No power puzzle. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-street-lamp","village-green","sys-village","campsite","sys-light"],"stage":"2.9.3","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"56579c1"}
+
+## 2.9.4 · Cast-iron bollards [stage-2-9-4]
+
+note • historical • done
+
+Share one mesh and material across two placements between pump and kiosk. Check gold bands in both lighting states. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-bollard","village-green","sys-village","pump"],"stage":"2.9.4","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"56579c1"}
+
+## 2.9.5a · Wooden bench [stage-2-9-5a]
+
+note • historical • done
+
+Face the pump from the western Green. Set the seat at 450 mm and reserve markers for subsequent seating. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-bench","village-green","sys-village","sys-seat","asset-green-furniture"],"stage":"2.9.5a","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"56579c1"}
+
+## 2.9.5b · Sitting and standing [stage-2-9-5b]
+
+note • historical • done
+
+Fade the inventory, constrain the seated orbit and ease the thoughtful elbow towards the thigh. Verify transitions and repeat seating.
+
+**Delivery** — Implemented.
+
+**Review** — Initial pass accepted. Revised camera, HUD and elbow await review.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-bench","asset-dave-motion","sys-seat","dave"],"stage":"2.9.5b","implementation":"Implemented","visualReview":"Initial pass accepted. Revised camera, HUD and elbow await review","revision":"56579c1"}
+
+## 2.9.6 · Parish noticeboard [stage-2-9-6]
+
+note • historical • done
+
+Mount a blank 950 × 550 mm cork panel north of the pump. No notices or story interaction yet. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-noticeboard","village-green","sys-village","brenda-tuppence","asset-green-furniture"],"stage":"2.9.6","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"56579c1"}
+
+## 2.9.7 · Village fingerpost [stage-2-9-7]
+
+note • historical • done
+
+Place two rotatable blank arrows southwest of the pump. Lettering markers only. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-fingerpost","village-green","sys-village","asset-valley-plan"],"stage":"2.9.7","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.9.8 · Litter bin [stage-2-9-8]
+
+note • historical • done
+
+Test a recessed liner and cylindrical collider between board and bench. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-litter-bin","village-green","sys-village","asset-green-furniture"],"stage":"2.9.8","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## 2.9.9 · Barrel planter [stage-2-9-9]
+
+note • historical • done
+
+Test a barrel between board and postbox with removable soil and a planting anchor. Temporary placement for scale, light and clearance checks.
+
+**Delivery** — Implemented.
+
+**Review** — F5 visual review pending.
+
+**Evidence** — Game commit c359108 and Game/PROGRESS.md.
+
+{"source":"Game/PROGRESS.md","links":["asset-barrel-planter","village-green","sys-village","asset-soil"],"stage":"2.9.9","implementation":"Implemented","visualReview":"F5 visual review pending","revision":"c359108"}
+
+## Ambience, wildlife and repair audio [sys-audio]
+
+note • working • done
+
+Master mixes SFX, Ambience and UI. The pump has six positional players with generated defaults. Verify audibility on speakers. Countryside, duck and interface feedback have separate controllers.
+
+Evidence at Game 6825fab
+
+- `Game/default_bus_layout.tres`
+- `Game/scenes/world/landmarks/pump_audio.gd`
+- `Game/scenes/wildlife/duck_audio.gd`
+- `Game/scenes/ui/main_menu/countryside_audio.gd`
+- `Game/scenes/ui/hud/hud_audio.gd`
+
+{"source":"Game/default_bus_layout.tres","links":["pump","nigel","sys-hud"],"category":"system","evidence":["Game/default_bus_layout.tres","Game/scenes/world/landmarks/pump_audio.gd","Game/scenes/wildlife/duck_audio.gd","Game/scenes/ui/main_menu/countryside_audio.gd","Game/scenes/ui/hud/hud_audio.gd"],"implementation":"Present in playable build"}
+
+## Exploration and repair cameras [sys-camera]
+
+note • working • done
+
+Third-person orbit uses 65° and defaults to 3.5 m. Obstructions retract the arm without changing the preference. V toggles development views. Repair returns to the previous view. The close fade uses matching pixel discard across layers. Check sleeve intersections.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/orbit_camera.gd`
+- `Game/scenes/player/perspective.gd`
+- `Game/scenes/characters/dave/close_fade.gdshader`
+
+{"source":"Game/scenes/player/orbit_camera.gd","links":["dave","pump","sys-settings","asset-dave-v2"],"category":"system","evidence":["Game/scenes/player/orbit_camera.gd","Game/scenes/player/perspective.gd","Game/scenes/characters/dave/close_fade.gdshader"],"implementation":"Present in playable build"}
+
+## Following and reactions [sys-companion]
+
+note • working • done
+
+After the exchange Nigel follows for this session. Follow beyond 2.15 m, hurry beyond 3.1 m, wait for repairs. Rejoin only with both positions hidden and a clear route. Biscuit interest after 0.45 s has a 14 s cooldown. No feeding or required escort. Sliding, speed and conspicuous rejoining remain deferred.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/wildlife/nigel_companion.gd`
+- `Game/scenes/wildlife/nigel_reactions.gd`
+- `Game/scenes/wildlife/companion_stride.gd`
+
+{"source":"Game/scenes/wildlife/nigel_companion.gd","links":["nigel","dave","asset-biscuit","sys-repair"],"category":"system","evidence":["Game/scenes/wildlife/nigel_companion.gd","Game/scenes/wildlife/nigel_reactions.gd","Game/scenes/wildlife/companion_stride.gd"],"implementation":"Present in playable build"}
+
+## Nigel’s first drink [sys-encounter]
+
+note • working • done
+
+After Dave’s running-water observation, Nigel approaches the basin. Proximity and visibility start the exchange. Once started it can finish off camera. The Mac signal fix passed headless checks. Rendered Mac review remains open.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/main/main.tscn`
+- `Game/scenes/wildlife/duck_encounter.gd`
+- `Game/scenes/wildlife/nigel_route.gd`
+
+Approach timing in Game/PROGRESS.md is 17.7 seconds including pauses. Nigel walks at 0.26 m/s and hurries at 1.05 m/s. Watch the right basin within five metres to start the sip.
+
+{"source":"Game/scenes/main/main.tscn","links":["nigel","pump","asset-nigel-v2","sys-companion","village-green"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/wildlife/duck_encounter.gd","Game/scenes/wildlife/nigel_route.gd"],"implementation":"Present in playable build"}
+
+## Terrain materials and route wear [sys-ground]
+
+note • working • done
+
+World-space grass and gravel share a route mask. Three stone presets use the same ground shader. Reuse terrain samples for vegetation tint and wear.
+
+Evidence at Game 6825fab
+
+- `Game/assets/materials/ground/ground.gdshader`
+- `Game/assets/materials/ground/village_routes.png`
+
+{"source":"Game/assets/materials/ground/ground.gdshader","links":["village-green","asset-lane-surface","asset-ground-grass","asset-cobbles","asset-flags","asset-paving"],"category":"system","evidence":["Game/assets/materials/ground/ground.gdshader","Game/assets/materials/ground/village_routes.png"],"implementation":"Present in playable build"}
+
+## Tool strip, captions and prompts [sys-hud]
+
+note • working • done
+
+HUD observes targeting, tools and repair state. H shows controls. The optional mouse hint hides during speech or repair. Seating fades inventory while keeping Stand up visible.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/ui/hud/gameplay_hud.tscn`
+- `Game/scenes/player/inspection_hud.gd`
+- `Game/scenes/player/repair_indicator.gd`
+
+{"source":"Game/scenes/ui/hud/gameplay_hud.tscn","links":["sys-seat","asset-open-hand","asset-tools"],"category":"system","evidence":["Game/scenes/ui/hud/gameplay_hud.tscn","Game/scenes/player/inspection_hud.gd","Game/scenes/player/repair_indicator.gd"],"implementation":"Present in playable build"}
+
+## Targeting and inspection [sys-interaction]
+
+note • working • done
+
+InteractionRay checks reach and sightlines for both prompts and actions. Click or E to inspect or interact. A click can also use the held tool. Release before working.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/interaction_ray.gd`
+- `Game/scripts/components/interactable.gd`
+
+{"source":"Game/scenes/player/interaction_ray.gd","links":["dave","nigel","pump","sys-camera","sys-hud","sys-seat"],"category":"system","evidence":["Game/scenes/player/interaction_ray.gd","Game/scripts/components/interactable.gd"],"implementation":"Present in playable build"}
+
+## Inventory and held tools [sys-inventory]
+
+note • working • done
+
+Four reusable slots in both views. Use 1–4 or the wheel. Q or the current number clears the hand. The hand is an empty state. Tape and biscuit have no pump repair step.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/components/tool_controller.gd`
+- `Game/scenes/player/hand_tool.gd`
+- `Game/scenes/player/tool_presentation.gd`
+
+{"source":"Game/scripts/components/tool_controller.gd","links":["asset-tools","asset-open-hand","dave","sys-hud","sys-repair"],"category":"system","evidence":["Game/scripts/components/tool_controller.gd","Game/scenes/player/hand_tool.gd","Game/scenes/player/tool_presentation.gd"],"implementation":"Present in playable build"}
+
+## Lighting, skies and street lamps [sys-light]
+
+note • working • done
+
+Morning, Afternoon, Sunset and Night are manual profiles. Old Night Mode preferences migrate. Reduced motion skips the transition. Dynamic cloud shading and night lamps do not establish a running story clock.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/environment_lighting.gd`
+- `Game/scenes/world/atmosphere.gdshader`
+- `Game/scenes/world/landmarks/street_lamp.gd`
+
+{"source":"Game/scenes/world/environment_lighting.gd","links":["asset-street-lamp","asset-sky","clock","decision-routes"],"category":"system","evidence":["Game/scenes/world/environment_lighting.gd","Game/scenes/world/atmosphere.gdshader","Game/scenes/world/landmarks/street_lamp.gd"],"implementation":"Present in playable build"}
+
+## Startup, pause and session reset [sys-menus]
+
+note • working • done
+
+F5 starts the menu with independent wildlife and ambience. Play starts fresh. Escape exits repair before pause. Confirm abandonment or quit. SceneFade owns transitions. Standing Dave and logo remain temporary.
+
+Evidence at Game 6825fab
+
+- `Game/project.godot`
+- `Game/scenes/ui/main_menu/main_menu.tscn`
+- `Game/scenes/ui/pause/pause_menu.tscn`
+- `Game/scripts/autoload/scene_fade.gd`
+
+{"source":"Game/project.godot","links":["sys-settings","sys-audio","dave","nigel","sys-save"],"category":"system","evidence":["Game/project.godot","Game/scenes/ui/main_menu/main_menu.tscn","Game/scenes/ui/pause/pause_menu.tscn","Game/scripts/autoload/scene_fade.gd"],"implementation":"Present in playable build"}
+
+## Movement and jump [sys-movement]
+
+note • working • done
+
+One player handles WASD, Shift sprint and Space. Walk at 2.6 m/s, sprint at 5.5. Preserve momentum, buffer jumps and select landing clips from vertical speed. Walking off edges skips takeoff.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/player.gd`
+- `Game/scenes/characters/dave/dave_motion.gd`
+
+{"source":"Game/scenes/player/player.gd","links":["dave","asset-dave-motion","sys-camera"],"category":"system","evidence":["Game/scenes/player/player.gd","Game/scenes/characters/dave/dave_motion.gd"],"implementation":"Present in playable build"}
+
+## Grass, wildflowers and wind [sys-plants]
+
+note • working • done
+
+Seed 2105 places MultiMesh batches on a 10 m grid. Daisies, buttercups, clover, violets and dandelions grow alongside turf and seed heads. Reduced motion stops wind. No plant collision. Placement assumes static footprints and flat terrain.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/village/plant_mesh.gd`
+- `Game/scenes/world/village/living_grass.gd`
+- `Game/scenes/world/village/foliage.gdshader`
+
+{"source":"Game/scenes/world/village/plant_mesh.gd","links":["grass","sys-ground","asset-grass-meadow","asset-flower-daisy","asset-flower-buttercup"],"category":"system","evidence":["Game/scenes/world/village/plant_mesh.gd","Game/scenes/world/village/living_grass.gd","Game/scenes/world/village/foliage.gdshader"],"implementation":"Present in playable build"}
+
+## Repair progress and feedback [sys-repair]
+
+note • working • done
+
+Each Repairable owns ordered resource steps. Interruptions retain confirmed progress within the session. Three wrong attempts can prompt a complaint on voluntary exit. Progress or leaving resets the count. Completion can play the laugh once.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/components/repairable.gd`
+- `Game/data/repairs/village_pump.tres`
+- `Game/scenes/player/repair_input.gd`
+- `Game/scenes/player/perspective.gd`
+
+Reduced motion shortens the duster sweep and suppresses dust and feather flex. See Game/scenes/tools/feather_duster.gd.
+
+Game/scenes/player/tool_presentation.gd applies the motion preference before invoking the duster.
+
+{"source":"Game/scripts/components/repairable.gd","links":["pump","dave","sys-water","sys-interaction","asset-dave-motion"],"category":"system","evidence":["Game/scripts/components/repairable.gd","Game/data/repairs/village_pump.tres","Game/scenes/player/repair_input.gd","Game/scenes/player/perspective.gd","Game/scenes/player/tool_presentation.gd","Game/scenes/tools/feather_duster.gd"],"implementation":"Present in playable build"}
+
+## Resting on the bench [sys-seat]
+
+note • working • done
+
+Approach, turn, lower, rest and occasionally think after 15–30 seconds. Constrain orbit while seated and restore tools on rising. Click, move or press Space to stand. No comfort award verified.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/player/bench_session.gd`
+- `Game/scenes/world/landmarks/bench.tscn`
+
+{"source":"Game/scenes/player/bench_session.gd","links":["dave","asset-bench","asset-dave-motion","sys-camera","village-green"],"category":"system","evidence":["Game/scenes/player/bench_session.gd","Game/scenes/world/landmarks/bench.tscn"],"implementation":"Present in playable build"}
+
+## Display, controls and accessibility [sys-settings]
+
+note • working • done
+
+Apply persists settings and Cancel restores previews. Fullscreen, VSync, time of day, HUD scaling, subtitles, text size, hints, reduced motion, sensitivity, inversion, camera distance and audio buses are supported. Keyboard zoom saves automatically.
+
+Evidence at Game 6825fab
+
+- `Game/scripts/autoload/preferences.gd`
+- `Game/scenes/ui/settings/settings_menu.gd`
+
+{"source":"Game/scripts/autoload/preferences.gd","links":["sys-light","sys-hud","sys-audio"],"category":"system","evidence":["Game/scripts/autoload/preferences.gd","Game/scenes/ui/settings/settings_menu.gd"],"implementation":"Present in playable build"}
+
+## Oak placement and clearance [sys-trees]
+
+note • working • done
+
+Static shared meshes with automatic LODs, trunk and buttress collision, canopy camera bounds and planting exclusion. Painted wind weights remain future work. Review root contact, low branches, leaf folds and moving shadows when resumed.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/village/english_oak_hero.tscn`
+- `Game/scenes/world/village/english_oak_thin.tscn`
+- `Game/scenes/world/village/village.tscn`
+
+{"source":"Game/scenes/world/village/english_oak_hero.tscn","links":["hero","thin","trees","sys-plants","village-green","campsite"],"category":"system","evidence":["Game/scenes/world/village/english_oak_hero.tscn","Game/scenes/world/village/english_oak_thin.tscn","Game/scenes/world/village/village.tscn"],"implementation":"Present in playable build"}
+
+## Playable village and traversal [sys-village]
+
+note • working • done
+
+The prototype links a stationary van, lane, cottages and Green. Colliders, scenery and local markers support testing. No evidence of the complete eight-district route, functional phone puzzle or rideable bicycle.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/main/main.tscn`
+- `Game/scenes/world/village/village.tscn`
+- `Game/scenes/campervan/campervan.tscn`
+
+{"source":"Game/scenes/main/main.tscn","links":["campsite","village-green","asset-van-exterior","asset-village-kit","decision-routes","sys-ground"],"category":"system","evidence":["Game/scenes/main/main.tscn","Game/scenes/world/village/village.tscn","Game/scenes/campervan/campervan.tscn"],"implementation":"Present in playable build"}
+
+## Pump operation and water [sys-water]
+
+note • working • done
+
+Operate separately after tightening with any tool or empty hands. Prevent overlapping strokes. Fill to 490 mm, then feed the 300 mm drinking pool. Repeats skip priming. The first operation and observation drive the encounter.
+
+Evidence at Game 6825fab
+
+- `Game/scenes/world/landmarks/pump_operation.gd`
+- `Game/scenes/world/landmarks/pump_water.gd`
+- `Game/scenes/world/landmarks/pump_visuals.gd`
+
+{"source":"Game/scenes/world/landmarks/pump_operation.gd","links":["pump","asset-pump-body","asset-pump-trough","asset-nigel-trough","sys-encounter","sys-audio"],"category":"system","evidence":["Game/scenes/world/landmarks/pump_operation.gd","Game/scenes/world/landmarks/pump_water.gd","Game/scenes/world/landmarks/pump_visuals.gd"],"implementation":"Present in playable build"}
+
+## 2.5 · First production tests [stage-2-5]
+
+note • historical • unverified
+
+The checklist pairs a character, wall module and oak study. Later Nigel and oak stages have separate evidence. An existing greybox wall does not establish completion of the specified module.
+
+**Delivery** — Mixed evidence across the three studies.
+
+**Review** — See individual tests.
+
+**Evidence** — Game commit 8aaf512 and archive/docs/ASSET_LIBRARY.md.
+
+{"source":"archive/docs/ASSET_LIBRARY.md","links":["asset-nigel-v2","asset-wall-stone-straight-a","asset-tree-oak-a"],"stage":"2.5","implementation":"Mixed evidence across the three studies","visualReview":"See individual tests","revision":"8aaf512"}
 
 
 # Dave Last Human • 18 December 2026 • recovered checkpoint

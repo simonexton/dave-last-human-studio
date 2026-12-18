@@ -1,0 +1,25 @@
+{
+  "id": "asset-plate-5",
+  "title": "Plate 05 · Vegetation",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![Vegetation](concepts/05_vegetation.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/05_vegetation.png",
+  "links": [
+    "woodland",
+    "asset-tree-concepts",
+    "asset-grass-meadow",
+    "asset-fern-bracken",
+    "asset-flower-bluebell",
+    "asset-flower-foxglove",
+    "asset-reeds-bulrush",
+    "asset-shrub-dog-rose",
+    "asset-tree-apple-blossom",
+    "asset-tree-willow-pollard",
+    "asset-tree-birch"
+  ],
+  "gamePath": "docs/concepts/05_vegetation.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

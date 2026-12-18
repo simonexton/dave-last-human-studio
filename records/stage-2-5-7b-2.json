@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-7b-2",
+  "title": "2.5.7b.2 · Camera distance",
+  "body": "Allow saved 2.5–5.5 m orbit adjustment in 0.1 m steps, including a paused preview. Test collision recovery.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-camera",
+    "sys-settings"
+  ],
+  "stage": "2.5.7b.2",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "8fff4ca"
+}

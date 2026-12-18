@@ -1,0 +1,26 @@
+{
+  "id": "sys-repair",
+  "title": "Repair progress and feedback",
+  "body": "Each Repairable owns ordered resource steps. Interruptions retain confirmed progress within the session. Three wrong attempts can prompt a complaint on voluntary exit. Progress or leaving resets the count. Completion can play the laugh once.\n\nEvidence at Game 6825fab\n\n- `Game/scripts/components/repairable.gd`\n- `Game/data/repairs/village_pump.tres`\n- `Game/scenes/player/repair_input.gd`\n- `Game/scenes/player/perspective.gd`\n\nReduced motion shortens the duster sweep and suppresses dust and feather flex. See Game/scenes/tools/feather_duster.gd.\n\nGame/scenes/player/tool_presentation.gd applies the motion preference before invoking the duster.",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scripts/components/repairable.gd",
+  "links": [
+    "pump",
+    "dave",
+    "sys-water",
+    "sys-interaction",
+    "asset-dave-motion"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scripts/components/repairable.gd",
+    "Game/data/repairs/village_pump.tres",
+    "Game/scenes/player/repair_input.gd",
+    "Game/scenes/player/perspective.gd",
+    "Game/scenes/player/tool_presentation.gd",
+    "Game/scenes/tools/feather_duster.gd"
+  ],
+  "implementation": "Present in playable build"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "asset-dave-motion",
+  "title": "Dave V2 · animation library",
+  "body": "The four GLB actions plus fourteen separate resources match the 18-action seating candidate. Earlier counts of five, six, twelve and fourteen describe checkpoints. Initial seating passed review. Revised elbow, grips, shoe drift and cloth intersections need review. Sleeping, waking and folded arms remain deferred.\n\nArt files\n\n- `Characters/Dave/History/2.6.2_Repair_Reaction/Dave_V2_Candidate.blend`\n- `Characters/Dave/History/2.6.3a_Relaxed_Idle/Dave_V2_Candidate.blend`\n- `Characters/Dave/History/2.6.4_Jumping/Dave_V2_Candidate.blend`\n- `Characters/Dave/History/2.6.5_Personality/Dave_V2_Candidate.blend`\n- `Characters/Dave/History/2.9.5b_Initial_Seating/Dave_V2_Candidate.blend`\n- `Characters/Dave/Source/Animations/complain.fbx`\n- `Characters/Dave/Source/Animations/falling.fbx`\n- `Characters/Dave/Source/Animations/jumping.fbx`\n- `Characters/Dave/Source/Animations/laugh.fbx`\n- `Characters/Dave/Source/Animations/sitting_think.fbx`\n- `Characters/Dave/Source/Animations/standing_relax.fbx`\n- `Characters/Dave/Source/Animations/stretch.fbx`\n\nGame files\n\n- `assets/models/characters/dave/complain.tres`\n- `assets/models/characters/dave/fall.tres`\n- `assets/models/characters/dave/jump_air.tres`\n- `assets/models/characters/dave/jump_land.tres`\n- `assets/models/characters/dave/jump_land_heavy.tres`\n- `assets/models/characters/dave/jump_rise.tres`\n- `assets/models/characters/dave/jump_start.tres`\n- `assets/models/characters/dave/laugh.tres`\n- `assets/models/characters/dave/sitting_idle.tres`\n- `assets/models/characters/dave/sitting_think.tres`\n- `assets/models/characters/dave/sit_down.tres`\n- `assets/models/characters/dave/standing_relax.tres`\n- `assets/models/characters/dave/stand_up.tres`\n- `assets/models/characters/dave/stretch.tres`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Characters/Dave/INDEX.md",
+  "links": [
+    "dave",
+    "sys-seat",
+    "sys-movement",
+    "stage-2-9-5b"
+  ],
+  "artPath": "Characters/Dave/Blender/Dave_V2_Candidate.blend",
+  "gamePath": "scenes/characters/dave/dave_v2.tscn",
+  "inEngine": true,
+  "artFiles": [
+    "Characters/Dave/History/2.6.2_Repair_Reaction/Dave_V2_Candidate.blend",
+    "Characters/Dave/History/2.6.3a_Relaxed_Idle/Dave_V2_Candidate.blend",
+    "Characters/Dave/History/2.6.4_Jumping/Dave_V2_Candidate.blend",
+    "Characters/Dave/History/2.6.5_Personality/Dave_V2_Candidate.blend",
+    "Characters/Dave/History/2.9.5b_Initial_Seating/Dave_V2_Candidate.blend",
+    "Characters/Dave/Source/Animations/complain.fbx",
+    "Characters/Dave/Source/Animations/falling.fbx",
+    "Characters/Dave/Source/Animations/jumping.fbx",
+    "Characters/Dave/Source/Animations/laugh.fbx",
+    "Characters/Dave/Source/Animations/sitting_think.fbx",
+    "Characters/Dave/Source/Animations/standing_relax.fbx",
+    "Characters/Dave/Source/Animations/stretch.fbx"
+  ],
+  "gameFiles": [
+    "assets/models/characters/dave/complain.tres",
+    "assets/models/characters/dave/fall.tres",
+    "assets/models/characters/dave/jump_air.tres",
+    "assets/models/characters/dave/jump_land.tres",
+    "assets/models/characters/dave/jump_land_heavy.tres",
+    "assets/models/characters/dave/jump_rise.tres",
+    "assets/models/characters/dave/jump_start.tres",
+    "assets/models/characters/dave/laugh.tres",
+    "assets/models/characters/dave/sitting_idle.tres",
+    "assets/models/characters/dave/sitting_think.tres",
+    "assets/models/characters/dave/sit_down.tres",
+    "assets/models/characters/dave/standing_relax.tres",
+    "assets/models/characters/dave/stand_up.tres",
+    "assets/models/characters/dave/stretch.tres"
+  ]
+}

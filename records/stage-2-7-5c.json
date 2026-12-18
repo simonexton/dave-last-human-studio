@@ -1,0 +1,21 @@
+{
+  "id": "stage-2-7-5c",
+  "title": "2.7.5c · Live pump assembly",
+  "body": "Integrate the GLB and retain water, dirt, sound and collision in the scene. Review cleaning, spanner alignment and water contact.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c79326c and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "pump",
+    "sys-water",
+    "asset-pump-body",
+    "asset-pump-working-parts",
+    "asset-pump-trough",
+    "asset-nigel-trough"
+  ],
+  "stage": "2.7.5c",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c79326c"
+}

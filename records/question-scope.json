@@ -1,0 +1,19 @@
+{
+  "id": "question-scope",
+  "title": "Which return-loop goals remain in Milestone 1?",
+  "body": "Game/docs/PROJECT_BIBLE.md requires a van return, radio, tea and reloading. Game/PROGRESS.md calls the slice playable and records session-only state. The story proposes a delayed radio clue. Confirm the milestone boundary and whether repair, operation or returning with water should unlock the radio.",
+  "kind": "question",
+  "decision": "open",
+  "workflow": "review",
+  "source": "Game/docs/PROJECT_BIBLE.md",
+  "links": [
+    "recovery",
+    "pump",
+    "tea",
+    "sys-save",
+    "sys-van",
+    "sys-comfort",
+    "sys-clues"
+  ],
+  "conflict": true
+}

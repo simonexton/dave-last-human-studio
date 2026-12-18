@@ -1,0 +1,19 @@
+{
+  "id": "stage-2-9-4",
+  "title": "2.9.4 · Cast-iron bollards",
+  "body": "Share one mesh and material across two placements between pump and kiosk. Check gold bands in both lighting states. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 56579c1 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-bollard",
+    "village-green",
+    "sys-village",
+    "pump"
+  ],
+  "stage": "2.9.4",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "56579c1"
+}

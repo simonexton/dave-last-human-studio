@@ -1,0 +1,28 @@
+{
+  "id": "asset-bollard",
+  "title": "Cast-iron bollards",
+  "body": "Share one mesh and material across two placements between pump and kiosk. Check gold bands in both lighting states. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Bollard/Blender/Bollard.blend`\n- `Environment/Bollard/Reference/Bollard_Back.png`\n- `Environment/Bollard/Reference/Bollard_Front.png`\n- `Environment/Bollard/Reference/Bollard_Left.png`\n- `Environment/Bollard/Reference/Bollard_Right.png`\n- `Environment/Bollard/Source/bollard.fbx`\n\nGame files\n\n- `scenes/world/landmarks/bollard.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Bollard/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "pump"
+  ],
+  "artPath": "Environment/Bollard/Blender/Bollard.blend",
+  "gamePath": "assets/models/environment/bollard.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Bollard/Blender/Bollard.blend",
+    "Environment/Bollard/Reference/Bollard_Back.png",
+    "Environment/Bollard/Reference/Bollard_Front.png",
+    "Environment/Bollard/Reference/Bollard_Left.png",
+    "Environment/Bollard/Reference/Bollard_Right.png",
+    "Environment/Bollard/Source/bollard.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/bollard.tscn"
+  ]
+}

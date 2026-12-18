@@ -1,0 +1,28 @@
+{
+  "id": "asset-memorial",
+  "title": "Village memorial",
+  "body": "Test stone and brass across the west lane by Mill Cottage. Plaque and inspection markers have no authored story. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Memorial/Blender/Memorial.blend`\n- `Environment/Memorial/Reference/Memorial_Back.png`\n- `Environment/Memorial/Reference/Memorial_Front.png`\n- `Environment/Memorial/Reference/Memorial_Left.png`\n- `Environment/Memorial/Reference/Memorial_Right.png`\n- `Environment/Memorial/Source/memorial.fbx`\n\nGame files\n\n- `scenes/world/landmarks/memorial.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Memorial/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/Memorial/Blender/Memorial.blend",
+  "gamePath": "assets/models/environment/memorial.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Memorial/Blender/Memorial.blend",
+    "Environment/Memorial/Reference/Memorial_Back.png",
+    "Environment/Memorial/Reference/Memorial_Front.png",
+    "Environment/Memorial/Reference/Memorial_Left.png",
+    "Environment/Memorial/Reference/Memorial_Right.png",
+    "Environment/Memorial/Source/memorial.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/memorial.tscn"
+  ]
+}

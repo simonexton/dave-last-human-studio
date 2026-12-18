@@ -1,0 +1,20 @@
+{
+  "id": "sys-settings",
+  "title": "Display, controls and accessibility",
+  "body": "Apply persists settings and Cancel restores previews. Fullscreen, VSync, time of day, HUD scaling, subtitles, text size, hints, reduced motion, sensitivity, inversion, camera distance and audio buses are supported. Keyboard zoom saves automatically.\n\nEvidence at Game 6825fab\n\n- `Game/scripts/autoload/preferences.gd`\n- `Game/scenes/ui/settings/settings_menu.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scripts/autoload/preferences.gd",
+  "links": [
+    "sys-light",
+    "sys-hud",
+    "sys-audio"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scripts/autoload/preferences.gd",
+    "Game/scenes/ui/settings/settings_menu.gd"
+  ],
+  "implementation": "Present in playable build"
+}

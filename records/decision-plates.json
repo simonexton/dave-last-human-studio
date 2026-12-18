@@ -1,0 +1,14 @@
+{
+  "id": "decision-plates",
+  "title": "Village Green as visual benchmark",
+  "body": "Six approved illustrations guide handmade silhouettes and repair detail. Keep the plates outside runtime. Approve production models separately.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/ART_DIRECTION.md",
+  "links": [
+    "stage-2-4",
+    "asset-plate-1"
+  ],
+  "rationale": "Compare scenery at walking distance and moving parts close up."
+}

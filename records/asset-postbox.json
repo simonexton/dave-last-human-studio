@@ -1,0 +1,28 @@
+{
+  "id": "asset-postbox",
+  "title": "Pillar postbox",
+  "body": "Place a static box near Apple Cottage. Cylindrical collision and slot marker only. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/PostBox/Blender/PostBox.blend`\n- `Environment/PostBox/Reference/Postbox_Back.png`\n- `Environment/PostBox/Reference/Postbox_Front.png`\n- `Environment/PostBox/Reference/Postbox_Left.png`\n- `Environment/PostBox/Reference/Postbox_Right.png`\n- `Environment/PostBox/Source/postbox.fbx`\n\nGame files\n\n- `scenes/world/landmarks/postbox.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/PostBox/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "derek-sidebottom"
+  ],
+  "artPath": "Environment/PostBox/Blender/PostBox.blend",
+  "gamePath": "assets/models/environment/postbox.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/PostBox/Blender/PostBox.blend",
+    "Environment/PostBox/Reference/Postbox_Back.png",
+    "Environment/PostBox/Reference/Postbox_Front.png",
+    "Environment/PostBox/Reference/Postbox_Left.png",
+    "Environment/PostBox/Reference/Postbox_Right.png",
+    "Environment/PostBox/Source/postbox.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/postbox.tscn"
+  ]
+}

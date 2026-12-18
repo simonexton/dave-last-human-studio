@@ -1,0 +1,21 @@
+{
+  "id": "decision-districts",
+  "title": "The eight places of Muddlecombe",
+  "body": "The approved districts are Campsite, Village Green, High Street, Allotments, Old Mill, Woodland, Railway Station and Hilltop Observatory. Exact routes, prop stories and later rewards remain working proposals.",
+  "kind": "decision",
+  "decision": "approved",
+  "workflow": "unverified",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [
+    "campsite",
+    "village-green",
+    "high-street",
+    "allotments",
+    "old-mill",
+    "woodland",
+    "railway-station",
+    "observatory",
+    "decision-routes"
+  ],
+  "rationale": "Keep the established places separate from changing layout tests."
+}

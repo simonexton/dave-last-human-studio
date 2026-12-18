@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-7-5b",
+  "title": "2.7.5b · Two-trough assembly",
+  "body": "Test lever and spanner sweeps plus 72 drink frames. Join the high and low basins by a spillway.\n\n**Delivery** — Blender assembly delivered.\n\n**Review** — Assembly approved per Game progress.\n\nThe [assembly brief](../history/WaterPump_Stage_2.7.5b.md) records intent. The Art index and Game progress document delivery.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Art/Environment/WaterPump/INDEX.md",
+  "links": [
+    "asset-pump-body",
+    "asset-pump-trough",
+    "asset-nigel-trough"
+  ],
+  "stage": "2.7.5b",
+  "implementation": "Blender assembly delivered",
+  "visualReview": "Assembly approved per Game progress"
+}

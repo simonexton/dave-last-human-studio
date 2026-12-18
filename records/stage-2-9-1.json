@@ -1,0 +1,21 @@
+{
+  "id": "stage-2-9-1",
+  "title": "2.9.1 · Red telephone box",
+  "body": "Place the kiosk at the eastern wall gap. The proposed High Street call remains unwired. Temporary placement for scale, light and clearance checks.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c79326c and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-telephone-box",
+    "village-green",
+    "sys-village",
+    "phone",
+    "high-street",
+    "asset-high-street-04"
+  ],
+  "stage": "2.9.1",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c79326c"
+}

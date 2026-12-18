@@ -1,0 +1,17 @@
+{
+  "id": "stage-2-5-6a",
+  "title": "2.5.6a · Nigel · Reactions",
+  "body": "Build expressive head tilt and judgement poses on the existing rig.\n\nHistorical evidence in Art/Characters/Nigel/History/2.5.6a_Reactions/README.md and Art/Characters/Nigel/History/Legacy/Nigel_Reactions_Test_001/Review.md. See the later live stages for remaining motion issues.\n\n**Delivery** — Blender test documented by Art history.\n\n**Review** — Checkpoint preserved. Separate player sign-off unconfirmed.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "archive/history/Nigel_Stage_2.5.6a.md",
+  "links": [
+    "asset-nigel-v2",
+    "nigel",
+    "sys-encounter"
+  ],
+  "stage": "2.5.6a",
+  "implementation": "Blender test documented by Art history",
+  "visualReview": "Checkpoint preserved. Separate player sign-off unconfirmed"
+}

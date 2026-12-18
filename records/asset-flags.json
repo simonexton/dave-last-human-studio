@@ -1,0 +1,23 @@
+{
+  "id": "asset-flags",
+  "title": "Limestone flags",
+  "body": "Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.\n\nArt files\n\n- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`\n\nGame files\n\n- `assets/materials/ground/limestone_flags_detail.png`\n- `assets/materials/ground/limestone_flags.tres`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/GroundSurfaces/INDEX.md",
+  "links": [
+    "sys-ground",
+    "village-green"
+  ],
+  "artPath": "Environment/GroundSurfaces/Source/04_Limestone_Flags_BaseColor.png",
+  "gamePath": "assets/materials/ground/limestone_flags.png",
+  "inEngine": true,
+  "gameFiles": [
+    "assets/materials/ground/limestone_flags_detail.png",
+    "assets/materials/ground/limestone_flags.tres"
+  ],
+  "artFiles": [
+    "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ]
+}

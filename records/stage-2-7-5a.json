@@ -1,0 +1,16 @@
+{
+  "id": "stage-2-7-5a",
+  "title": "2.7.5a · Pump candidate",
+  "body": "Prepare casting and moving parts. Historical GLB preserved in Art/Environment/WaterPump/History/2.7.5a. Superseded by assembly.\n\n**Delivery** — Blender and GLB checkpoint present.\n\n**Review** — Separate approval unconfirmed.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Art/Environment/WaterPump/INDEX.md",
+  "links": [
+    "asset-pump-body",
+    "asset-pump-working-parts"
+  ],
+  "stage": "2.7.5a",
+  "implementation": "Blender and GLB checkpoint present",
+  "visualReview": "Separate approval unconfirmed"
+}

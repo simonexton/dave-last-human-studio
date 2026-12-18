@@ -1,0 +1,24 @@
+{
+  "id": "asset-paving",
+  "title": "Pump paving",
+  "body": "Base colour PNG and packed detail maps. Temporary stone preset. Surface review and rights pending.\n\nArt files\n\n- `Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png`\n\nGame files\n\n- `assets/materials/ground/pump_paving_detail.png`\n- `assets/materials/ground/pump_paving.tres`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/GroundSurfaces/INDEX.md",
+  "links": [
+    "sys-ground",
+    "pump",
+    "asset-green-pad"
+  ],
+  "artPath": "Environment/GroundSurfaces/Source/05_Pump_Paving_BaseColor.png",
+  "gamePath": "assets/materials/ground/pump_paving.png",
+  "inEngine": true,
+  "gameFiles": [
+    "assets/materials/ground/pump_paving_detail.png",
+    "assets/materials/ground/pump_paving.tres"
+  ],
+  "artFiles": [
+    "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ]
+}

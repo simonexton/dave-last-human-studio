@@ -5,6 +5,8 @@
   "body": "`hill_dome_proxy` — distinctive pale dome for the distant ridge sightline.",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
+  "links": [
+    "observatory"
+  ],
   "workflow": "unverified"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-5-7b-1",
+  "title": "2.5.7b.1 · Curved foot placement",
+  "body": "Place feet on the approach curve and blend starts, stops and turns. Keep the original clips for calibration. Revisit weight transfer and sliding.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 8fff4ca and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "sys-encounter",
+    "sys-companion",
+    "asset-nigel-v2"
+  ],
+  "stage": "2.5.7b.1",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "8fff4ca"
+}

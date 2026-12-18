@@ -1,0 +1,29 @@
+{
+  "id": "asset-noticeboard",
+  "title": "Parish noticeboard",
+  "body": "Mount a blank 950 × 550 mm cork panel north of the pump. No notices or story interaction yet. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Noticeboard/Blender/Noticeboard.blend`\n- `Environment/Noticeboard/Reference/Noticeboard_Back.png`\n- `Environment/Noticeboard/Reference/Noticeboard_Front.png`\n- `Environment/Noticeboard/Reference/Noticeboard_Left.png`\n- `Environment/Noticeboard/Reference/Noticeboard_Right.png`\n- `Environment/Noticeboard/Source/notice_board.fbx`\n\nGame files\n\n- `scenes/world/landmarks/noticeboard.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Noticeboard/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "brenda-tuppence",
+    "asset-green-furniture"
+  ],
+  "artPath": "Environment/Noticeboard/Blender/Noticeboard.blend",
+  "gamePath": "assets/models/environment/noticeboard.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Noticeboard/Blender/Noticeboard.blend",
+    "Environment/Noticeboard/Reference/Noticeboard_Back.png",
+    "Environment/Noticeboard/Reference/Noticeboard_Front.png",
+    "Environment/Noticeboard/Reference/Noticeboard_Left.png",
+    "Environment/Noticeboard/Reference/Noticeboard_Right.png",
+    "Environment/Noticeboard/Source/notice_board.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/noticeboard.tscn"
+  ]
+}

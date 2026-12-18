@@ -1,0 +1,23 @@
+{
+  "id": "sys-inventory",
+  "title": "Inventory and held tools",
+  "body": "Four reusable slots in both views. Use 1–4 or the wheel. Q or the current number clears the hand. The hand is an empty state. Tape and biscuit have no pump repair step.\n\nEvidence at Game 6825fab\n\n- `Game/scripts/components/tool_controller.gd`\n- `Game/scenes/player/hand_tool.gd`\n- `Game/scenes/player/tool_presentation.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scripts/components/tool_controller.gd",
+  "links": [
+    "asset-tools",
+    "asset-open-hand",
+    "dave",
+    "sys-hud",
+    "sys-repair"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scripts/components/tool_controller.gd",
+    "Game/scenes/player/hand_tool.gd",
+    "Game/scenes/player/tool_presentation.gd"
+  ],
+  "implementation": "Present in playable build"
+}

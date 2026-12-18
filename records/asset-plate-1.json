@@ -1,0 +1,21 @@
+{
+  "id": "asset-plate-1",
+  "title": "Plate 01 · Village Green",
+  "body": "Approved visual direction. Layout and production details remain proposals.\n\n![Village Green](concepts/01_village_green.png)",
+  "kind": "asset",
+  "decision": "approved",
+  "workflow": "done",
+  "source": "archive/docs/concepts/01_village_green.png",
+  "links": [
+    "village-green",
+    "pump",
+    "nigel",
+    "asset-green-furniture",
+    "asset-green-clock",
+    "asset-green-pad",
+    "asset-green-pond"
+  ],
+  "gamePath": "docs/concepts/01_village_green.png",
+  "inEngine": false,
+  "visuallyApproved": true
+}

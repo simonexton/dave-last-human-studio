@@ -1,0 +1,24 @@
+{
+  "id": "sys-water",
+  "title": "Pump operation and water",
+  "body": "Operate separately after tightening with any tool or empty hands. Prevent overlapping strokes. Fill to 490 mm, then feed the 300 mm drinking pool. Repeats skip priming. The first operation and observation drive the encounter.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/world/landmarks/pump_operation.gd`\n- `Game/scenes/world/landmarks/pump_water.gd`\n- `Game/scenes/world/landmarks/pump_visuals.gd`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/world/landmarks/pump_operation.gd",
+  "links": [
+    "pump",
+    "asset-pump-body",
+    "asset-pump-trough",
+    "asset-nigel-trough",
+    "sys-encounter",
+    "sys-audio"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/world/landmarks/pump_operation.gd",
+    "Game/scenes/world/landmarks/pump_water.gd",
+    "Game/scenes/world/landmarks/pump_visuals.gd"
+  ],
+  "implementation": "Present in playable build"
+}

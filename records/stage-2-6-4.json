@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-4",
+  "title": "2.6.4 · Dave · Jump and landing",
+  "body": "Buffer input and late jumps for 0.12 s. Preserve momentum and choose landings from downward speed. Check transitions.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-movement",
+    "asset-dave-motion"
+  ],
+  "stage": "2.6.4",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "09bbf7a"
+}

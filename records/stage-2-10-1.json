@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-10-1",
+  "title": "2.10.1 · Grass and golden gravel",
+  "body": "Blend world-space textures with a route mask. Check verge softness and shimmer at distance.\n\n**Delivery** — Implemented.\n\n**Review** — F5 visual review pending.\n\n**Evidence** — Game commit c359108 and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "asset-lane-surface",
+    "asset-ground-grass",
+    "sys-ground"
+  ],
+  "stage": "2.10.1",
+  "implementation": "Implemented",
+  "visualReview": "F5 visual review pending",
+  "revision": "c359108"
+}

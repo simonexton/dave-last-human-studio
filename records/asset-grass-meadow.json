@@ -2,9 +2,30 @@
   "id": "asset-grass-meadow",
   "kind": "asset",
   "title": "grass_meadow",
-  "body": "`grass_meadow` — low and tall tufts, slight colour variation.",
+  "body": "`grass_meadow` — low and tall tufts, slight colour variation.\n\nSix external planting references guide procedural geometry. Wind and appearance approved at 2.10.5b. The PNGs are reference only.\n\nArt files\n\n- `Environment/LivingGrass/References/01_Village_Green.png`\n- `Environment/LivingGrass/References/02_Plant_Varieties.png`\n- `Environment/LivingGrass/References/03_Gravel_Path.png`\n- `Environment/LivingGrass/References/04_Pump.png`\n- `Environment/LivingGrass/References/05_Bench.png`\n- `Environment/LivingGrass/References/06_Meadow.png`\n\nGame files\n\n- `scenes/world/village/plant_mesh.gd`\n- `scenes/world/village/living_grass.gd`\n\nEvidence — Game/PROGRESS.md",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "grass",
+    "sys-plants",
+    "village-green"
+  ],
+  "workflow": "done",
+  "artPath": "Environment/LivingGrass/References/06_Meadow.png",
+  "gamePath": "scenes/world/village/village.tscn",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/LivingGrass/References/01_Village_Green.png",
+    "Environment/LivingGrass/References/02_Plant_Varieties.png",
+    "Environment/LivingGrass/References/03_Gravel_Path.png",
+    "Environment/LivingGrass/References/04_Pump.png",
+    "Environment/LivingGrass/References/05_Bench.png",
+    "Environment/LivingGrass/References/06_Meadow.png"
+  ],
+  "gameFiles": [
+    "scenes/world/village/plant_mesh.gd",
+    "scenes/world/village/living_grass.gd"
+  ],
+  "visuallyApproved": true,
+  "currentSource": "Game/PROGRESS.md"
 }

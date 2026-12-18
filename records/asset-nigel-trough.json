@@ -1,0 +1,28 @@
+{
+  "id": "asset-nigel-trough",
+  "title": "Nigel’s drinking trough",
+  "body": "Approved for assembly. Preserve the 300 mm level and rim clearance. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend`\n- `Environment/Nigel_Trough/References/Back.png`\n- `Environment/Nigel_Trough/References/Front.png`\n- `Environment/Nigel_Trough/References/Left.png`\n- `Environment/Nigel_Trough/References/Right.png`\n- `Environment/Nigel_Trough/Source/nigel_trough.fbx`\n\nGame files\n\n- `scenes/world/landmarks/village_pump.tscn`\n\nThe older Game/scenes/world/landmarks/animal_basin.tscn remains on disk. The live assembly uses the shared pump GLB.",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/Nigel_Trough/INDEX.md",
+  "links": [
+    "pump",
+    "nigel",
+    "sys-water"
+  ],
+  "artPath": "Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend",
+  "gamePath": "assets/models/environment/water_pump.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend",
+    "Environment/Nigel_Trough/References/Back.png",
+    "Environment/Nigel_Trough/References/Front.png",
+    "Environment/Nigel_Trough/References/Left.png",
+    "Environment/Nigel_Trough/References/Right.png",
+    "Environment/Nigel_Trough/Source/nigel_trough.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/village_pump.tscn"
+  ]
+}

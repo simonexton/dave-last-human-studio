@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-10-5",
+  "title": "2.10.5 · Living grass baseline",
+  "body": "Measure procedural planting over the turf, verge and meadow before the flower and wind refinement. Retain the historical benchmark separately.\n\n**Delivery** — Historical performance pass documented.\n\n**Review** — Approval recorded for 2.10.5b.\n\n**Evidence** — Game commit 6825fab and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "grass",
+    "sys-plants",
+    "asset-grass-meadow"
+  ],
+  "stage": "2.10.5",
+  "implementation": "Historical performance pass documented",
+  "visualReview": "Approval recorded for 2.10.5b",
+  "revision": "6825fab"
+}

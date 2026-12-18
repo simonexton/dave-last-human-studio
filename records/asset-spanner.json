@@ -1,0 +1,23 @@
+{
+  "id": "asset-spanner",
+  "title": "Adjustable spanner",
+  "body": "Slot 1 turns the bolt. Both views. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Tools/Spanner/Blender/Spanner_Candidate.blend`\n- `Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png`\n- `Tools/Spanner/Source/spanner.fbx`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Tools/Spanner/INDEX.md",
+  "links": [
+    "asset-tools",
+    "sys-inventory",
+    "pump"
+  ],
+  "artPath": "Tools/Spanner/Blender/Spanner_Candidate.blend",
+  "gamePath": "assets/models/tools/spanner.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Tools/Spanner/Blender/Spanner_Candidate.blend",
+    "Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png",
+    "Tools/Spanner/Source/spanner.fbx"
+  ],
+  "gameFiles": []
+}

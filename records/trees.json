@@ -2,13 +2,18 @@
   "id": "trees",
   "kind": "task",
   "title": "2.10.6b • Evaluate English oaks",
-  "body": "Paused for Studio. Verify current integration first. Compare depth, detached branches, triangle count, materials, collision and performance. F5 in existing development area only.",
+  "body": "Verified in Game at 6825fab. Two Hero and two Thin instances plus 33 comparison trees. Static trunks block movement. Canopies affect camera only. Night at 5120 × 2160 on RTX 3080 Ti measured 9.146 ms at the pump and 10.452 ms in the meadow, with 25,507 plants. These are historical results. Approval of the evaluation task does not approve the models.\n\n**Review** — Integration live. F5 review paused pending Simon. See Game/PROGRESS.md at 6825fab.\n\n**Earlier note**\n\nPaused for Studio. Verify current integration first. Compare depth, detached branches, triangle count, materials, collision and performance. F5 in existing development area only.",
   "decision": "approved",
   "source": "archive/SESSION.md",
   "links": [
     "thin",
     "hero",
-    "grass"
+    "grass",
+    "sys-trees",
+    "asset-tree-concepts"
   ],
-  "workflow": "paused"
+  "workflow": "paused",
+  "stage": "2.10.6b",
+  "visualReview": "Integration live. F5 review paused pending Simon",
+  "implementation": "Integrated"
 }

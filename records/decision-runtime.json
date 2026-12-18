@@ -1,0 +1,16 @@
+{
+  "id": "decision-runtime",
+  "title": "Playable review and technical baseline",
+  "body": "Godot 4.8 stable, typed GDScript and a single player across both perspectives. Review via F5 in the existing development area. Keep technical tests separate from Simon’s visual decisions and preserve source masters.",
+  "kind": "decision",
+  "decision": "established",
+  "workflow": "unverified",
+  "source": "Game/AGENTS.md",
+  "links": [
+    "sys-menus",
+    "sys-camera",
+    "asset-dave-v2",
+    "asset-nigel-v2"
+  ],
+  "rationale": "Evaluate the integrated game while protecting original assets."
+}

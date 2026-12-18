@@ -2,12 +2,24 @@
   "id": "thin",
   "kind": "asset",
   "title": "English Oak Thin",
-  "body": "Original GLB reported by Simon. Verify locally.",
+  "body": "Verified GLB and editable derivative. 164,936 runtime triangles. Narrow depth by the campsite and behind the bench. Two temporary instances. Review paused.\n\nArt files\n\n- `Environment/Trees/English_Oak_Thin/01_Front.png`\n- `Environment/Trees/English_Oak_Thin/02_Right.png`\n- `Environment/Trees/English_Oak_Thin/03_Rear.png`\n- `Environment/Trees/English_Oak_Thin/04_Left.png`\n- `Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend`\n\nEvidence — Art/Environment/Trees/INDEX.md\n\n**Earlier note**\n\nOriginal GLB reported by Simon. Verify locally.",
   "decision": "working",
   "source": "archive/SESSION.md",
   "links": [
-    "trees"
+    "trees",
+    "sys-trees",
+    "asset-tree-oak-a"
   ],
   "workflow": "paused",
-  "artPath": "Environment/Trees/English_Oak_Thin/english_oak_thin.glb"
+  "artPath": "Environment/Trees/English_Oak_Thin/english_oak_thin.glb",
+  "gamePath": "assets/models/environment/english_oak_thin.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/Trees/English_Oak_Thin/01_Front.png",
+    "Environment/Trees/English_Oak_Thin/02_Right.png",
+    "Environment/Trees/English_Oak_Thin/03_Rear.png",
+    "Environment/Trees/English_Oak_Thin/04_Left.png",
+    "Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend"
+  ],
+  "currentSource": "Art/Environment/Trees/INDEX.md"
 }

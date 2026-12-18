@@ -1,0 +1,24 @@
+{
+  "id": "sys-village",
+  "title": "Playable village and traversal",
+  "body": "The prototype links a stationary van, lane, cottages and Green. Colliders, scenery and local markers support testing. No evidence of the complete eight-district route, functional phone puzzle or rideable bicycle.\n\nEvidence at Game 6825fab\n\n- `Game/scenes/main/main.tscn`\n- `Game/scenes/world/village/village.tscn`\n- `Game/scenes/campervan/campervan.tscn`",
+  "kind": "note",
+  "decision": "working",
+  "workflow": "done",
+  "source": "Game/scenes/main/main.tscn",
+  "links": [
+    "campsite",
+    "village-green",
+    "asset-van-exterior",
+    "asset-village-kit",
+    "decision-routes",
+    "sys-ground"
+  ],
+  "category": "system",
+  "evidence": [
+    "Game/scenes/main/main.tscn",
+    "Game/scenes/world/village/village.tscn",
+    "Game/scenes/campervan/campervan.tscn"
+  ],
+  "implementation": "Present in playable build"
+}

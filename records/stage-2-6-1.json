@@ -1,0 +1,18 @@
+{
+  "id": "stage-2-6-1",
+  "title": "2.6.1 · Dave · Movement calibration",
+  "body": "Match steps to actual travel at 2.6 and 5.5 m/s. Adjust stance and pelvis. Minor shoe drift remains.\n\n**Delivery** — Implemented.\n\n**Review** — Approved for continued development.\n\n**Evidence** — Game commit 09bbf7a and Game/PROGRESS.md.",
+  "kind": "note",
+  "decision": "historical",
+  "workflow": "done",
+  "source": "Game/PROGRESS.md",
+  "links": [
+    "dave",
+    "sys-movement",
+    "asset-dave-motion"
+  ],
+  "stage": "2.6.1",
+  "implementation": "Implemented",
+  "visualReview": "Approved for continued development",
+  "revision": "09bbf7a"
+}

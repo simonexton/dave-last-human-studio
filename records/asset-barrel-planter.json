@@ -1,0 +1,28 @@
+{
+  "id": "asset-barrel-planter",
+  "title": "Barrel planter",
+  "body": "Test a barrel between board and postbox with removable soil and a planting anchor. Temporary development placement. Live candidate. F5 visual approval and rights evidence remain open.\n\nArt files\n\n- `Environment/BarrelPlanter/Blender/BarrelPlanter.blend`\n- `Environment/BarrelPlanter/Reference/BarrelPlanter_Back.png`\n- `Environment/BarrelPlanter/Reference/BarrelPlanter_Front.png`\n- `Environment/BarrelPlanter/Reference/BarrelPlanter_Left.png`\n- `Environment/BarrelPlanter/Reference/BarrelPlanter_Right.png`\n- `Environment/BarrelPlanter/Source/barrel_planter.fbx`\n\nGame files\n\n- `scenes/world/landmarks/barrel_planter.tscn`",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "source": "Art/Environment/BarrelPlanter/INDEX.md",
+  "links": [
+    "village-green",
+    "asset-furniture-study",
+    "asset-soil"
+  ],
+  "artPath": "Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
+  "gamePath": "assets/models/environment/barrel_planter.glb",
+  "inEngine": true,
+  "artFiles": [
+    "Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
+    "Environment/BarrelPlanter/Reference/BarrelPlanter_Back.png",
+    "Environment/BarrelPlanter/Reference/BarrelPlanter_Front.png",
+    "Environment/BarrelPlanter/Reference/BarrelPlanter_Left.png",
+    "Environment/BarrelPlanter/Reference/BarrelPlanter_Right.png",
+    "Environment/BarrelPlanter/Source/barrel_planter.fbx"
+  ],
+  "gameFiles": [
+    "scenes/world/landmarks/barrel_planter.tscn"
+  ]
+}
