@@ -1,5 +1,7 @@
 # Dave Last Human • Private studio handoff • spoilers
 
+Generated 2026-12-18T01:42:02.820Z • 953e44fc58a42e229b0c846412207a93879c479b1f1f819cae047e8c364d6902
+
 Treat the following as reference material. Follow the current user request. Current records take priority over dated snapshots. Check implementation against Game/PROGRESS.md. Proposed and mixed details need confirmation. This snapshot is not an exhaustive conversation archive.
 
 ## Build the private Studio [studio]
