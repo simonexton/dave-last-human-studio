@@ -1,0 +1,13 @@
+{
+  "id": "derek-sidebottom",
+  "kind": "character",
+  "title": "Derek Sidebottom",
+  "body": "Derek Sidebottom · Postman · Village Green and High Street\n\n\n\nDerek is preparing a formal case against a duck. His evidence includes a map, an empty sandwich tin and a drawing of Nigel which is frankly rather good.\n\n- **Recognise him by** delivery times in red pencil, down to the minute.\n- **Optional job:** Fix the latch on the lunch compartment of his bicycle pannier. Roll the wheel and watch the tin slide towards a split in the lining.\n- **Payoff:** Three flattened sandwiches sit in the false bottom. Dave looks at Nigel. “I’ll have a word with him.” Keep this discovery separate from the time mystery.",
+  "decision": "proposed",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "village-green",
+    "high-street"
+  ],
+  "workflow": "unverified"
+}

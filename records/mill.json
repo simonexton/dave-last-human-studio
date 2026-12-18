@@ -1,0 +1,14 @@
+{
+  "id": "mill",
+  "kind": "puzzle",
+  "title": "Mill cable",
+  "body": "Repair the wheel to reveal an old cable route and a shortcut.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch3",
+    "old-mill"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

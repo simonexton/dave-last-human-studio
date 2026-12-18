@@ -1,0 +1,15 @@
+{
+  "id": "workshop",
+  "kind": "puzzle",
+  "title": "Two cups of tea",
+  "body": "Match familiar equipment to the plans and discover the hilltop sequence.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch4",
+    "woodland",
+    "arthur"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "finale",
+  "kind": "puzzle",
+  "title": "Bring the clocks together",
+  "body": "Restore linkage, tune signal and align clocks. Allow retries and confirm the final action. Exact solution open.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch5",
+    "workshop",
+    "observatory"
+  ],
+  "workflow": "unverified",
+  "requires": [
+    "workshop"
+  ]
+}

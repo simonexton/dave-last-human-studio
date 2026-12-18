@@ -1,0 +1,13 @@
+{
+  "id": "hero",
+  "kind": "asset",
+  "title": "English Oak Hero",
+  "body": "Original GLB reported by Simon. Verify locally.",
+  "decision": "working",
+  "source": "archive/SESSION.md",
+  "links": [
+    "trees"
+  ],
+  "workflow": "paused",
+  "artPath": "Environment/Trees/English_Oak_Hero/english_oak_hero.glb"
+}

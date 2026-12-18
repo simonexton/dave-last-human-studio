@@ -1,0 +1,10 @@
+{
+  "id": "asset-van-exterior",
+  "kind": "asset",
+  "title": "van_exterior",
+  "body": "`van_exterior` — seafoam and cream body, wheels, roof rack, mirrors and clear step. Separate sliding door and test headroom with Dave.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

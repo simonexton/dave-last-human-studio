@@ -1,0 +1,10 @@
+{
+  "id": "asset-distant-districts",
+  "kind": "asset",
+  "title": "Distant districts",
+  "body": "**Distant districts** — greenhouse, sheds, mill wheel, footbridge, workshop, station canopy and observatory. Confirm their layouts before detailed production.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

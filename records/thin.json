@@ -1,0 +1,13 @@
+{
+  "id": "thin",
+  "kind": "asset",
+  "title": "English Oak Thin",
+  "body": "Original GLB reported by Simon. Verify locally.",
+  "decision": "working",
+  "source": "archive/SESSION.md",
+  "links": [
+    "trees"
+  ],
+  "workflow": "paused",
+  "artPath": "Environment/Trees/English_Oak_Thin/english_oak_thin.glb"
+}

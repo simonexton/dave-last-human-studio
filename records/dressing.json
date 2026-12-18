@@ -1,0 +1,12 @@
+{
+  "id": "dressing",
+  "kind": "task",
+  "title": "2.10.8 • Ground dressing",
+  "body": "Tentative environmental polish.",
+  "decision": "proposed",
+  "source": "archive/SESSION.md",
+  "links": [
+    "hedges"
+  ],
+  "workflow": "ideas"
+}

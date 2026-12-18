@@ -1,0 +1,15 @@
+{
+  "id": "ending",
+  "kind": "decision",
+  "title": "The villagers return",
+  "body": "The accident is reversed and the parish offers Dave the caretaker role. His acceptance is implicit in the draft. The wider world remains unconfirmed.",
+  "decision": "approved",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch5",
+    "dave",
+    "nigel",
+    "arthur"
+  ],
+  "workflow": "unverified"
+}

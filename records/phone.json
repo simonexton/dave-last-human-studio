@@ -1,0 +1,17 @@
+{
+  "id": "phone",
+  "kind": "puzzle",
+  "title": "A voice on the line",
+  "body": "Restore the line. With the clock signal restored the box rings. Retry on approach.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch2",
+    "clock",
+    "high-street"
+  ],
+  "workflow": "unverified",
+  "requires": [
+    "clock"
+  ]
+}

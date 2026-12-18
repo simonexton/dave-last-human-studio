@@ -1,0 +1,12 @@
+{
+  "id": "elsie-wainwright",
+  "kind": "character",
+  "title": "Elsie Wainwright",
+  "body": "Elsie Wainwright · Volunteer stationmaster · Railway Station\n\n\n\nElsie keeps the closed station ready for the return of passenger services. She sets the waiting-room fire every winter for walkers who miss the last bus.\n\n- **Recognise her by** immaculate chalk lettering and the phrase “subject to confirmation”.\n- **Optional job:** Free the rollers on the destination board. One blind has been turned inside out and used as a shopping list.\n- **Story boundary:** The main station announcement and Arthur’s parcel remain accessible independently. The extra destination and caller identity are undecided. No functioning railway is required.",
+  "decision": "proposed",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "railway-station"
+  ],
+  "workflow": "unverified"
+}

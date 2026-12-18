@@ -1,0 +1,12 @@
+{
+  "id": "studio",
+  "kind": "task",
+  "title": "Build the private Studio",
+  "body": "Import records, preserve decisions and deliver portable handoff.",
+  "decision": "approved",
+  "source": "archive/SESSION.md",
+  "links": [
+    "recovery"
+  ],
+  "workflow": "active"
+}

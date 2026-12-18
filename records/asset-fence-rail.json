@@ -1,0 +1,10 @@
+{
+  "id": "asset-fence-rail",
+  "kind": "asset",
+  "title": "fence_rail",
+  "body": "`fence_rail` — rough timber three-rail section.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

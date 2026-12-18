@@ -1,0 +1,12 @@
+{
+  "id": "hedges",
+  "kind": "task",
+  "title": "2.10.7 • Hedgerows",
+  "body": "Tentative after trees.",
+  "decision": "proposed",
+  "source": "archive/SESSION.md",
+  "links": [
+    "trees"
+  ],
+  "workflow": "ideas"
+}

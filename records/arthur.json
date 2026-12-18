@@ -1,0 +1,13 @@
+{
+  "id": "arthur",
+  "kind": "character",
+  "title": "Professor Arthur Pemberton",
+  "body": "Professor Arthur Pemberton · 74 · Woodland and Observatory\n\n\n\nRetired experimental physicist, gardener and three-time runner-up in the Victoria sponge competition. His diagrams have exact measurements and his recipes have none. He still bakes every year because Patricia insists he bring the cake round afterwards.\n\n- **Voice:** Courteous precision. He writes down ordinary things for fear of forgetting them.\n- **First trace:** A bakery bag labelled “Arthur. No raisins this time.” Save the full significance of his name for later.\n- **Private detail:** In the workshop, a tea ring on a calibration sheet matches the base of an ordinary enamel mug. Leave room for the notebook passage about his wife.\n- **Boundary:** Arthur wanted more time with people still here. Keep the accident unintentional and the workshop scene quiet.",
+  "decision": "established",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "woodland",
+    "observatory"
+  ],
+  "workflow": "unverified"
+}

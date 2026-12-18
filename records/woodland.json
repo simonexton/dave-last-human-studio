@@ -1,0 +1,15 @@
+{
+  "id": "woodland",
+  "kind": "location",
+  "title": "Woodland",
+  "body": "Oak canopy, treehouse, footpath posts and Arthur’s workshop\n\nA boot scraper has been fitted on the inside of the shed.\n\nFollow the inventor’s work from household repairs to the hilltop experiment.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    -97,
+    10,
+    -91
+  ]
+}

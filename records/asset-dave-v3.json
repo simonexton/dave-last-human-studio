@@ -1,0 +1,10 @@
+{
+  "id": "asset-dave-v3",
+  "kind": "asset",
+  "title": "Dave V3",
+  "body": "**Dave V3** — retain V2 as fallback. Review hair, silhouette, joints, tool sockets and finger poses separately. Test idle, walk, run and jump.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

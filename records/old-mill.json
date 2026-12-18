@@ -1,0 +1,15 @@
+{
+  "id": "old-mill",
+  "kind": "location",
+  "title": "Old Mill",
+  "body": "Wheel, leat, footbridge and willow shade\n\nTwo mugs stand by the wheel. One contains screws.\n\nRestart the wheel and open a riverside shortcut.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    -96,
+    -3,
+    -12
+  ]
+}

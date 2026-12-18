@@ -1,0 +1,13 @@
+{
+  "id": "question-4",
+  "kind": "question",
+  "title": "What does the final machine ask the player to do?",
+  "body": "What does the final machine ask the player to do?",
+  "decision": "open",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch5",
+    "finale"
+  ],
+  "workflow": "ideas"
+}

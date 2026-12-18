@@ -1,0 +1,13 @@
+{
+  "id": "question-3",
+  "kind": "question",
+  "title": "Who is on the telephone?",
+  "body": "Who is on the telephone?",
+  "decision": "open",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch2",
+    "phone"
+  ],
+  "workflow": "ideas"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "question-1",
+  "kind": "question",
+  "title": "Why was Dave spared?",
+  "body": "Why was Dave spared? Test the unsigned arrival against visitors and night workers.",
+  "decision": "open",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch1",
+    "dave"
+  ],
+  "workflow": "ideas"
+}

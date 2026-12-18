@@ -1,0 +1,13 @@
+{
+  "id": "mabel-finch",
+  "kind": "character",
+  "title": "Mabel Finch",
+  "body": "Mabel Finch · Retired librarian · Allotments and Woodland\n\n\n\nMabel gives her ceramic frogs accession numbers. Three appear to be missing. A lending card tucked into a seed catalogue records a borrower for each one.\n\n- **Recognise her by** date stamps and precise descriptions of damage.\n- **Optional job:** Restore the little lending cupboard by the woodland path. One frog is holding the door open.\n- **Payoff:** A borrower has written “Renew, please. He’s settled in.” Let the frog stay.",
+  "decision": "proposed",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "allotments",
+    "woodland"
+  ],
+  "workflow": "unverified"
+}

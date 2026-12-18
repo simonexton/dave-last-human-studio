@@ -1,0 +1,10 @@
+{
+  "id": "asset-wall-stone-corner",
+  "kind": "asset",
+  "title": "wall_stone_corner",
+  "body": "`wall_stone_corner` — right-angle return with two snap points.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

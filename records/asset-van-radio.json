@@ -1,0 +1,10 @@
+{
+  "id": "asset-van-radio",
+  "kind": "asset",
+  "title": "van_radio",
+  "body": "`van_radio` — vintage case, dial and switches. Allow an inactive and working state.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

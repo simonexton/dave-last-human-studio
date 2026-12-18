@@ -1,0 +1,15 @@
+{
+  "id": "allotments",
+  "kind": "location",
+  "title": "Allotments",
+  "body": "Greenhouse, sheds and an outsized prize marrow\n\nA deckchair faces the marrow. Someone has been taking shifts.\n\nRestored irrigation makes a neglected plot bloom.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    90,
+    3,
+    67
+  ]
+}

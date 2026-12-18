@@ -1,0 +1,15 @@
+{
+  "id": "observatory",
+  "kind": "location",
+  "title": "Hilltop Observatory",
+  "body": "Silver dome, aerial, allotment tools and an extraordinary machine\n\nA second chair is still angled towards the view.\n\nSee the changes Dave has made across the valley and finish the story.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    6,
+    25,
+    -157
+  ]
+}

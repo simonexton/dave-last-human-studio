@@ -1,0 +1,17 @@
+{
+  "id": "ch1",
+  "kind": "chapter",
+  "title": "Chapter 1 — Bit Quiet, Isn’t It?",
+  "body": "Approved arc. Scene details and solutions are proposals unless verified.\n\n\n\n**Question:** Where’s everyone gone?  \n**Dave wants:** enough water for a mug of tea.\n\nWake inside the van. Give the player control straight away. The kettle is empty and the radio produces static. A campsite tap has a handwritten direction to the green. Reception is empty. Dave’s unsigned arrival slip sits under a stone. Through the gate, the clock tower and green identify the way forward.\n\n> Dave, on seeing the empty pitch opposite — “Probably a car boot sale.”\n\nLet the player discover the stopped reception clock or the tower first. Both read 3:17. One clock is an inconvenience. The second is a clue. Do not announce the connection in the HUD.\n\nAt the green, preserve the working inspection, dusting, tightening and pump test. Let the trough fill. Wait for Dave’s existing observation to end. Nigel arrives, drinks, and takes his time answering “Don’t suppose you’ve seen anyone?” Keep the pause before “Right.”\n\n**Proposed first return:** Dave fills a camping water carrier from the spout, away from the duck’s bath. Back at the van he makes tea. Completing the job unlocks the existing vintage radio reward. A brief burst of local reception cuts through the static.\n\n> “…and if anyone’s passing the green, would they mind having a look at the pump?”\n\nLet Dave look through the window at the working pump. End the slice there. The player has a reason to investigate the sender. Replaying the transmission is optional and never grants the reward twice.",
+  "decision": "mixed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "campsite",
+    "village-green",
+    "pump",
+    "nigel",
+    "dave"
+  ],
+  "workflow": "unverified",
+  "order": 1
+}

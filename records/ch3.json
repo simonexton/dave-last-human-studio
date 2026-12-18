@@ -1,0 +1,16 @@
+{
+  "id": "ch3",
+  "kind": "chapter",
+  "title": "Chapter 3 — Something’s a Bit Off",
+  "body": "Approved arc. Scene details and solutions are proposals unless verified.\n\n\n\n**Question:** Are the missing people still here?  \n**Dave wants:** to keep the connection open.\n\nThe player can follow the mill path or investigate the station. Repairing the mill reveals an old cable route. The station announcement names a destination absent from the timetable. A parcel label and a handwritten inspection tag independently point to A. Pemberton. Nigel pauses at the uphill path when it is in view.\n\nA second connection survives long enough for the caller to ask why Dave is making such a fuss about a one-second interruption. Give this exchange both subtitles and a replay location. The villagers are alive. The mystery changes from finding them to reaching them.",
+  "decision": "mixed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "old-mill",
+    "railway-station",
+    "mill",
+    "station"
+  ],
+  "workflow": "unverified",
+  "order": 3
+}

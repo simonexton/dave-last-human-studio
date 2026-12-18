@@ -1,0 +1,10 @@
+{
+  "id": "skies",
+  "kind": "task",
+  "title": "2.10.4b • Skies",
+  "body": "Preserve Morning, Afternoon, Sunset and Night profiles.",
+  "decision": "approved",
+  "source": "archive/SESSION.md",
+  "links": [],
+  "workflow": "done"
+}

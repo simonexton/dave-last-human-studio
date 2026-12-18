@@ -1,0 +1,10 @@
+{
+  "id": "asset-hedge-box",
+  "kind": "asset",
+  "title": "hedge_box",
+  "body": "`hedge_box` — trimmed straight run with compatible ends.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

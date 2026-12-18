@@ -1,0 +1,10 @@
+{
+  "id": "asset-post-limestone",
+  "kind": "asset",
+  "title": "post_limestone",
+  "body": "`post_limestone` — capped pier with hinge sockets.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

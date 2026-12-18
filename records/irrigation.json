@@ -1,0 +1,13 @@
+{
+  "id": "irrigation",
+  "kind": "puzzle",
+  "title": "The neglected plot",
+  "body": "Restore irrigation and see the plot bloom. Optional design idea.",
+  "decision": "proposed",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [
+    "allotments"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

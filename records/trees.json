@@ -1,0 +1,14 @@
+{
+  "id": "trees",
+  "kind": "task",
+  "title": "2.10.6b • Evaluate English oaks",
+  "body": "Paused for Studio. Verify current integration first. Compare depth, detached branches, triangle count, materials, collision and performance. F5 in existing development area only.",
+  "decision": "approved",
+  "source": "archive/SESSION.md",
+  "links": [
+    "thin",
+    "hero",
+    "grass"
+  ],
+  "workflow": "paused"
+}

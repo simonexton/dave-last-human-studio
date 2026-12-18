@@ -1,0 +1,10 @@
+{
+  "id": "asset-van-interior",
+  "kind": "asset",
+  "title": "van_interior",
+  "body": "`van_interior` — birch cupboards, workbench, gingham curtains, sleeping area and trophy shelf. Block out reach and camera clearance first.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

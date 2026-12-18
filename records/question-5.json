@@ -1,0 +1,12 @@
+{
+  "id": "question-5",
+  "kind": "question",
+  "title": "Can Dave explore after the credits?",
+  "body": "Can Dave explore after the credits?",
+  "decision": "open",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ending"
+  ],
+  "workflow": "ideas"
+}

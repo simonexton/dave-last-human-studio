@@ -1,0 +1,10 @@
+{
+  "id": "asset-flower-daisy",
+  "kind": "asset",
+  "title": "flower_daisy",
+  "body": "`flower_daisy` — small pale clusters at camp and green.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

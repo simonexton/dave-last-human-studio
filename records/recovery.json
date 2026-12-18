@@ -1,0 +1,10 @@
+{
+  "id": "recovery",
+  "kind": "task",
+  "title": "Reconcile earlier notes",
+  "body": "Review local Game progress and Art indexes. Import missing ideas from any available chat exports. Flag contradictions.",
+  "decision": "approved",
+  "source": "archive/SESSION.md",
+  "links": [],
+  "workflow": "planned"
+}

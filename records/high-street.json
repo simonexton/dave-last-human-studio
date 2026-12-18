@@ -1,0 +1,15 @@
+{
+  "id": "high-street",
+  "kind": "location",
+  "title": "High Street",
+  "body": "Bakery, hardware shop, pub and a red telephone box\n\nTwo paper bags hang on the bakery door. One is labelled “Arthur. No raisins this time.”\n\nPick up a jam tart and answer an unexpected call.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    74,
+    1,
+    -6
+  ]
+}

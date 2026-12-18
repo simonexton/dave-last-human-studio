@@ -1,0 +1,14 @@
+{
+  "id": "clock",
+  "kind": "puzzle",
+  "title": "The fête photograph",
+  "body": "Align the mechanism using a photo. Leave another stopped clock accessible.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch2",
+    "village-green"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

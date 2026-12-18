@@ -1,0 +1,15 @@
+{
+  "id": "station",
+  "kind": "puzzle",
+  "title": "Missing destination",
+  "body": "Restore an announcement and compare it to the timetable. The parcel points to Arthur.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch3",
+    "railway-station",
+    "arthur"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

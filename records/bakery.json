@@ -1,0 +1,14 @@
+{
+  "id": "bakery",
+  "kind": "puzzle",
+  "title": "Breakfast set aside",
+  "body": "Restore the oven heat and discover whose breakfast is waiting.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch2",
+    "high-street"
+  ],
+  "workflow": "unverified",
+  "requires": []
+}

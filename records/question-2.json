@@ -1,0 +1,12 @@
+{
+  "id": "question-2",
+  "kind": "question",
+  "title": "What happened beyond the valley?",
+  "body": "What happened beyond the valley? Keep it unconfirmed for now.",
+  "decision": "open",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "the-answer-we-know"
+  ],
+  "workflow": "ideas"
+}

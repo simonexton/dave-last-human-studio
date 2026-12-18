@@ -1,0 +1,15 @@
+{
+  "id": "railway-station",
+  "kind": "location",
+  "title": "Railway Station",
+  "body": "Modest brick platform, signal box, luggage and timetable\n\nA parcel for the observatory has been waiting for collection.\n\nRestore the station announcement and hear the missing destination.",
+  "decision": "working",
+  "source": "archive/docs/WORLD_BIBLE.md",
+  "links": [],
+  "workflow": "unverified",
+  "anchorXYZ": [
+    103,
+    7,
+    -91
+  ]
+}

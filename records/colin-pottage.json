@@ -1,0 +1,12 @@
+{
+  "id": "colin-pottage",
+  "kind": "character",
+  "title": "Colin Pottage",
+  "body": "Colin Pottage · Hardware shop owner · High Street\n\n\n\nColin can find a particular brass washer in the dark. His shop is incomprehensible to everybody else. He keeps a stool by the counter because half his customers come for a sit-down.\n\n- **Recognise him by** pencil drawings on brown tags and prices crossed out in favour of small favours.\n- **Optional job:** Repair the revolving parts cabinet. One drawer, labelled “USUAL PLACE”, opens to reveal the missing spanner.\n- **Payoff:** The handle is stamped B.T. Colin has been storing Brenda’s own tools for her.",
+  "decision": "proposed",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "high-street"
+  ],
+  "workflow": "unverified"
+}

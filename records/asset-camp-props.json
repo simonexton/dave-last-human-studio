@@ -1,0 +1,10 @@
+{
+  "id": "asset-camp-props",
+  "kind": "asset",
+  "title": "camp_props",
+  "body": "`camp_props` — jug, unsigned arrivals sheet, tent, bedroll, picnic blanket and spare peg tin.",
+  "decision": "historical",
+  "source": "archive/docs/ASSET_LIBRARY.md",
+  "links": [],
+  "workflow": "unverified"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nigel",
+  "kind": "character",
+  "title": "Nigel",
+  "body": "Nigel · Mallard · Village Green\n\n\n\nNigel expects competent service. When he gets it, he carries on drinking. Play his reactions a fraction later than expected. Give him ordinary duck priorities even when Dave is making grand discoveries.\n\n- **First appearance:** Only after the first successful pump operation in gameplay. His independent main-menu appearance is fine.\n- **Running joke:** Derek considers him a suspect. Never require feeding or chasing Nigel to progress.\n- **Later possibilities:** Following Dave, a tiny hi-vis vest and an inconvenient attachment to a particular chair. Keep these optional.",
+  "decision": "established",
+  "source": "archive/docs/CHARACTERS.md",
+  "links": [
+    "village-green"
+  ],
+  "workflow": "unverified"
+}

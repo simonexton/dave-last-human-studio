@@ -1,0 +1,15 @@
+{
+  "id": "pump",
+  "kind": "puzzle",
+  "title": "Water for tea",
+  "body": "Inspect, dust, tighten and test the pump. Water reaches the trough and Nigel drinks. Keep his lower trough clear.",
+  "decision": "established",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch1",
+    "village-green",
+    "nigel"
+  ],
+  "workflow": "done",
+  "requires": []
+}

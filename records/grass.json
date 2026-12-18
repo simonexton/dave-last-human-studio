@@ -1,0 +1,12 @@
+{
+  "id": "grass",
+  "kind": "task",
+  "title": "2.10.5b • Living vegetation",
+  "body": "Appearance and wind approved. Night 5120 × 2160 pump 8.55 ms, meadow 9.67 ms. Reported 25,338 instances, about 742k triangles before culling.",
+  "decision": "approved",
+  "source": "archive/SESSION.md",
+  "links": [
+    "village-green"
+  ],
+  "workflow": "done"
+}

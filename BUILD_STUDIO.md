@@ -1,0 +1,25 @@
+# Dave Last Human Game Studio • first implementation
+
+Build the working dashboard locally in this directory. Work autonomously through implementation and verification. Trees are paused. Do not change the game. Start by reading AGENTS.md, archive/SESSION.md and a sample of records. Preserve all existing files. Scaffold in place without a destructive generator.
+
+## Foundation
+
+One private repo. Use Node LTS and npm with a lockfile. React, TypeScript, Vite, Tailwind CSS, Lucide, dnd-kit, Zod and a small Express server. Use a single npm run dev entry on Windows, with Vite proxying /api, plus npm run build and npm start for local use. Bind only to loopback. No remote services, accounts, cloud database or bundled API keys. Serve records through the local API. No browser-only data storage. Keep settings in ignored local files.
+
+Read records/*.json directly. No destructive seed reset on startup. Validate inputs, preserve additional fields, use fixed allowed paths and reject traversal, symlinks and unexpected origins. Allow only local hosts, JSON writes with a same-origin custom header and no permissive CORS. Render Markdown safely with raw HTML disabled. Use version checks for concurrent edits, atomic saves and recoverable snapshots outside watched folders. Offer archive and restore. Never run commands from a record. Distinguish a missing source from a deleted record.
+
+## Open to a useful first screen
+
+Make it feel like the Muddlecombe parish office. Warm ivory paper, dark petrol green navigation, restrained mustard and burnt orange accents, tactile illustrated headers from archive/docs/concepts, legible dark text and a spacious desktop layout. Keep long reading views quiet. Support keyboard navigation, focus outlines, reduced motion and narrow windows. No invented KPIs or dummy records.
+
+1. Today shows current task, last session, explicit next step, paused English oaks, decisions needed and quick capture. Add global search and filters for district, kind, decision and workflow. Quick capture defaults to an idea. Allow creating all record types including notes. Open any result, edit, save, link, see backlinks and follow source history. Keep IDs stable on rename.
+2. Board shows tasks by default with Ideas, Planned, Active, Paused, Review and Done. Include an Unverified filter and keyboard move control. Persist order and state. Moving a card never changes canon. A design decision log records approval, author, date, rationale and superseded ID. Flag conflicts for Simon. Display mixed notes explicitly.
+3. Bible and story views include a readable archive browser, chapter timeline in numeric order, character cards with portraits when available, story clues, British humour, unanswered questions and ideas. Provide an internal spoiler toggle. Do not promise a spoiler-free export based on record type alone.
+4. World shows archive/docs/VALLEY_PLAN.png and the visitor illustration separately. Implement a clickable SVG route schematic using VALLEY_ROUTES.json, mapping X and Z within bounds. Label as working layout B. No guessed overlays on the illustrated map. Link anchors to district pages with related people, assets, puzzles and notes.
+5. Puzzle tracker supports chapter, location, prerequisites, tools, clues, solution, consequence, retry, accessibility and unresolved details. Show incoming and outgoing requirements, detect cycles and broken references. Never assume every link is a dependency. The starter links and requires are provisional.
+6. Asset browser distinguishes historical checklist entries, proposed, source present, in engine and visually approved. Retain separate Art and Game paths and show missing files honestly. Keep large assets external. Optional local read-only discovery of sibling indexes and PROGRESS.md. Show a reviewable diff with source, deduplicate by ID, never import on launch. No modifications to siblings or automated reading of private chat histories.
+7. Handoff centre lets Simon write a dated session closeout, select a next action and export concise or full UTF-8 Markdown for a fresh chat. Extend scripts/context.mjs to include closeouts, timestamps and new fields, flag stale snapshots. Add a complete versioned ZIP backup and safe preview before restore. Include records, source docs and referenced Studio images. Reject unsafe archive entries. No automatic uploads. Allow review of suggested changes from chat via JSON diff before applying.
+
+## Verify and hand off
+
+Use Vitest and Playwright or equivalent. Run validation, type checking, build and smoke tests. Verify a new idea survives server restart, edits retain links, board ordering persists, paused oak stays paused, duplicate IDs and cycles are rejected, conflicting edits cannot silently overwrite, all eight map anchors open, archive links work and export includes a new decision. Test restore into a temporary folder, compare record IDs and content, leave the live starter data clean. Verify no writes outside Studio. Document exact Windows launch and recovery steps briefly. Report test evidence, limitations and files changed. Do not push.

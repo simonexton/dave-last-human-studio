@@ -1,0 +1,17 @@
+{
+  "id": "tea",
+  "kind": "puzzle",
+  "title": "The first mug",
+  "body": "Fill a carrier from the spout, make tea at the van and hear the delayed radio request.",
+  "decision": "proposed",
+  "source": "archive/docs/STORY_BIBLE.md",
+  "links": [
+    "ch1",
+    "campsite",
+    "pump"
+  ],
+  "workflow": "unverified",
+  "requires": [
+    "pump"
+  ]
+}
