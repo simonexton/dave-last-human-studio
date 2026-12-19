@@ -1,3 +1,4 @@
+import { budgets, config, fields } from "../ui/tripo.mjs";
 import fs from "node:fs";
 import { safe, atomic } from "./library.mjs";
 export function validateGuide(text) {
@@ -34,7 +35,83 @@ export function settings(raw) {
       throw Error("Invalid artwork package path.");
     return p;
   });
-  return { guides, packages };
+  const result = { guides, packages };
+  if (raw.production !== undefined) {
+    const production = raw.production;
+    if (
+      !production ||
+      Array.isArray(production) ||
+      typeof production !== "object"
+    )
+      throw Error("Invalid model settings");
+    for (const [dir, entry] of Object.entries(production)) {
+      const pathOK = (p) =>
+        typeof p === "string" &&
+        /^Art\//.test(p) &&
+        p
+          .split("/")
+          .every(
+            (v) => v && !v.startsWith(".") && !/[:\\<>|?*\x00-\x1f]/.test(v),
+          );
+      fields(entry, ["preferred", "overrides"]);
+      if (
+        !pathOK(dir) ||
+        ("preferred" in entry &&
+          (!pathOK(entry.preferred) ||
+            !entry.preferred.startsWith(dir + "/") ||
+            !/\.glb$/i.test(entry.preferred)))
+      )
+        throw Error("Invalid preferred model path.");
+      if (entry.overrides !== undefined) config(entry.overrides, true);
+    }
+    result.production = production;
+  }
+  if (raw.project !== undefined) {
+    fields(raw.project, Object.keys(budgets));
+    for (const value of Object.values(raw.project)) {
+      fields(value, [
+        "schemaVersion",
+        "targetTriangles",
+        "textureResolution",
+        "redMultiplier",
+      ]);
+      config(value, true);
+    }
+    result.project = raw.project;
+  }
+  if (raw.management !== undefined) {
+    const m = raw.management;
+    fields(m, ["archived", "current", "created", "receipts"]);
+    for (const key of ["archived", "current", "created"]) {
+      if (
+        !Array.isArray(m[key]) ||
+        m[key].some(
+          (p) =>
+            typeof p !== "string" ||
+            !/^Art\//.test(p) ||
+            p
+              .split("/")
+              .some(
+                (part) =>
+                  !part ||
+                  part.startsWith(".") ||
+                  /[\\:*?<>|"\x00-\x1f]/.test(part) ||
+                  /[ .]$/.test(part),
+              ),
+        )
+      )
+        throw Error("Invalid artwork management location.");
+    }
+    if (
+      !Array.isArray(m.receipts) ||
+      m.receipts.some(
+        (x) => typeof x !== "string" || !/^[a-f0-9-]{36}:[a-f0-9]{64}$/.test(x),
+      )
+    )
+      throw Error("Invalid Artwork Bin receipts.");
+    result.management = m;
+  }
+  return result;
 }
 export function artwork(root) {
   const file = safe(root, "artwork.local");
@@ -47,7 +124,7 @@ export function saveArtwork(root, data) {
 }
 export function workflow(guide, full) {
   const summary =
-    "## Artwork workflow\n\nKeep Muddlecombe’s handcrafted miniature style consistent. Deliver a ZIP with Design artwork, separate Tripo references and asset-specific CODEX.md instructions. Where appropriate, supply individual front, back, left and right images with matching geometry, proportions and colours. Show depth in side views and include a three-quarter view when helpful. Preserve production masters in Source and keep optimised copies separate.\n\n";
+    '## Artwork workflow\n\nKeep Muddlecombe’s handcrafted miniature style consistent. Deliver a ZIP with Design artwork, separate Tripo references and asset-specific CODEX.md instructions. Where appropriate, supply individual front, back, left and right images with matching geometry, proportions and colours. Show depth in side views and include a three-quarter view when helpful. Preserve production masters in Source and keep optimised copies separate. For suitable 3D packages include an optional root TRIPO.json (schemaVersion 1) with asset-specific guidance, for example {"schemaVersion":1,"category":"furniture","generationMethod":"multi-view","exportFormat":"GLB","retopology":"if_above_target","targetTriangles":{"minimum":5000,"maximum":15000},"topology":"triangle","textureResolution":2048,"pbr":true}. Use only relevant fields. Keep the high-resolution original and review details before optimisation. Simon chooses the model for Codex separately.\n\n';
   if (!guide) return summary;
   if (!full)
     return (

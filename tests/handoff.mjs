@@ -224,9 +224,11 @@ try {
   await open();
 
   assert.equal(await field.inputValue(), custom);
+  await button("Open Backup & Recovery").click();
   const zip = page.waitForEvent("download");
-  await page.getByRole("link", { name: /Download Studio ZIP/ }).click();
+  await page.getByRole("link", { name: "Download backup" }).click();
   const backup = await (await zip).path();
+  await open();
   page.once("dialog", (d) => d.dismiss());
   await button("Restore default message").click();
   assert.equal(await field.inputValue(), custom);
@@ -234,8 +236,10 @@ try {
   await button("Restore default message").click();
   await find("Default message restored.");
   assert.equal(await field.inputValue(), expected);
+  await button("Open Backup & Recovery").click();
   await page.locator("input[type=file]").setInputFiles(backup);
   await find("Replace saved recovery message");
+  await page.getByRole("checkbox", { name: /newer Studio progress/ }).check();
   await button("Restore reviewed changes").click();
   await page.locator("dialog").waitFor({ state: "detached" });
   await open();

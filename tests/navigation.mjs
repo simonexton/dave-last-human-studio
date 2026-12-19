@@ -83,7 +83,7 @@ try {
   await click("Docs");
   await button("ARTWORK_GUIDE.md").waitFor();
   await button("Briefs").waitFor();
-  assert.equal(await button("Add 3D model").count(), 0);
+  assert.equal(await button("Upload 3D model").count(), 0);
   assert.equal(await button("Overview").count(), 0);
   await snap("docs");
   await click("ARTWORK_GUIDE.md");
@@ -96,15 +96,16 @@ try {
   await root();
   for (const name of rootFolders.filter((n) => n !== "Docs")) {
     await click(name);
-    assert.equal(await button("Add 3D model").count(), 0);
+    assert.equal(await button("Upload 3D model").count(), 0);
     await click("Home");
     await root();
   }
   await openWall();
+  await click("View Tripo references");
   for (const n of ["front", "back", "left", "right"])
     await button(n + ".png").waitFor();
   for (const n of [
-    "Upload another version",
+    "Upload new version",
     "Download 4 images for Tripo",
     "View reference artwork",
     "Copy instructions for Codex",
@@ -142,6 +143,7 @@ try {
   await openWall();
   await button("Design").waitFor();
   await click("Overview");
+  await click("View Tripo references");
   await button("front.png").waitFor();
   await page
     .locator(".artBar nav")
@@ -198,7 +200,7 @@ try {
     await click("Home");
   }
   await click("Notes");
-  assert.equal(await button("Add 3D model").count(), 0);
+  assert.equal(await button("Upload 3D model").count(), 0);
   await click("Home");
   await click("Empty");
   await page.getByText("This folder is empty.").waitFor();

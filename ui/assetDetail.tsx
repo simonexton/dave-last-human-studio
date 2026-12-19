@@ -1,3 +1,4 @@
+import { rememberModel } from "./modelThumb";
 import { useState, useRef, useEffect, ReactNode } from "react";
 import { Pencil, Columns2, Check, Download, Box } from "lucide-react";
 import { Row, Media, blank, related, request } from "./model";
@@ -646,6 +647,8 @@ export function AssetDetail({
 }
 
 export function Model({
+  viewAngle,
+  thumbKey,
   r,
   url,
   file,
@@ -653,12 +656,16 @@ export function Model({
 }: {
   r?: Row;
   url?: string;
+  viewAngle?: { current: [number, number, number] };
+  thumbKey?: string;
   file: Media;
   close: () => void;
 }) {
   const ref = useRef<HTMLCanvasElement>(null);
   const [msg, set] = useState("Loading model…"),
-    [pose, change] = useState([0, 0, 1]);
+    [pose, change] = useState<[number, number, number]>(
+      viewAngle?.current || [0, 0, 1],
+    );
   const draw = useRef<((yaw: number, pitch: number, z: number) => void) | null>(
     null,
   );
@@ -676,7 +683,11 @@ export function Model({
       .then((render) => {
         if (!controller.signal.aborted) {
           draw.current = render;
-          render(0, 0, 1);
+          if (thumbKey) {
+            render(-18, 9, 1);
+            rememberModel(thumbKey, canvas);
+          }
+          render(...pose);
           set("Static preview · drag to orbit or use the arrow keys.");
         }
       })
@@ -696,6 +707,7 @@ export function Model({
       Math.max(-89, Math.min(89, b)),
       Math.max(0.25, Math.min(6, c)),
     ];
+    if (viewAngle) viewAngle.current = next;
     change(next);
     draw.current?.(...next);
   }

@@ -15,7 +15,11 @@ export type Entry = {
   size: number;
   added: number;
   preview?: boolean;
+  archived?: boolean;
+  current?: boolean;
+  created?: boolean;
   package?: boolean;
+  preferred?: boolean;
   linkable: boolean;
 };
 export const leaf = (p: string) => p.split("/").pop()!;
@@ -100,17 +104,11 @@ export async function copyInstructions(
 ) {
   try {
     const { text } = await request(artUrl(path, "text").slice(5));
-    const folder = original
+    const heading = original
       ? ""
-      : (await request("art/path", { path: parent(path), folder: true })).path;
-    await navigator.clipboard.writeText(
-      original
-        ? text
-        : "The artwork package is located at\n\n" +
-            folder +
-            "\n\nReview the following production instructions and the associated reference artwork.\n\n" +
-            text,
-    );
+      : (await request("art/production", { dir: parent(path), copy: true }))
+          .heading;
+    await navigator.clipboard.writeText(heading + text);
     show(
       original
         ? "Original Markdown copied."
@@ -163,7 +161,7 @@ export function DocumentView({ v, close }: { v: Entry; close: () => void }) {
         ) : (
           body !== undefined && (
             <div className="prose">
-              {/\.txt$/i.test(v.path) ? (
+              {/\.(txt|json)$/i.test(v.path) ? (
                 <pre>{body}</pre>
               ) : (
                 <Markdown

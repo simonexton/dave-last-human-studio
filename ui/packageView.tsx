@@ -1,12 +1,6 @@
+import { Models, SettingsPanel, useProduction } from "./production";
 import { useState } from "react";
-import {
-  Box,
-  Download,
-  Copy,
-  Columns2,
-  ArrowUpRight,
-  Upload,
-} from "lucide-react";
+import { Download, Copy, Columns2, ArrowUpRight } from "lucide-react";
 import {
   Entry,
   folder,
@@ -22,7 +16,7 @@ import {
 import { Compare, friendly } from "./artwork";
 import { modelPath } from "./catalog.mjs";
 import { Mode } from "./importArt";
-import { request } from "./model";
+
 export function folderLabel(p: string) {
   const raw = leaf(p).replace(/^Daves_/i, "Dave's_");
   const match = raw.match(/^(.*?)(?:_(\d+(?:\.\d+)+))?(?:_V(\d+))?$/i);
@@ -51,11 +45,30 @@ export function packagesFor(items: Entry[]) {
   );
   for (const v of items) {
     if (folder(v)) continue;
+    if (leaf(v.path) === "TRIPO.json") mark(parent(v.path), "config");
+    if (
+      leaf(v.path) === "TRIPO.json" ||
+      leaf(v.path).toLowerCase() === "codex.md"
+    )
+      mark(parent(v.path), "brief");
     const image = picture(v) && !technical(v),
       model = modelPath.test(v.path);
     if (!image && !model) continue;
     const dir = parent(v.path);
     mark(dir, image ? "image" : "model");
+    if (
+      model &&
+      !/\/(history|archive|scratch)\//i.test(v.path) &&
+      !/^(blender|source|optimised|optimized|history)$/i.test(leaf(dir)) &&
+      (/\.blend$/i.test(v.path) || /_V\d+$/i.test(dir))
+    )
+      mark(dir, "production");
+    if (
+      model &&
+      /^(blender|source)$/i.test(leaf(dir)) &&
+      /_V\d+$/i.test(parent(dir))
+    )
+      mark(parent(dir), "production");
     for (
       let part = dir;
       part !== "Art" && part.includes("/");
@@ -68,7 +81,11 @@ export function packagesFor(items: Entry[]) {
         mark(parent(part), "model");
     }
   }
-  const packages = new Set<string>();
+  const packages = new Set(
+    items
+      .filter((v) => folder(v) && (v.preferred || v.created))
+      .map((v) => v.path),
+  );
   for (const [p, flags] of evidence) {
     const references =
       flags.has("image") ||
@@ -81,9 +98,12 @@ export function packagesFor(items: Entry[]) {
     )
       continue;
     if (
+      (flags.has("config") && references) ||
       flags.has("import") ||
+      flags.has("production") ||
       (flags.has("design") && flags.has("tripo")) ||
-      (references && flags.has("model")) ||
+      ((references || flags.has("brief")) && flags.has("model")) ||
+      (flags.has("brief") && flags.has("tripo")) ||
       (flags.has("references") && flags.has("tripo"))
     )
       packages.add(p);
@@ -108,6 +128,8 @@ export function PackageView({
   take,
   show,
   label,
+  version,
+  versionControl,
 }: {
   dir: string;
   entries: Entry[];
@@ -115,6 +137,8 @@ export function PackageView({
   take: (mode: Mode, file?: File) => void;
   show: (s: string) => void;
   label: string;
+  version: string;
+  versionControl?: React.ReactNode;
 }) {
   const [selecting, select] = useState(false),
     [selection, pick] = useState<string[]>([]),
@@ -144,11 +168,22 @@ export function PackageView({
       (a, b) =>
         Number(/concept/i.test(b.path)) - Number(/concept/i.test(a.path)),
     );
-  const models = entries.filter((v) => !folder(v) && modelPath.test(v.path));
+  const models = entries.filter(
+    (v) =>
+      !folder(v) &&
+      modelPath.test(v.path) &&
+      !["history", "archive", "scratch"].includes(part(v)),
+  );
   const doc = entries.find(
     (v) => !folder(v) && relative(v).toLowerCase() === "codex.md",
   );
+  const state = useProduction(dir, models, version, show);
+  const { data, info, error } = state;
+  const [expanded, expand] = useState<boolean>();
+  const included = info?.triangles != null;
   const upload = !!(
+    version ||
+    data?.preferred ||
     models.length ||
     tripo.length ||
     (doc && /\b(3d|models?|blender)\b/i.test(dir)) ||
@@ -223,7 +258,7 @@ export function PackageView({
   const n = tripo.length;
   const step = (number: number, title: string) => (
     <h2 className="stageTitle">
-      {!!n && <span>{number}</span>}
+      {!!n && !included && <span>{number}</span>}
       {title}
     </h2>
   );
@@ -239,73 +274,112 @@ export function PackageView({
             <Thumb v={refs[0]} />
           </button>
         )}
-        <h1>{label}</h1>
-        {folderLabel(dir).detail && <span>{folderLabel(dir).detail}</span>}
+        <h1>{data?.settings.assetName || label}</h1>
+        {versionControl ||
+          (folderLabel(dir).detail && <span>{folderLabel(dir).detail}</span>)}
       </div>
-      {!!n && (
-        <section className="flowStep stack">
-          {step(1, "Create your 3D model")}
-          <div className="filters referenceHead">
-            <h3>Tripo references</h3>
+      {error && <p role="alert">{error}</p>}
+      {data?.warning && (
+        <p role="alert" className="viewNote">
+          {data.warning}
+        </p>
+      )}
+      {data?.missing && (
+        <p role="alert" className="viewNote">
+          Your preferred model is unavailable. Choose a replacement for Codex.
+        </p>
+      )}
+      {included && (
+        <div className="included filters">
+          <strong>3D model already included</strong>
+          <span>Generation is optional.</span>
+          {!!n && (
             <button
               className="link"
-              onClick={() => {
-                select(!selecting);
-                pick([]);
-              }}
+              aria-expanded={!!expanded}
+              onClick={() => expand(!expanded)}
             >
-              {selecting ? "Cancel selection" : "Select images"}
+              {expanded ? "Hide Tripo references" : "View Tripo references"}
             </button>
-            {selected.length > 0 && (
-              <button className="link" onClick={() => zip(selected)}>
-                Download selected ZIP · {selected.length}
-              </button>
-            )}
-            {selected.length > 1 && (
-              <button className="link" onClick={() => split(selected)}>
-                Compare selected
-              </button>
-            )}
-          </div>
-          {(!!missing.length || !!duplicates.length) && (
-            <p className="viewNote">
-              {!!missing.length &&
-                "Views not identified — " + missing.join(", ") + ". "}
-              {!!duplicates.length &&
-                "Multiple views found — " +
-                  duplicates.join(", ") +
-                  ". Check the filenames before uploading."}
-            </p>
           )}
-          {gallery(tripo)}
-          <div className="filters downloadRow">
-            <button className="primary" onClick={originals}>
-              <Download />
-              Download {n} {n === 1 ? "image" : "images"} for Tripo
-            </button>
-            <a
-              className="outlineBtn"
-              target="_blank"
-              rel="noopener noreferrer"
-              href="https://www.tripo3d.ai/"
-            >
-              Open Tripo <ArrowUpRight />
-            </a>
-            <button className="link" onClick={() => zip(tripo)}>
-              Download ZIP
-            </button>
-          </div>
-          <p>Choose Multi-view in Tripo and upload the matching images.</p>
-          {requested && (
-            <p className="viewNote" role="status">
-              Downloads requested. Check your browser’s downloads. If any are
-              missing, use the download icon on each image or choose Download
-              ZIP.
-            </p>
-          )}
-        </section>
+        </div>
       )}
-      {!n && !!refs.length && (
+      {!!n &&
+        (!state.glbs.length ||
+          expanded ||
+          !!error ||
+          (!!info && !included)) && (
+          <section className="flowStep stack">
+            {!included && step(1, "Create your 3D model")}
+            <div className="filters referenceHead">
+              <h3>Tripo references</h3>
+              <button
+                className="link"
+                onClick={() => {
+                  select(!selecting);
+                  pick([]);
+                }}
+              >
+                {selecting ? "Cancel selection" : "Select images"}
+              </button>
+              {selected.length > 0 && (
+                <button className="link" onClick={() => zip(selected)}>
+                  Download selected ZIP · {selected.length}
+                </button>
+              )}
+              {selected.length > 1 && (
+                <button className="link" onClick={() => split(selected)}>
+                  Compare selected
+                </button>
+              )}
+            </div>
+            {(!!missing.length || !!duplicates.length) && (
+              <p className="viewNote">
+                {!!missing.length &&
+                  "Views not identified — " + missing.join(", ") + ". "}
+                {!!duplicates.length &&
+                  "Multiple views found — " +
+                    duplicates.join(", ") +
+                    ". Check the filenames before uploading."}
+              </p>
+            )}
+            {gallery(tripo)}
+            <div className="filters downloadRow">
+              <button className="primary" onClick={originals}>
+                <Download />
+                Download {n} {n === 1 ? "image" : "images"} for Tripo
+              </button>
+              <a
+                className="outlineBtn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.tripo3d.ai/"
+              >
+                Open Tripo <ArrowUpRight />
+              </a>
+              <button className="link" onClick={() => zip(tripo)}>
+                Download ZIP
+              </button>
+            </div>
+            <p>
+              {data && data.settings.generationMethod !== "multi-view"
+                ? "Recommended method · " + data.settings.generationMethod
+                : "Choose Multi-view in Tripo and upload the matching images."}
+            </p>
+            {data && <SettingsPanel data={data} save={state.save} dir={dir} />}
+            {requested && (
+              <p className="viewNote" role="status">
+                Downloads requested. Check your browser’s downloads. If any are
+                missing, use the download icon on each image or choose Download
+                ZIP.
+              </p>
+            )}
+          </section>
+        )}
+      {!n && data && version && (
+        <SettingsPanel data={data} save={state.save} dir={dir} />
+      )}
+      {!n && !included && !!refs.length && (
         <section className="stack">
           <h2>Reference artwork</h2>
           {gallery(refs)}
@@ -314,67 +388,35 @@ export function PackageView({
       <div className="productionSteps">
         {upload && (
           <section className="flowStep stack">
-            {step(2, "Upload your finished model")}
-            <div
-              className="modelDrop"
-              onDragOver={(e) => e.preventDefault()}
-              onDrop={(e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                const files = e.dataTransfer.files;
-                if (files.length !== 1) {
-                  show("Drop one model at a time.");
-                  return;
-                }
-                take("model", files[0]);
-              }}
-            >
-              <button className="outlineBtn" onClick={() => take("model")}>
-                <Upload />
-                {models.length ? "Upload another version" : "Add 3D model"}
-              </button>
-              <small>or drop a model here</small>
-            </div>
-            {models.map((v) => (
-              <div className="modelLine filters" key={v.path}>
-                <Box />
-                <b>{leaf(v.path)}</b>
-                <small>
-                  {v.size < 1024
-                    ? v.size + " bytes"
-                    : v.size < 1048576
-                      ? (v.size / 1024).toFixed(1) + " KB"
-                      : (v.size / 1048576).toFixed(1) + " MB"}
-                </small>
-                {/\.glb$/i.test(v.path) && v.size <= 64 * 1024 * 1024 && (
-                  <button className="outlineBtn" onClick={() => preview(v)}>
-                    Preview model
-                  </button>
-                )}
-                <a className="link" download href={artUrl(v.path, "download")}>
-                  Download original
-                </a>
-                <button
-                  className="link"
-                  onClick={() =>
-                    request("art/path", { path: v.path })
-                      .then((r) => navigator.clipboard.writeText(r.path))
-                      .then(() => show("Model path copied."))
-                      .catch((e) => show(String(e)))
-                  }
-                >
-                  Copy model path
-                </button>
-              </div>
-            ))}
+            {step(2, "Your 3D model")}
+            <Models
+              state={state}
+              models={models}
+              take={take}
+              preview={preview}
+              show={show}
+              reference={
+                refs.find((v) => /concept/i.test(leaf(v.path))) ||
+                tripo[0] ||
+                refs[0]
+              }
+            />
           </section>
         )}
         {doc && (
           <section className="flowStep stack">
-            {step(3, "Send to Codex")}
+            {step(3, "Prepare for Codex")}
+            <p>
+              {data?.preferred
+                ? "Preferred model · " +
+                  leaf(data.preferred) +
+                  (data.missing ? " (missing)" : "")
+                : "No preferred model selected. You can still copy the artwork instructions."}
+            </p>
             <div className="filters">
               <button
                 className="outlineBtn"
+                disabled={data?.missing}
                 onClick={() => copyInstructions(doc.path, show)}
               >
                 <Copy />
@@ -387,7 +429,9 @@ export function PackageView({
           </section>
         )}
       </div>
-      {((!!n && !!refs.length) || photos.length > 1 || !!shots.length) && (
+      {(((!!n || included) && !!refs.length) ||
+        photos.length > 1 ||
+        !!shots.length) && (
         <details className="flowStep">
           <summary>Artwork &amp; comparison</summary>
           <div className="stack">
@@ -420,7 +464,7 @@ export function PackageView({
                 )}
               </div>
             )}
-            {!!n && !!refs.length && gallery(refs)}
+            {(!!n || included) && !!refs.length && gallery(refs)}
             {!!shots.length && (
               <>
                 <h3>In-game screenshots</h3>

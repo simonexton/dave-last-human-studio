@@ -25,3 +25,13 @@ Keep each asset in its own package. Include the following items.
 ## Production masters
 
 Keep the original Tripo export and Blender masters in Source. Save optimised derivatives separately in Optimised and review captures in Screenshots. Preserve originals when making revisions. Uploading a model does not establish game integration or visual approval.
+
+## Optional Tripo recommendations
+
+For a suitable 3D asset, put an optional UTF-8 TRIPO.json at the root beside CODEX.md. Use schemaVersion 1, plain JSON and a maximum of 32 KiB. Include only known values. Keep the settings specific to the package. For example, a small item of furniture might use the following.
+
+```json
+{"schemaVersion":1,"category":"furniture","generationMethod":"multi-view","exportFormat":"GLB","retopology":"if_above_target","targetTriangles":{"minimum":5000,"maximum":15000},"topology":"triangle","textureResolution":2048,"pbr":true,"rigging":false,"animation":false,"suggestedFilename":"Chair_Tripo.glb","notes":["Check ground contact and preserve thin details."]}
+```
+
+Retain a separate high-resolution master. Check the exported geometry, appearance and textures before and after optimisation. An included GLB can be inspected directly. Simon explicitly chooses the preferred candidate for Codex, with visual approval as a separate decision.

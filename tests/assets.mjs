@@ -190,7 +190,7 @@ try {
     .getByLabel("Review notes")
     .fill("Temporary approval");
   await submit("Confirm approval");
-  await page.getByText("Temporary approval").waitFor();
+  await page.getByText("Temporary approval", { exact: true }).waitFor();
   await buttonApproved();
   await click("Needs changes");
   await submit("Record changes");

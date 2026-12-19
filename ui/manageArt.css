@@ -1,0 +1,182 @@
+.artBrowser .artMenu .paper {
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  max-height: min(44vh, 445px);
+  overflow: auto;
+  top: 36px;
+  bottom: auto;
+  width: min(233px, 78vw);
+}
+.artBrowser .artMenu.above .paper {
+  bottom: 36px;
+  top: auto;
+}
+.artBrowser .artMenu.leftEdge .paper {
+  left: -80px;
+  right: auto;
+}
+.artBrowser .artMenu .link,
+.artBrowser .cardMore summary {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 8px 10px;
+  font-size: 14px;
+  letter-spacing: normal;
+  border-radius: 7px;
+}
+.artBrowser .artMenu .link:hover {
+  background: #ecf3ec;
+}
+.artBrowser .cardMore {
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+}
+.artBrowser .cardMore summary {
+  color: var(--teal);
+  font-weight: 600;
+  background: transparent;
+}
+.artBrowser .artMenu svg {
+  width: 16px;
+  height: 16px;
+}
+.artBrowser .artCard:has(.artMenu[open]) {
+  z-index: 8;
+}
+.manage {
+  overflow-wrap: anywhere;
+}
+.manage h2 {
+  padding-right: 34px;
+}
+.manage fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+.manage fieldset.stack,
+.manage .stack {
+  gap: 13px;
+}
+.manage label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.manage label input:not([type="checkbox"]),
+.manage label select {
+  display: block;
+  margin-top: 6px;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+.artLocation {
+  display: grid;
+  gap: 5px;
+  background: #f1f2e9;
+  padding: 14px 17px;
+  border-radius: 12px;
+}
+.manage summary {
+  color: var(--teal);
+  font-weight: 600;
+  cursor: pointer;
+}
+.names {
+  max-height: 148px;
+  overflow: auto;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.managedRow {
+  display: grid;
+  grid-template-columns: minmax(98px, 25%) 1fr;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  background: var(--paper);
+}
+.managedRow .assetCover,
+.versionPair .assetCover {
+  border-radius: 10px;
+}
+.managedRow h3 {
+  font: 600 19px var(--serif);
+}
+.managedRow .filters {
+  margin-top: 10px;
+}
+.managedRow p,
+.managedRow small {
+  font-size: 14px;
+}
+.managedRow details {
+  margin-top: 8px;
+}
+.manage .erase,
+.manage [role="alert"] {
+  color: #973429;
+}
+.manage .primary.destructive {
+  background: #a73322;
+}
+.versionPair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.versionPair .assetCover img {
+  object-fit: contain;
+}
+.packageHero select.versionPicker {
+  max-width: 100%;
+  width: auto;
+  background: #f7ebce;
+  border-color: #decda5;
+  font-size: 14px;
+}
+@media (max-width: 630px) {
+  .managedRow {
+    grid-template-columns: 1fr;
+  }
+  .managedRow .assetCover {
+    height: 130px;
+  }
+  .manage .dirGrid {
+    max-height: 180px;
+  }
+  .versionPair {
+    gap: 8px;
+  }
+  .manage .filters select {
+    max-width: 100%;
+  }
+}
+.artBrowser .artCard:has(.artMenu) {
+  overflow: visible;
+}
+.artBrowser .artMenu .paper .link {
+  text-decoration: none;
+  min-height: 34px;
+  padding: 6px 9px;
+}
+.artBrowser .artMenu .paper .link:hover {
+  color: var(--teal);
+  background: #e6efe8;
+}
+
+.manage .dirGrid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+}
+.manage .dirGrid button {
+  white-space: normal;
+  min-width: 0;
+  height: auto;
+  overflow-wrap: anywhere;
+}
+.manage .dirGrid button span {
+  min-width: 0;
+}

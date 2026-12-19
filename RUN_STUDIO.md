@@ -21,18 +21,18 @@ Open http://127.0.0.1:4173. Run one server at a time. The Studio expects the num
 
 ## Art Folders and Asset Library
 
-Assets, Art Folders and Home always return to the top of Art. See [Simon’s guide](ASSET_LIBRARY_GUIDE.md) for the simplified Stage 1.6c artwork workflow and [Stage 1.6b](STAGE_1_6B.md) for folder navigation and package views. Use Import ZIP in the desired Art folder or extract artwork yourself and return to Studio. See [Stage 1.6](STAGE_1_6.md) for import and artwork guide recovery. Choose Asset Library for production records. See [Stage 1.5](STAGE_1_5.md) for discovery and preview limits.
+Assets, Art Folders and Home always return to the top of Art. See [Simon’s guide](ASSET_LIBRARY_GUIDE.md) for the [Stage 1.7](STAGE_1_7.md) model workflow and [Stage 1.6b](STAGE_1_6B.md) for folder navigation and package views. Use Import ZIP in the desired Art folder or extract artwork yourself and return to Studio. See [Stage 1.6](STAGE_1_6.md) for import and artwork guide recovery. Choose Asset Library for production records. See [Stage 1.5](STAGE_1_5.md) for discovery and preview limits.
 
 See [Simon’s guide](ASSET_LIBRARY_GUIDE.md) for artwork, models and reviews and [Stage 1.4](STAGE_1_4.md) for matching rules and data fields. This version uses Sharp and yauzl locally. Use the supplied Node 22 runtime or a recent Node 24 for Zstandard Blender support. Run `npm.cmd ci` after upgrading a separate installation. Restart the server after updating.
 
-The Studio ZIP excludes external originals. Keep dated, verified backups of Art and Game separately. Current Art Git tracking covers only its README. To reconnect, restore the real sibling folders named Art and Game with the same relative paths. Then use Check files. Never replace a newer original with an older copy during recovery.
+The Studio ZIP includes artwork preferences and bin receipts. It excludes external originals and the physical Artwork Bin. Include the hidden `.studio-art-bin` directory when backing up Art. See [Manage artwork and versions](ASSET_LIBRARY_GUIDE.md#manage-artwork-and-versions) for recovery steps. Keep dated, verified backups of Art and Game separately. Current Art Git tracking covers only its README. To reconnect, restore the real sibling folders named Art and Game with the same relative paths. Then use Check files. Never replace a newer original with an older copy during recovery.
 
 ## Working with records
 
 - Ctrl+K searches the library. Quick capture starts an idea. Choose Create another record type for other records. Use Related to for associations and Prerequisites for directed requirements. Link puzzles to their chapters and districts. The board's arrows and workflow menus work with a keyboard.
 - Today uses the latest dated closeout's next action, falling back to the first planned task. Write closeouts under Handoff. Approval and implementation remain independent. Flag contradictions for Simon in the editor.
 - Each record lives in records as UTF-8 JSON. Keep its ID and filename stable. External edits require a browser refresh. If another edit wins, copy your draft before reloading. Do not paste secrets, local absolute paths or private conversations. Chat suggestions accept a JSON array such as `[{"id":"recovery","source":"archive/SESSION.md"}]`. Check the diff before applying. Existing IDs merge by field, arrays replace, and new IDs require complete records.
-- Archive hides a record without breaking references. Use Archive → Archived records to restore it. Original sources remain read-only. Assets → Asset Library → Check files verifies indexed paths and checks reviewed model content. File availability never grants visual approval.
+- Archive hides a record without breaking references. Use Archive → Archived records to restore it. Archiving a record leaves the original files in place. Assets → Asset Library → Check files verifies indexed paths and checks reviewed model content. File availability never grants visual approval.
 - Both Markdown exports contain spoilers. The story toggle only hides the story catalogue. Studio refreshes exports after saves. After direct file edits run `node scripts/context.mjs`. Validation alone uses `node scripts/context.mjs --check`. Neither command needs npm packages.
 
 ## Working with ideas
@@ -62,7 +62,7 @@ Quick capture uses `Simon — Quick capture` as free-text source and records bot
 
 At the top of **Handoff**, choose **Refresh documents**. Choose **Download all three documents**, extract the ZIP and attach the three Markdown files to a new private ChatGPT conversation. You can also download each file individually. Choose **Copy message** and paste it alongside the attachments. If clipboard access is blocked, use the selected text and copy it manually. Studio never sends files to ChatGPT.
 
-The ZIP for ChatGPT contains only START_NEW_CHAT.md, FULL_CONTEXT.md and ARTWORK_GUIDE.md. It cannot restore Studio. Use the separate **Studio backup and recovery** section for database backups.
+The ZIP for ChatGPT contains only START_NEW_CHAT.md, FULL_CONTEXT.md and ARTWORK_GUIDE.md. It cannot restore Studio. Use **Library → Backup & Recovery** to save or restore the library.
 
 The artwork guide uses the saved Studio version or the project-wide standards in `artwork-standards.md`. Choose **Set up artwork guide** to review and personalise the standards. Confirming saves an independent version in Studio. The original Art packages remain untouched.
 
@@ -72,8 +72,8 @@ Edit message and Save changes store a personal prompt in the ignored file `recov
 
 ## Private backup and recovery
 
-1. Download a Studio ZIP in Handoff and keep a dated private copy. Version 2 includes the records, the complete archive with images and your saved recovery message setting, artwork guide versions and imported package locations in `studio.json`. A default setting uses the installed Studio default. Keep the application repository and external Game and Art assets separately. Exports are reproducible. GitHub only protects changes committed and pushed.
-2. To restore, take a fresh backup first. Select the unmodified Studio ZIP under Handoff, review record and message changes, then confirm the restore. Version 1 ZIPs leave your saved message unchanged. Only the matching historical archive is accepted. Studio never overwrites the originals. If historical files differ, use a separate matching Studio checkout. Both versions accept Studio-generated uncompressed ZIPs up to 64 MB of contents.
+1. Choose **Library → Backup & Recovery → Back up now**. The server checks daily at 12:30 local time by default. Save an independent ZIP on a separate drive too.
+2. Select **Restore backup** or **Preview restore** in history. Review the comparison before confirming. See [Backup & Recovery](BACKUP_AND_RECOVERY.md) for compatibility, automatic safety copies and recovery on another computer.
 3. Before each record write the server saves the previous record array under ignored backups. For selected recovery, copy the affected objects as a JSON array into Chat suggestions and review the diff. This merges fields and leaves other records alone. For exact recovery use the ZIP workflow. If damaged JSON prevents startup, stop Studio, preserve the damaged file separately, and recover its object from a trusted snapshot into records with the same ID and filename. Validate before restarting.
 
 ## Checks

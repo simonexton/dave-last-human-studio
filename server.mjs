@@ -12,7 +12,10 @@ const dashboard = createServer(app);
 app.use(gate(hosts));
 if (dev) {
   const backend = express();
-  backend.use("/api", api(root, hosts));
+  backend.use(
+    "/api",
+    api(root, hosts, { schedule: !process.argv.includes("--test-port") }),
+  );
   const server = backend.listen(0, host, async () => {
     const vite = await import("vite");
     const v = await vite.createServer({
@@ -34,7 +37,10 @@ if (dev) {
     launch();
   });
 } else {
-  app.use("/api", api(root, hosts));
+  app.use(
+    "/api",
+    api(root, hosts, { schedule: !process.argv.includes("--test-port") }),
+  );
   app.use(
     (req, res, next) => {
       res.set(

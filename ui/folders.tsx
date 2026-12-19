@@ -1,3 +1,6 @@
+import { Actions, Manager, VersionSwitch, Manage } from "./manageArt";
+import { families, inside } from "./families.mjs";
+import { Archive, Trash2, Info } from "lucide-react";
 import { ImportArt, Mode, counts as summaryCounts } from "./importArt";
 import { PackageView, packagesFor, folderLabel } from "./packageView";
 import {
@@ -99,13 +102,27 @@ const title = (v: Entry) =>
         .replace(/\.[^.]+$/, "")
         .replace(/_/g, " ");
 export function ArtFolders(
-  props: Props & { active: boolean; homeRef: React.Ref<() => void> },
+  props: Props & {
+    active: boolean;
+    homeRef: React.Ref<() => void>;
+    refreshRecords: () => Promise<void>;
+  },
 ) {
   const [, tick] = useState(0);
   useEffect(() => {
     const clock = setInterval(() => tick((n) => n + 1), 60000);
     return () => clearInterval(clock);
   }, []);
+  const [task, start] = useState<Manage>(),
+    [include, includeArchived] = useState(false),
+    [raw, unfold] = useState(false),
+    [pendingOperation, warn] = useState(false);
+  useEffect(() => {
+    if (props.active)
+      request("art/management")
+        .then((r) => warn(!!r.pending))
+        .catch(() => {});
+  }, [props.active, task]);
   const noticeUntil = useRef(0);
   const [operation, begin] = useState<{ mode: Mode; file?: File }>(),
     [plain, standard] = useState(false),
@@ -188,6 +205,8 @@ export function ArtFolders(
     }
     scroll.current = offset;
     setDir(p);
+    includeArchived(false);
+    unfold(false);
     standard(localStorage["packageView:" + p] === "files");
     reveal(false);
     show("");
@@ -223,7 +242,9 @@ export function ArtFolders(
             encodeURIComponent(dir) +
             "&version=" +
             index.current.version +
-            (force ? "&refresh=1" : ""),
+            (force || (!index.current.version && revision > 0)
+              ? "&refresh=1"
+              : ""),
         );
         if (stopped) return;
         report("");
@@ -231,6 +252,7 @@ export function ArtFolders(
           const next: Entry[] = data.items;
           const fresh = next.filter(
             (v) =>
+              !v.archived &&
               !index.current.known.has(v.path) &&
               v.added > Number(localStorage.lastArtDiscovery || 0) &&
               !technical(v),
@@ -319,9 +341,20 @@ export function ArtFolders(
       return () => clearTimeout(t);
     }
   }, [msg]);
+  const archived = useMemo(
+    () => items.filter((v) => v.archived).map((v) => v.path),
+    [items],
+  );
+  const normalItems = useMemo(
+    () =>
+      items.filter(
+        (v) => !archived.some((p) => inside(v.path, p) && !inside(dir, p)),
+      ),
+    [items, dir, archived],
+  );
   const { all, children, counts, covers } = useMemo(
-    () => group(items, tech),
-    [items, tech],
+    () => group(normalItems, tech),
+    [normalItems, tech],
   );
   const links = useMemo(() => {
     const map = new Map<string, Row[]>();
@@ -337,6 +370,9 @@ export function ArtFolders(
   const local = children.get(dir) || [],
     term = query.trim().toLowerCase();
   const packages = useMemo(() => packagesFor(items), [items]);
+  const groups = useMemo(() => families(items, packages), [items, packages]);
+  const family = groups.get(dir);
+  const currentItem = items.find((v) => v.path === dir);
   const labels = useMemo(() => {
     const matches = new Map<string, Set<string>>();
     for (const v of items) {
@@ -414,16 +450,37 @@ export function ArtFolders(
         (a, b) => b.added - a.added || Number(folder(b)) - Number(folder(a)),
       );
   }, [all, packages]);
-  const visible = recent
-    ? latest
+  const homeRecent = [
+    ...new Map(
+      latest.map((v) => {
+        const item = groups.get(v.path)?.current || v;
+        return [item.path, item] as const;
+      }),
+    ).values(),
+  ];
+  const listing = recent
+    ? homeRecent
     : (term
-        ? all.filter((v) =>
-            (leaf(v.path) + (folder(v) ? " " + display(v.path) : ""))
-              .toLowerCase()
-              .includes(term),
+        ? (include ? items.filter((v) => tech || !technical(v)) : all).filter(
+            (v) =>
+              (leaf(v.path) + (folder(v) ? " " + display(v.path) : ""))
+                .toLowerCase()
+                .includes(term),
           )
         : local.slice()
       ).sort(sort);
+  const grouped =
+    !term &&
+    !recent &&
+    !hasPackage &&
+    local.some((v) => groups.get(v.path)?.active.length > 1);
+  const visible =
+    grouped && !raw
+      ? listing.filter(
+          (v) =>
+            !groups.has(v.path) || groups.get(v.path).current?.path === v.path,
+        )
+      : listing;
   const dirs = visible.filter(folder),
     photos = visible.filter(picture),
     files = visible.filter((v) => !folder(v) && !picture(v));
@@ -458,6 +515,7 @@ export function ArtFolders(
   function card(v: Entry, compact = false) {
     const p = v.path,
       isDir = folder(v),
+      familyCount = groups.get(p)?.active.length || 0,
       assets = links.get(p.toLowerCase()) || [],
       count = counts.get(p) || 0,
       subs = children.get(p)?.filter(folder).length || 0;
@@ -476,8 +534,14 @@ export function ArtFolders(
               {isDir ? display(p) : title(v)}
             </b>
             {isDir && folderLabel(p).detail && (
-              <small>{folderLabel(p).detail}</small>
+              <small>
+                {folderLabel(p).detail}
+                {familyCount > 1 && (compact || (grouped && !raw))
+                  ? " · " + familyCount + " versions"
+                  : ""}
+              </small>
             )}
+            {archived.some((a) => inside(p, a)) && <small>Archived</small>}
             <small>
               {(compact || recent) && packages.has(p)
                 ? summaryCounts(
@@ -505,80 +569,105 @@ export function ArtFolders(
             </small>
           </span>
         </button>
-        {!compact && (
-          <>
-            {normal && picture(v) && (
-              <input
-                className="artCheck"
-                aria-label={"Select " + leaf(p)}
-                type="checkbox"
-                checked={selected.includes(p)}
-                onChange={(e) =>
-                  pick(
-                    e.target.checked
-                      ? [...selected, p]
-                      : selected.filter((x) => x !== p),
-                  )
-                }
-              />
-            )}
-            <details
-              className="artMenu"
-              onBlur={(e) => {
-                if (!e.currentTarget.contains(e.relatedTarget))
-                  e.currentTarget.open = false;
+        <>
+          {!compact && normal && picture(v) && (
+            <input
+              className="artCheck"
+              aria-label={"Select " + leaf(p)}
+              type="checkbox"
+              checked={selected.includes(p)}
+              onChange={(e) =>
+                pick(
+                  e.target.checked
+                    ? [...selected, p]
+                    : selected.filter((x) => x !== p),
+                )
+              }
+            />
+          )}
+          <details
+            className="artMenu"
+            onToggle={(e) => {
+              const el = e.currentTarget;
+              if (!el.open) return;
+              const bounds = el.getBoundingClientRect();
+              el.classList.toggle("above", bounds.top > innerHeight / 2);
+              el.classList.toggle("leftEdge", bounds.right < 260);
+            }}
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget))
+                e.currentTarget.open = false;
+            }}
+          >
+            <summary aria-label={"Options for " + leaf(p)}>•••</summary>
+            <div
+              className="paper stack"
+              onClick={(e) => {
+                if ((e.target as Element).closest("button,a"))
+                  (
+                    e.currentTarget.closest(".artMenu") as HTMLDetailsElement
+                  ).open = false;
               }}
             >
-              <summary aria-label={"Options for " + leaf(p)}>•••</summary>
-              <div
-                className="paper stack"
-                onClick={(e) =>
-                  (e.currentTarget.closest("details")!.open = false)
-                }
-              >
-                {!isDir && (
-                  <>
-                    <a className="link" download href={artUrl(p, "download")}>
-                      Download original
-                    </a>
-                    {assets.length
-                      ? assets.map((r) => (
-                          <button
-                            className="link"
-                            key={r.id}
-                            onClick={() => props.open(r)}
-                          >
-                            View asset
-                            {assets.length > 1 ? " · " + nameOf(r) : ""}
-                          </button>
-                        ))
-                      : v.linkable && (
-                          <button
-                            className="link"
-                            onClick={() =>
-                              link({
-                                files: [v],
-                                initial: leaf(p)
-                                  .replace(/\.[^.]+$/, "")
-                                  .replace(/_/g, " "),
-                              })
-                            }
-                          >
-                            Add to Asset Library
-                          </button>
-                        )}
-                    {!normal && (
-                      <button className="link" onClick={() => go(parent(p))}>
-                        Show in Art Folders
-                      </button>
-                    )}
-                  </>
-                )}
+              <Actions
+                item={v}
+                start={start}
+                pack={packages.has(p)}
+                group={groups.get(p)}
+                open={() => (isDir ? go(p) : preview(v))}
+              />
+              {!isDir && (
+                <>
+                  <a className="link" download href={artUrl(p, "download")}>
+                    Download original
+                  </a>
+                  {assets.length
+                    ? assets.map((r) => (
+                        <button
+                          className="link"
+                          key={r.id}
+                          onClick={() => props.open(r)}
+                        >
+                          View asset
+                          {assets.length > 1 ? " · " + nameOf(r) : ""}
+                        </button>
+                      ))
+                    : v.linkable && (
+                        <button
+                          className="link"
+                          onClick={() =>
+                            link({
+                              files: [v],
+                              initial: leaf(p)
+                                .replace(/\.[^.]+$/, "")
+                                .replace(/_/g, " "),
+                            })
+                          }
+                        >
+                          Add to Asset Library
+                        </button>
+                      )}
+                  {!normal && (
+                    <button className="link" onClick={() => go(parent(p))}>
+                      Show in Art Folders
+                    </button>
+                  )}
+                </>
+              )}
+              <details className="cardMore">
+                <summary>More options</summary>
                 <Locations path={p} dir={isDir} show={show} />
-              </div>
-            </details>
-          </>
-        )}
+                <button
+                  className="link"
+                  onClick={() => start({ action: "info", item: v })}
+                >
+                  <Info />
+                  Technical information
+                </button>
+              </details>
+            </div>
+          </details>
+        </>
       </article>
     );
   }
@@ -621,12 +710,79 @@ export function ArtFolders(
   }
   return (
     <div className={"stack artBrowser" + (hasPackage ? " packageBrowser" : "")}>
+      {pendingOperation && (
+        <button
+          className="outlineBtn"
+          onClick={() => start({ action: "recovery" })}
+        >
+          Review interrupted artwork change
+        </button>
+      )}
+      {task && (
+        <Manager
+          task={task}
+          dir={dir}
+          group={family}
+          items={items}
+          close={() => start(undefined)}
+          start={start}
+          view={(v) => {
+            start(undefined);
+            if (folder(v)) go(v.path);
+            else preview(v);
+          }}
+          done={async (r) => {
+            start(undefined);
+            noticeUntil.current = Date.now() + 5000;
+            const next =
+              r.action === "archive" || r.action === "bin"
+                ? r.fallback || parent(r.original)
+                : r.action === "delete"
+                  ? dir
+                  : r.to
+                    ? r.dir
+                      ? r.to
+                      : parent(r.to)
+                    : r.original;
+            const msg = {
+              archive: "Artwork archived.",
+              unarchive: "Artwork restored.",
+              current: "Current version saved.",
+              bin: "Moved to the Artwork Bin.",
+              restore: "Artwork restored.",
+              delete: "Permanently deleted.",
+              version: "New version created.",
+              duplicate: "Copy created.",
+              rename: "Renamed.",
+              move: "Artwork moved.",
+              info: "",
+            }[r.action];
+            go(
+              r.action === "current"
+                ? r.original
+                : !r.dir && r.action === "unarchive"
+                  ? parent(r.original)
+                  : next,
+            );
+            show(
+              msg +
+                (r.fallback
+                  ? " Family default · " + leaf(r.fallback) + "."
+                  : ""),
+            );
+            index.current.version = "";
+            reload((n) => n + 1);
+            if (["move", "rename"].includes(r.action))
+              await props.refreshRecords().catch((e) => report(String(e)));
+          }}
+        />
+      )}
       {operation && (
         <ImportArt
           mode={operation.mode}
           initial={operation.file}
           current={dir}
-          items={items}
+          items={normalItems}
           close={() => begin(undefined)}
           done={(path, msg) => {
             begin(undefined);
@@ -772,6 +928,25 @@ export function ArtFolders(
                 setOpen(false);
             }}
           >
+            {currentItem && normal && (
+              <Actions
+                item={currentItem}
+                pack={hasPackage}
+                group={family}
+                start={start}
+              />
+            )}
+            <button
+              className="link"
+              onClick={() => start({ action: "archives" })}
+            >
+              <Archive />
+              Archived artwork
+            </button>
+            <button className="link" onClick={() => start({ action: "trash" })}>
+              <Trash2 />
+              Artwork Bin
+            </button>
             {inPackage && (
               <>
                 <button className="primary" onClick={() => take("zip")}>
@@ -872,6 +1047,16 @@ export function ArtFolders(
           </div>
         </div>
       </div>
+      {term && (
+        <label>
+          <input
+            type="checkbox"
+            checked={include}
+            onChange={(e) => includeArchived(e.target.checked)}
+          />{" "}
+          Include archived artwork
+        </label>
+      )}
       {error && <p role="alert">{error}</p>}
       {msg && (
         <p role="status" className="artToast">
@@ -899,7 +1084,7 @@ export function ArtFolders(
               </div>
               {latest.length ? (
                 <div className={"artGrid " + (recent && list ? "rows" : "")}>
-                  {latest
+                  {homeRecent
                     .slice(0, recent ? limit : 4)
                     .map((v) => card(v, !recent))}
                 </div>
@@ -909,7 +1094,7 @@ export function ArtFolders(
                   models will appear here.
                 </p>
               )}
-              {recent && latest.length > limit && (
+              {recent && homeRecent.length > limit && (
                 <button className="link" onClick={() => more(limit + 80)}>
                   Show more
                 </button>
@@ -921,10 +1106,24 @@ export function ArtFolders(
               key={dir}
               dir={dir}
               entries={packageFiles}
+              version={
+                items.find((v) => v.path === dir + "/TRIPO.json")?.key || ""
+              }
               preview={preview}
               show={show}
               take={take}
               label={display(dir)}
+              versionControl={
+                family?.versions.length > 1 ? (
+                  <VersionSwitch
+                    dir={dir}
+                    group={family}
+                    go={(p) => go(p)}
+                    start={start}
+                    rows={props.rows}
+                  />
+                ) : undefined
+              }
             />
           )}
           {!recent && !inPackage && (
@@ -951,7 +1150,15 @@ export function ArtFolders(
                   Copy instructions for Codex
                 </button>
               )}
-              {section("Folders", dirs)}
+              {section(
+                "Folders",
+                dirs,
+                grouped && (
+                  <button className="link" onClick={() => unfold(!raw)}>
+                    {raw ? "Group versions" : "Files & folders"}
+                  </button>
+                ),
+              )}
               {selected.length > 0 && (
                 <div className="filters selectionBar">
                   <b>{selected.length} selected</b>
@@ -1021,10 +1228,11 @@ export function ArtFolders(
               </details>
             )}
           />
-        ) : view.kind === "Document" ? (
+        ) : view.kind === "Document" || leaf(view.path) === "TRIPO.json" ? (
           <DocumentView v={view} close={close} />
         ) : canPreview(view) ? (
           <Model
+            thumbKey={view.key}
             file={media(view)}
             url={artUrl(view.path, "download")}
             close={close}

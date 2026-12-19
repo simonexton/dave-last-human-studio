@@ -27,7 +27,7 @@ export const limits = {
   ratio: 200,
 };
 const key = (s) => s.normalize("NFC").toUpperCase();
-function component(name) {
+export function component(name) {
   check(
     typeof name === "string" &&
       !name.includes("/") &&
@@ -70,7 +70,7 @@ function inventory() {
     }
     if (dir) return;
     check(
-      accepted.test(name),
+      accepted.test(name) || /(^|\/)TRIPO\.json$/.test(name),
       "Unsupported file. Remove " + name + " and try again.",
     );
     check(
@@ -165,6 +165,10 @@ async function openZip(job) {
         ? first
         : "";
     if (wrapper) for (const f of files) f.name = f.name.slice(first.length + 1);
+    check(
+      files.every((f) => !f.name.endsWith(".json") || f.name === "TRIPO.json"),
+      "Place TRIPO.json at the package root.",
+    );
     return {
       zip,
       files,
@@ -449,7 +453,13 @@ export function importRoutes(app, root) {
             size <= limits.zip,
           "Select a ZIP up to 500 MiB.",
         );
-      } else add(name, size);
+      } else {
+        add(name, size);
+        check(
+          !name.endsWith(".json") || name === "TRIPO.json",
+          "Place TRIPO.json at the package root.",
+        );
+      }
       return { name, size };
     });
     const id = randomUUID(),

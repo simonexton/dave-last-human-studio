@@ -2,7 +2,9 @@
 
 Open this Studio folder by itself in VS Code. See [Run Studio](RUN_STUDIO.md) for local launch, idea capture, roadmap tasks, ChatGPT suggestions and recovery.
 
-Use [Simon’s Asset Library guide](ASSET_LIBRARY_GUIDE.md) for references, Tripo downloads, Godot screenshots and reviews. See [Stage 1.6](STAGE_1_6.md) for ZIP import, model uploads and artwork guides, [Stage 1.5](STAGE_1_5.md) for automatic Art discovery and [Stage 1.4](STAGE_1_4.md) for the reconciliation and backup boundaries.
+Use [Simon’s Asset Library guide](ASSET_LIBRARY_GUIDE.md) for references, Tripo downloads, Godot screenshots and reviews. See [Stage 1.7](STAGE_1_7.md) for guided model inspection and [Stage 1.6](STAGE_1_6.md) for ZIP import, model uploads and artwork guides, [Stage 1.5](STAGE_1_5.md) for automatic Art discovery and [Stage 1.4](STAGE_1_4.md) for the reconciliation and backup boundaries.
+
+Use [Backup & Recovery](BACKUP_AND_RECOVERY.md) to protect Studio data, verify recovery points and restore a library on another computer.
 
 ## Restore your bearings
 

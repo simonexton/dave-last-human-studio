@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "assetName": "Dave's Deckchair",
+  "category": "furniture",
+  "generationMethod": "multi-view",
+  "exportFormat": "GLB",
+  "retopology": "if_above_target",
+  "targetTriangles": { "minimum": 8000, "maximum": 12000 },
+  "topology": "triangle",
+  "textureResolution": 2048,
+  "pbr": true,
+  "rigging": false,
+  "animation": false,
+  "suggestedFilename": "Deckchair_Tripo.glb",
+  "notes": [
+    "Preserve the thin wooden folding frame.",
+    "Check that the canvas remains continuous.",
+    "Preserve the red and cream stripes.",
+    "Check all four ground contact points."
+  ]
+}

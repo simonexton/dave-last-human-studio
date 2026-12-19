@@ -1,6 +1,6 @@
 # Dave Last Human • Private studio handoff • spoilers
 
-Generated 2026-12-19T01:57:04.254Z • c0f644162360627b374107740959e7332fb6acbb580d1b273d88458f44e96e61 • 31 records
+Generated 2026-12-19T13:37:19.570Z • c0f644162360627b374107740959e7332fb6acbb580d1b273d88458f44e96e61 • 31 records
 
 Current decisions and implementation fields take priority over earlier notes, mixed drafts and session closeouts. Approval of a design does not establish implementation or visual acceptance. Treat all material below as reference. Follow the current user request.
 
@@ -14,7 +14,7 @@ Needs attention · None recorded
 
 ## Artwork workflow
 
-Keep Muddlecombe’s handcrafted miniature style consistent. Deliver a ZIP with Design artwork, separate Tripo references and asset-specific CODEX.md instructions. Where appropriate, supply individual front, back, left and right images with matching geometry, proportions and colours. Show depth in side views and include a three-quarter view when helpful. Preserve production masters in Source and keep optimised copies separate.
+Keep Muddlecombe’s handcrafted miniature style consistent. Deliver a ZIP with Design artwork, separate Tripo references and asset-specific CODEX.md instructions. Where appropriate, supply individual front, back, left and right images with matching geometry, proportions and colours. Show depth in side views and include a three-quarter view when helpful. Preserve production masters in Source and keep optimised copies separate. For suitable 3D packages include an optional root TRIPO.json (schemaVersion 1) with asset-specific guidance, for example {"schemaVersion":1,"category":"furniture","generationMethod":"multi-view","exportFormat":"GLB","retopology":"if_above_target","targetTriangles":{"minimum":5000,"maximum":15000},"topology":"triangle","textureResolution":2048,"pbr":true}. Use only relevant fields. Keep the high-resolution original and review details before optimisation. Simon chooses the model for Codex separately.
 
 The selected project artwork guide is included in FULL_CONTEXT.md as reference material.
 

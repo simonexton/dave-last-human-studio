@@ -80,8 +80,8 @@ try {
   await click("Boundaries");
   await snap("boundaries");
   await click("Wall_2.11.1_V2");
-  if (await page.locator(".packageView summary").isVisible())
-    await page.locator(".packageView summary").click();
+  if (await page.locator(".packageView > details > summary").isVisible())
+    await page.locator(".packageView > details > summary").click();
   await snap("wall");
   for (const n of files) {
     assert(
@@ -154,10 +154,10 @@ try {
   await page.locator(".artBar nav").getByText("Art", { exact: true }).click();
   await search("wall_2.11.1");
   await click("Wall_2.11.1_V2");
-  if (await page.locator(".packageView summary").isVisible())
-    await page.locator(".packageView summary").click();
+  if (await page.locator(".packageView > details > summary").isVisible())
+    await page.locator(".packageView > details > summary").click();
   await click("Overview");
-  await page.locator(".packageView summary").click();
+  await page.locator(".packageView > details > summary").click();
   await page.setViewportSize({ width: 390, height: 844 });
   await snap("mobile");
   await click(files[0]);
@@ -169,8 +169,8 @@ try {
   await button("Environment").waitFor();
   await search("wall_2.11.1");
   await click("Wall_2.11.1_V2");
-  if (await page.locator(".packageView summary").isVisible())
-    await page.locator(".packageView summary").click();
+  if (await page.locator(".packageView > details > summary").isVisible())
+    await page.locator(".packageView > details > summary").click();
   await button(files[0]).waitFor();
   await click("More");
   await click("Add to Asset Library");
@@ -256,6 +256,7 @@ try {
   await page.locator(".artGrid.rows").waitFor();
   await click("Grid");
   await page.getByLabel("Options for Front.png").click();
+  await page.locator(".artMenu[open] .cardMore summary").click();
   await click("Copy file path");
   await page.waitForFunction(() => window.clip?.endsWith("Front.png"));
   assert.equal(

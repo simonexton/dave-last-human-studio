@@ -1,3 +1,4 @@
+import { parseConfig } from "./ui/tripo.mjs";
 import zlib from "node:zlib";
 import fs from "node:fs";
 import path from "node:path";
@@ -7,6 +8,7 @@ export const MiB = 1024 * 1024;
 export const accepted =
   /\.(png|jpe?g|webp|glb|gltf|fbx|obj|blend|mtl|bin|md|markdown|txt|pdf)$/i;
 export function limit(p) {
+  if (/(^|\/)TRIPO\.json$/.test(p)) return 32768;
   if (imagePath.test(p)) return 24 * MiB;
   if (/\.(md|markdown|txt)$/i.test(p)) return 2 * MiB;
   if (/\.(gltf|mtl)$/i.test(p)) return 64 * MiB;
@@ -40,7 +42,7 @@ async function blendHeader(head) {
   }
   return header.toString("latin1");
 }
-export async function validateFile(file, name, size) {
+export async function validateFile(file, name, size, inspect) {
   const ext = path.extname(name).slice(1).toLowerCase();
   const bad =
     "Check the contents and format of " + path.posix.basename(name) + ".";
@@ -58,6 +60,16 @@ export async function validateFile(file, name, size) {
   const head = read(Math.min(size, 65536)),
     prefix = head.toString("latin1");
   check(!/^(MZ|PK\x03\x04|\x7fELF|#!|Rar!|7z\xbc\xaf)/.test(prefix));
+  if (name === "TRIPO.json") {
+    try {
+      parseConfig(head);
+    } catch (e) {
+      throw new InputError(
+        e instanceof SyntaxError ? "Invalid JSON in TRIPO.json." : e.message,
+      );
+    }
+    return [];
+  }
   if (imagePath.test(name)) {
     const img = sharp(file, { limitInputPixels: 48000000, failOn: "warning" });
     const m = await img.metadata();
@@ -114,6 +126,7 @@ export async function validateFile(file, name, size) {
           !doc.buffers[0].uri,
       );
     }
+    if (inspect) return inspect(doc, binLength, data.length + 28, read);
     for (const obj of [...(doc.buffers || []), ...(doc.images || [])])
       if (
         obj.uri &&

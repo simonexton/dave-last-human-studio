@@ -44,6 +44,7 @@ try {
   await click("Vehicles");
   await click(van);
   const download = "Download 4 images for Tripo";
+  await click("View Tripo references");
   await button(download).waitFor();
   await p.getByRole("heading", { name: "Dave's Campervan" }).waitFor();
   await p.getByText("Version 1", { exact: true }).waitFor();
@@ -135,7 +136,11 @@ try {
   await p.keyboard.press("Escape");
   test = await setup();
   const folder = path.join(test.art, van);
-  fs.cpSync(dir, folder, { recursive: true });
+  fs.mkdirSync(folder);
+  for (const name of ["Design", "Tripo", "CODEX.md"])
+    fs.cpSync(path.join(dir, name), path.join(folder, name), {
+      recursive: true,
+    });
   for (const n of [
     "front_copy.png",
     "concept.png",
@@ -167,7 +172,7 @@ try {
   await button("Upload").waitFor();
   await snap("model");
   await click("Upload");
-  await button("Upload another version").waitFor();
+  await button("Upload new version").waitFor();
   assert.deepEqual(
     fs.readFileSync(path.join(folder, "Source", "Campervan.glb")),
     triangle(),

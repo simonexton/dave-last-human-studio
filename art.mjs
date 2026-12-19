@@ -1,3 +1,4 @@
+import { productionRoutes } from "./production-routes.mjs";
 import { artwork } from "./scripts/art-settings.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -76,6 +77,7 @@ function indexer(root) {
   let seen;
   return (current, refresh) => {
     resolve(root, "Art", true);
+    if (refresh) seen = undefined;
     if (!seen && fs.existsSync(safe(root, index))) {
       try {
         seen = new Map(JSON.parse(fs.readFileSync(safe(root, index), "utf8")));
@@ -95,6 +97,9 @@ function indexer(root) {
       if (
         refresh ||
         current === p ||
+        (p.startsWith(current + "/") &&
+          current !== "Art" &&
+          listing?.entries.some((v) => /\.glb$/i.test(v.path))) ||
         !listing ||
         listing.stamp !== st.mtimeMs ||
         listing.retry
@@ -190,6 +195,7 @@ export function validateAssociation(root, before, rows) {
 }
 export function artRoutes(app, root) {
   const list = indexer(root);
+  productionRoutes(app, root, resolve);
   app.get("/art", (req, res) => {
     const dir = req.query.folder;
     if (
@@ -200,9 +206,22 @@ export function artRoutes(app, root) {
     )
       throw Error("Invalid folder");
     const items = list(dir, req.query.refresh === "1");
-    const packages = new Set(artwork(root).packages);
+    const state = artwork(root);
+    const packages = new Set(state.packages);
+    const m = state.management;
+    const archived = new Set(m?.archived),
+      current = new Set(m?.current),
+      created = new Set(m?.created);
+    for (const item of items) {
+      if (archived.has(item.path)) item.archived = true;
+      if (current.has(item.path)) item.current = true;
+      if (created.has(item.path)) item.created = true;
+    }
     for (const v of items)
-      if (v.kind === "Folder" && packages.has(v.path)) v.package = true;
+      if (v.kind === "Folder") {
+        if (packages.has(v.path)) v.package = true;
+        if (state.production?.[v.path]?.preferred) v.preferred = true;
+      }
     const version = hash(JSON.stringify(items));
     res.json(req.query.version === version ? { version } : { version, items });
   });
@@ -214,7 +233,7 @@ export function artRoutes(app, root) {
       return res.download(file, path.basename(file), { dotfiles: "allow" });
     if (
       mode === "text" &&
-      /\.(md|txt|markdown)$/i.test(p) &&
+      (/\.(md|txt|markdown)$/i.test(p) || p.endsWith("/TRIPO.json")) &&
       st.size <= 2 * 1024 * 1024
     )
       return res.json({ text: fs.readFileSync(file, "utf8") });

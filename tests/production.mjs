@@ -145,8 +145,8 @@ try {
         contents[name + "/Tripo/" + n + ".png"],
       ),
     );
-  if (!(await page.locator(".packageView details[open]").count()))
-    await page.locator(".packageView summary").click();
+  if (!(await page.locator(".packageView > details[open]").count()))
+    await page.locator(".packageView > details > summary").click();
   await click("Compare images");
   await page.locator(".comparison").waitFor();
   await page.keyboard.press("Escape");
@@ -155,7 +155,7 @@ try {
   await choose(zip);
   await page.getByText(/identical contents/).waitFor();
   await click("Open existing folder");
-  await click("Add 3D model");
+  await click("Upload 3D model");
   await choose({
     name: "Tripo export.glb",
     mimeType: "model/gltf-binary",
@@ -180,8 +180,8 @@ try {
     buffer: contents[name + "/Tripo/left.png"],
   });
   await click("Upload");
-  if (!(await page.locator(".packageView details[open]").count()))
-    await page.locator(".packageView summary").click();
+  if (!(await page.locator(".packageView > details[open]").count()))
+    await page.locator(".packageView > details > summary").click();
   await click("Compare with reference artwork");
   await page.locator(".comparison").waitFor();
   await page.keyboard.press("Escape");

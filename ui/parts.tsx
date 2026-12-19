@@ -18,8 +18,7 @@ import {
   ArrowDown,
   Save,
   Plus,
-  ArchiveRestore,
-  Download,
+  ShieldCheck,
 } from "lucide-react";
 import Markdown from "react-markdown";
 import gfm from "remark-gfm";
@@ -910,6 +909,7 @@ export function Tabs({
 }
 
 export function Handoff({
+  backups,
   data,
   refresh,
   create,
@@ -917,6 +917,7 @@ export function Handoff({
   children,
 }: {
   data: State;
+  backups: () => void;
   children: ReactNode;
   refresh: () => Promise<void>;
   create: (r: Row) => void;
@@ -926,41 +927,20 @@ export function Handoff({
   const [text, set] = useState(""),
     [preview, show] = useState<{
       after: Row[];
-      recoveryMessage?: string | null;
-      currentMessage?: string | null;
-      artworkChange?: { guides: string[]; packages: string[] };
       payload: object;
       action: string;
     }>();
-  async function review(file?: File) {
+  async function review() {
     try {
       fail("");
       show(undefined);
-      const action = file ? "restore" : "import";
-      const input = file
-        ? {
-            zip: await new Promise<string>((resolve, reject) => {
-              const f = new FileReader();
-              f.onload = () => resolve(String(f.result).split(",")[1]);
-              f.onerror = reject;
-              f.readAsDataURL(file);
-            }),
-          }
-        : { rows: JSON.parse(text) };
-      const payload = { ...input, version: data.version };
-      const { after, digest, recoveryMessage, currentMessage, artworkChange } =
-        await request(action, {
-          ...payload,
-          preview: true,
-        });
-      show({
-        after,
-        recoveryMessage,
-        currentMessage,
-        artworkChange,
-        payload: { ...payload, digest },
-        action,
+      const action = "import";
+      const payload = { rows: JSON.parse(text), version: data.version };
+      const { after, digest } = await request(action, {
+        ...payload,
+        preview: true,
       });
+      show({ after, payload: { ...payload, digest }, action });
     } catch (e) {
       report(String(e));
     }
@@ -1028,11 +1008,7 @@ export function Handoff({
           : [];
       })
     : [];
-  const messageChange =
-    preview?.recoveryMessage !== undefined &&
-    preview.recoveryMessage !== preview.currentMessage;
-  const changes =
-    diff.length + Number(messageChange) + Number(!!preview?.artworkChange);
+  const changes = diff.length;
   if (!data.defaultMessage?.trim() || !("lastExport" in data)) {
     return (
       <section className="stack">
@@ -1131,46 +1107,15 @@ export function Handoff({
         </button>
       </section>
       <section className="stack">
-        <h2>Studio backup and recovery</h2>
+        <h2>Protect your Studio library</h2>
         <p>
-          Create a backup of your Studio library so you can recover your design
-          records and Studio data if needed.
+          Use the three steps above to continue a conversation. To save or
+          restore your Studio records, open Backup &amp; Recovery.
         </p>
-        <ul className="list-disc pl-6 space-y-1">
-          <li>ChatGPT exports help you continue a conversation.</li>
-          <li>
-            The Studio ZIP stores all records, the historical archive including
-            images, your recovery message, package locations and saved artwork
-            guides. Keep the app separately. You can regenerate the Markdown
-            exports.
-          </li>
-          <li>
-            External Art originals, uploads and Game files are excluded. Back up
-            the full Art folder separately. Studio restores associations only.
-          </li>
-          <li>GitHub only protects files you have committed and pushed.</li>
-        </ul>
-        <a className="outlineBtn self-start" href="/api/backup">
-          <Download />
-          Download Studio ZIP · v2
-        </a>
-        <p className="handoff-note">
-          Back up first. Restore requires a matching archive. Backups without
-          artwork settings preserve the current guide. Older v1 ZIPs leave your
-          recovery message unchanged.
-        </p>
-        <label>
-          Preview a Studio ZIP against this library
-          <input
-            type="file"
-            accept=".zip"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) review(f);
-              e.target.value = "";
-            }}
-          />
-        </label>
+        <button className="outlineBtn self-start" onClick={backups}>
+          <ShieldCheck />
+          Open Backup &amp; Recovery
+        </button>
       </section>
       {preview && (
         <Modal close={() => show(undefined)}>
@@ -1181,47 +1126,9 @@ export function Handoff({
               {changes} {changes === 1 ? "change" : "changes"} ·{" "}
               {preview.after.length} records after applying
             </p>
-            {preview.action === "restore" &&
-              (messageChange ? (
-                <section>
-                  <b>Replace saved recovery message</b>
-                  <p>Current message</p>
-                  <pre>{preview.currentMessage ?? data.defaultMessage}</pre>
-                  <p>
-                    {preview.recoveryMessage === null
-                      ? "Restore Studio default"
-                      : "Message from backup"}
-                  </p>
-                  <pre>{preview.recoveryMessage ?? data.defaultMessage}</pre>
-                </section>
-              ) : (
-                <p>Saved recovery message unchanged.</p>
-              ))}
-            {preview.artworkChange && (
-              <section>
-                <b>Replace Studio artwork settings and guide history</b>
-                <p>
-                  {preview.artworkChange.packages.length} package locations ·{" "}
-                  {preview.artworkChange.guides.length} guide versions. External
-                  files remain untouched.
-                </p>
-                <pre>
-                  {preview.artworkChange.guides.at(-1) || "No guide selected"}
-                </pre>
-              </section>
-            )}
             {diff}
             <button disabled={!changes} className="primary" onClick={apply}>
-              {preview.action === "restore" ? (
-                <>
-                  <ArchiveRestore />
-                  {messageChange
-                    ? "Restore reviewed changes"
-                    : "Restore and replace records"}
-                </>
-              ) : (
-                "Apply reviewed changes"
-              )}
+              Apply reviewed changes
             </button>
           </div>
         </Modal>

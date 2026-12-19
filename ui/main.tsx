@@ -1,3 +1,5 @@
+import { BackupPage, useProtection, backupTitle } from "./backup";
+import { ShieldCheck } from "lucide-react";
 import { ArtFolders } from "./folders";
 import { Library } from "lucide-react";
 import { AssetLibrary } from "./assets";
@@ -78,7 +80,7 @@ import { category, status, searchable } from "./model";
 const groups = [
   ["Workspace", "Today", "Board", "Ideas", "Decisions"],
   ["Design", "Game bible", "Story & cast", "World", "Puzzles", "Assets"],
-  ["Library", "All records", "Archive", "Handoff"],
+  ["Library", "All records", "Archive", "Handoff", "Backup & Recovery"],
 ];
 const icons = [
   Sun,
@@ -93,6 +95,7 @@ const icons = [
   FolderOpen,
   Archive,
   NotebookPen,
+  ShieldCheck,
 ];
 const nav = groups.flatMap((g) => g.slice(1));
 const storyTabs = [
@@ -118,7 +121,9 @@ function App() {
     [menu, setMenu] = useState(false),
     [draft, edit] = useState<Row>(),
     [spoilers, toggle] = useState(true);
-  const [page, setPage] = useState("Today"),
+  const [page, setPage] = useState(
+      location.hash === "#backup" ? "Backup & Recovery" : "Today",
+    ),
     [trail, setTrail] = useState<string[]>([]),
     [doc, setDoc] = useState(""),
     [tab, setTab] = useState(""),
@@ -127,6 +132,13 @@ function App() {
     [district, D] = useState(""),
     [decision, C] = useState(""),
     [workflow, W] = useState("");
+  const protection = useProtection(data?.version, page);
+  useEffect(() => {
+    const back = () =>
+      go(location.hash === "#backup" ? "Backup & Recovery" : "Today");
+    window.addEventListener("hashchange", back);
+    return () => window.removeEventListener("hashchange", back);
+  }, []);
   const [saved, notify] = useState<Row>();
   const [catalog, check] = useState<Catalog>();
   const [managed, switchView] = useState(false);
@@ -210,6 +222,12 @@ function App() {
     notify(undefined);
     setTrail([]);
     libraryScroll.current = 0;
+    if ((p === "Backup & Recovery") !== (location.hash === "#backup"))
+      history.pushState(
+        null,
+        "",
+        p === "Backup & Recovery" ? "#backup" : location.pathname,
+      );
     setPage(p);
     setTab(t);
     search("");
@@ -527,6 +545,15 @@ function App() {
             Village Green
           </button>
         </div>
+        {protection.status && (
+          <button
+            className={"link backupHint " + protection.status.level}
+            onClick={() => go("Backup & Recovery")}
+          >
+            <ShieldCheck />
+            {backupTitle(protection.status)}
+          </button>
+        )}
         <div className="today">
           <div className="stack">
             <section className="focusCard">
@@ -785,9 +812,19 @@ function App() {
             )}
           </>
         );
+      case "Backup & Recovery":
+        return (
+          <BackupPage data={data!} refresh={refresh} protection={protection} />
+        );
       case "Handoff":
         return (
-          <Handoff data={data!} report={report} refresh={refresh} create={edit}>
+          <Handoff
+            backups={() => go("Backup & Recovery")}
+            data={data!}
+            report={report}
+            refresh={refresh}
+            create={edit}
+          >
             {cards(of("session"))}
           </Handoff>
         );
@@ -834,11 +871,23 @@ function App() {
                 return (
                   <button
                     key={n}
+                    className={
+                      n === "Backup & Recovery" ? "bkNavigation" : undefined
+                    }
                     onClick={() => go(n)}
                     aria-current={page === n ? "page" : undefined}
                   >
                     <Icon />
                     {n}
+                    {n === "Backup & Recovery" &&
+                      protection.status?.level === "red" && (
+                        <span
+                          aria-label="Backup attention required"
+                          className="backupWarn"
+                        >
+                          !
+                        </span>
+                      )}
                   </button>
                 );
               })}
@@ -1058,6 +1107,7 @@ function App() {
                   {...assetProps}
                   active={!current}
                   homeRef={artHome}
+                  refreshRecords={refresh}
                 />
               ) : (
                 <AssetLibrary

@@ -11,10 +11,10 @@ export function fixture() {
     fs.cpSync(path.join(studio, d), path.join(root, d), { recursive: true });
   return root;
 }
-export async function serve(root) {
+export async function serve(root, options) {
   const app = express(),
     hosts = [];
-  app.use("/api", api(root, hosts));
+  app.use("/api", api(root, hosts, options));
   app.use(express.static(path.join(studio, "dist")));
   const server = await new Promise((resolve) => {
     const s = app.listen(0, "127.0.0.1", () => resolve(s));

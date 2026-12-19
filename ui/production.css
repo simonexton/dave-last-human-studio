@@ -418,3 +418,144 @@
     width: 100%;
   }
 }
+
+.included,
+.recommendation,
+.recommendations {
+  border-radius: 12px;
+  background: #e9f2e9;
+  padding: 13px 18px;
+  font-size: 14px;
+}
+.included button {
+  margin-left: auto;
+}
+.recommendation.green,
+.included {
+  color: #195448;
+}
+.recommendation.red {
+  background: #fae2db;
+  color: #822f25;
+}
+.recommendation.amber {
+  background: #fcf0d4;
+  color: #744605;
+}
+.recommendation.grey {
+  background: #efeee9;
+  color: #49565a;
+}
+.recommendation p {
+  margin: 4px 0;
+}
+.recommendations {
+  background: #f5f3ea;
+}
+.recommendations h3 {
+  font-weight: 700;
+  margin-right: auto;
+}
+.productionFacts,
+.editFields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+  gap: 10px 18px;
+}
+.productionFacts dt {
+  font-size: 13px;
+  color: #566b66;
+}
+.productionFacts dd {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.productionFacts div:last-child {
+  grid-column: span 2;
+}
+.recommendations ol {
+  margin-top: 10px;
+}
+.editFields label,
+.productionSteps label {
+  font-size: 14px;
+  font-weight: 600;
+  display: grid;
+  gap: 5px;
+}
+.editFields label:last-child {
+  grid-column: 1/-1;
+}
+.productionSteps select,
+.editFields :is(select, input) {
+  width: 100%;
+  min-width: 0;
+}
+.modelSummary {
+  display: grid;
+  grid-template-columns: min(27%, 145px) 1fr auto;
+  align-items: center;
+  gap: 15px;
+}
+.modelSummary .miniModel {
+  text-align: center;
+}
+.modelSummary .assetCover {
+  height: 105px;
+  border-radius: 12px;
+}
+.modelSummary button.primary {
+  margin-top: 8px;
+}
+.modelMore {
+  position: relative;
+  align-self: start;
+}
+.modelMore summary {
+  list-style: none;
+  padding: 8px;
+}
+.modelMore .paper {
+  position: absolute;
+  z-index: 5;
+  right: 0;
+  top: 100%;
+  width: min(228px, 73vw);
+  box-shadow: 0 8px 20px #12393821;
+  padding: 15px;
+}
+.modelMore .link {
+  justify-content: flex-start;
+}
+.productionSteps .modelDrop {
+  padding: 9px;
+}
+.productionSteps:has(.modelSummary) {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: start;
+}
+@media (max-width: 1100px) {
+  .productionSteps:has(.modelSummary) {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .productionFacts,
+  .editFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    font-size: 14px;
+  }
+  .modelSummary {
+    gap: 8px;
+  }
+  .modelSummary .primary {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .modelSummary .assetCover {
+    height: 80px;
+  }
+  .included button {
+    margin: 0;
+  }
+}
