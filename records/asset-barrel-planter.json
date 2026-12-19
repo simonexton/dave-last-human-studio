@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/barrel_planter.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/barrel_planter_BarrelPlanter_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/barrel_planter_BarrelPlanter_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/barrel_planter_BarrelPlanter_metallic-BarrelPlanter_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
+    "Art/Environment/BarrelPlanter/Reference/BarrelPlanter_Back.png",
+    "Art/Environment/BarrelPlanter/Reference/BarrelPlanter_Front.png",
+    "Art/Environment/BarrelPlanter/Reference/BarrelPlanter_Left.png",
+    "Art/Environment/BarrelPlanter/Reference/BarrelPlanter_Right.png",
+    "Art/Environment/BarrelPlanter/Source/barrel_planter.fbx",
+    "Game/assets/models/environment/barrel_planter.glb",
+    "Game/scenes/world/landmarks/barrel_planter.tscn",
+    "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_basecolor.jpg",
+    "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_metallic.jpg",
+    "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_normal.jpg",
+    "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_rm.jpg",
+    "Art/Environment/BarrelPlanter/Material/e8da96ab-30f7-4665-b9d6-aa19b24f2058_roughness.jpg",
+    "Game/assets/models/environment/barrel_planter_BarrelPlanter_basecolor.png",
+    "Game/assets/models/environment/barrel_planter_BarrelPlanter_normal.png",
+    "Game/assets/models/environment/barrel_planter_BarrelPlanter_metallic-BarrelPlanter_roughness.png"
   ]
 }

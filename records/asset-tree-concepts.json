@@ -22,5 +22,14 @@
     "Environment/Trees/Modular_Oak/01_Trunk.png",
     "Environment/Trees/Modular_Oak/02_Foliage.png"
   ],
-  "inEngine": false
+  "inEngine": false,
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/Concepts/03_Trees_of_Somerset.png",
+    "Art/Environment/Trees/Concepts/01_Muddlecombe_Oak.png",
+    "Art/Environment/Trees/Concepts/02_Village_Green.png",
+    "Art/Environment/Trees/Modular_Oak/01_Trunk.png",
+    "Art/Environment/Trees/Modular_Oak/02_Foliage.png"
+  ],
+  "assetNotes": "Later production evidence in Art/Environment/Trees/INDEX.md now includes four Silver Birch models. The earlier concept summary predates them."
 }

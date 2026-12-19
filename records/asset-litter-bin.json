@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/litter_bin.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/litter_bin_LitterBin_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/litter_bin_LitterBin_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/litter_bin_LitterBin_metallic-LitterBin_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/LitterBin/Blender/LitterBin.blend",
+    "Art/Environment/LitterBin/Reference/LitterBin_Back.png",
+    "Art/Environment/LitterBin/Reference/LitterBin_Front.png",
+    "Art/Environment/LitterBin/Reference/LitterBin_Left.png",
+    "Art/Environment/LitterBin/Reference/LitterBin_Right.png",
+    "Art/Environment/LitterBin/Source/litter_bin.fbx",
+    "Game/assets/models/environment/litter_bin.glb",
+    "Game/scenes/world/landmarks/litter_bin.tscn",
+    "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_basecolor.jpg",
+    "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_metallic.jpg",
+    "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_normal.jpg",
+    "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_rm.jpg",
+    "Art/Environment/LitterBin/Material/1781cb06-0bef-4acb-9a64-f13c6d317f92_roughness.jpg",
+    "Game/assets/models/environment/litter_bin_LitterBin_basecolor.png",
+    "Game/assets/models/environment/litter_bin_LitterBin_normal.png",
+    "Game/assets/models/environment/litter_bin_LitterBin_metallic-LitterBin_roughness.png"
   ]
 }

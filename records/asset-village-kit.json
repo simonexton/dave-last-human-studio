@@ -20,5 +20,14 @@
     "scenes/world/village/crate.tscn",
     "scenes/world/village/stone_wall.tscn",
     "scenes/world/village/limestone_pavement.tscn"
+  ],
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/scenes/world/village/village.tscn",
+    "Game/scenes/world/village/tree.tscn",
+    "Game/scenes/world/village/cottage.tscn",
+    "Game/scenes/world/village/crate.tscn",
+    "Game/scenes/world/village/stone_wall.tscn",
+    "Game/scenes/world/village/limestone_pavement.tscn"
   ]
 }

@@ -13,5 +13,9 @@
   ],
   "gamePath": "docs/concepts/03_cottages.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Buildings",
+  "verifiedPaths": [
+    "Game/docs/concepts/03_cottages.png"
+  ]
 }

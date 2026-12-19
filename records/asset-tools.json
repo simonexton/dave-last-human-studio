@@ -13,5 +13,7 @@
     "sys-inventory"
   ],
   "workflow": "review",
-  "inEngine": true
+  "inEngine": true,
+  "assetCategory": "Tools & inventory",
+  "verifiedPaths": []
 }

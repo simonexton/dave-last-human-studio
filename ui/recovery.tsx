@@ -1,10 +1,12 @@
+import { GuidePanel } from "./artGuide";
 import { useEffect, useRef, useState } from "react";
 import {
   CircleCheck,
   Copy,
   Download,
   LoaderCircle,
-  LockKeyhole,
+  ExternalLink,
+  Archive,
   Pencil,
   RefreshCw,
   RotateCcw,
@@ -15,15 +17,43 @@ import { ExportStatus, State, request } from "./model";
 const documents = [
   [
     "START_NEW_CHAT.md",
-    "A concise introduction to the project, current development status and immediate priorities.",
+    "Where we are, what we're working on and what to do next.",
   ],
   [
     "FULL_CONTEXT.md",
-    "The comprehensive game design and development reference containing your recorded Studio knowledge.",
+    "Our complete game design, development history, characters, world, puzzles and decisions.",
+  ],
+  [
+    "ARTWORK_GUIDE.md",
+    "Our established visual style and artwork production workflow.",
   ],
 ];
-
-function Exports({ data }: { data: State }) {
+function Exports({
+  data,
+  refresh,
+}: {
+  data: State;
+  refresh: () => Promise<void>;
+}) {
+  const [downloading, wait] = useState(false),
+    [downloadError, report] = useState("");
+  async function bundle() {
+    wait(true);
+    report("");
+    try {
+      const response = await fetch("/api/chat-documents");
+      if (!response.ok) throw Error(await response.text());
+      const link = document.createElement("a");
+      link.download = "Dave-ChatGPT-documents.zip";
+      link.href = URL.createObjectURL(await response.blob());
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 20000);
+    } catch (e) {
+      report("Could not download the ZIP. " + String(e));
+    } finally {
+      wait(false);
+    }
+  }
   const [status, setStatus] = useState<ExportStatus>(data);
   const [pending, setPending] = useState(false);
   const [success, setSuccess] = useState("");
@@ -63,6 +93,7 @@ function Exports({ data }: { data: State }) {
     busy.current = true;
     ++requestId.current;
     setPending(true);
+    report("");
     setSuccess("");
     setError("");
     try {
@@ -73,7 +104,10 @@ function Exports({ data }: { data: State }) {
       setOffline(false);
       setSuccess(result.lastExport.generated);
     } catch (e) {
-      setError("Could not refresh exports. " + String(e));
+      setError(
+        "Could not update documents. Check that Studio is running and try Refresh documents again. " +
+          String(e),
+      );
       try {
         setStatus(await request("export-status"));
         setOffline(false);
@@ -90,12 +124,7 @@ function Exports({ data }: { data: State }) {
   return (
     <>
       <li>
-        <h3>Refresh your Studio exports</h3>
-        <p>
-          Generate the latest documents containing your recorded game design,
-          story, characters, decisions, development history and current
-          priorities.
-        </p>
+        <h3>Update your project documents</h3>
         <div className="handoff-actions">
           <button
             className="primary"
@@ -108,21 +137,21 @@ function Exports({ data }: { data: State }) {
             ) : (
               <RefreshCw />
             )}
-            {pending ? "Refreshing exports…" : "Refresh exports"}
+            {pending ? "Updating documents..." : "Refresh documents"}
           </button>
           <div aria-live="polite" className="export-summary">
             {offline ? (
               "Unable to check export status"
             ) : status.stale ? (
-              "Exports outdated"
+              "Documents need updating"
             ) : (
               <span className="handoff-good">
-                <CircleCheck /> Exports current
+                <CircleCheck /> Documents current
               </span>
             )}
             {last ? (
               <small>
-                Last successful export ·{" "}
+                Last updated ·{" "}
                 <time dateTime={last.generated}>
                   {new Date(last.generated).toLocaleString("en-GB", {
                     dateStyle: "medium",
@@ -146,7 +175,7 @@ function Exports({ data }: { data: State }) {
             {status.warning ||
               (last
                 ? "Your Studio has changed since the last export. Refresh your documents before starting a new chat."
-                : "Refresh exports to generate both documents.")}
+                : "Choose Refresh documents to prepare your download.")}
           </p>
         )}
         {success &&
@@ -154,24 +183,50 @@ function Exports({ data }: { data: State }) {
           !status.stale &&
           !offline && (
             <p role="status" className="handoff-good">
-              <CircleCheck /> Exports refreshed successfully. Your latest Studio
-              records are ready to share with ChatGPT.
+              <CircleCheck /> Documents successfully updated.
             </p>
           )}
-        <p className="handoff-note">
-          Refreshing rebuilds both documents from existing Studio data. It does
-          not import ChatGPT conversations or changes from Game or Art.
-        </p>
       </li>
       <li>
-        <h3>Download both documents</h3>
+        <h3>Download and upload your documents</h3>
+        <div className="handoff-actions">
+          <button
+            className="primary"
+            disabled={downloading || pending || status.stale || offline}
+            onClick={bundle}
+          >
+            <Archive />
+            {downloading ? "Preparing ZIP..." : "Download all three documents"}
+          </button>
+          <a
+            className="link"
+            href="https://chatgpt.com/"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Open ChatGPT <ExternalLink />
+          </a>
+        </div>
+        {downloadError && (
+          <p role="alert" className="handoff-error">
+            {downloadError}
+          </p>
+        )}
+        <p>
+          Open a new ChatGPT conversation. Attach all three Markdown files. If
+          you downloaded the ZIP, extract it first.
+        </p>
         <div className="handoff-downloads">
           {documents.map(([name, description]) => (
             <div key={name}>
               <a
                 className="outlineBtn"
                 download={name}
-                href={"/api/export/" + name}
+                href={
+                  name === "ARTWORK_GUIDE.md"
+                    ? "/api/export-guide"
+                    : "/api/export/" + name
+                }
               >
                 <Download />
                 {name}
@@ -180,9 +235,11 @@ function Exports({ data }: { data: State }) {
             </div>
           ))}
         </div>
-        <p className="handoff-note flex items-center gap-2">
-          <LockKeyhole /> Both documents contain private development information
-          and story spoilers. Attach both to your new ChatGPT conversation.
+        <GuidePanel status={data} refresh={refresh} />
+        <p className="handoff-note">
+          These documents contain private project details and story spoilers.
+          You choose when to attach them. Studio never uploads them
+          automatically.
         </p>
       </li>
     </>
@@ -199,7 +256,7 @@ function Message({
   const saved = data.recoveryMessage ?? data.defaultMessage;
   const [draft, setDraft] = useState<string>();
   const editedFrom = useRef(data.recoveryMessage);
-  const [open, setOpen] = useState(false);
+
   const [saving, setSaving] = useState(false);
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
@@ -213,9 +270,8 @@ function Message({
     clear();
     try {
       await navigator.clipboard.writeText(draft ?? saved);
-      setNotice("Message copied to clipboard.");
+      setNotice("Message copied. Paste this into your new ChatGPT chat.");
     } catch {
-      setOpen(true);
       setError(
         "Clipboard access failed. The message is selected. Use Ctrl+C or your device’s Copy command.",
       );
@@ -229,7 +285,7 @@ function Message({
     if (
       value === null &&
       !window.confirm(
-        "Replace your customised recovery message with the Studio default?",
+        "Replace your customised starting message with the Studio default?",
       )
     )
       return;
@@ -246,21 +302,20 @@ function Message({
       setNotice(
         value === null
           ? "Default message restored."
-          : "Recovery message saved.",
+          : "Starting message saved.",
       );
     } catch (e) {
-      setError("Could not save the recovery message. " + String(e));
+      setError("Could not save the starting message. " + String(e));
     } finally {
       setSaving(false);
     }
   }
   return (
     <li>
-      <h3>Copy and send your recovery message</h3>
+      <h3>Copy your starting message</h3>
       <p>
-        Paste this message into your new ChatGPT conversation alongside both
-        documents, then send it. ChatGPT will use your Studio records to
-        understand the project and help you continue development.
+        Paste this message into the chat with your three attachments, then send
+        it.
       </p>
       <div className="handoff-actions">
         <button className="primary" onClick={copy} disabled={saving}>
@@ -273,7 +328,7 @@ function Message({
               disabled={saving}
               onClick={() => {
                 clear();
-                setOpen(true);
+
                 editedFrom.current = data.recoveryMessage;
                 setDraft(saved);
                 requestAnimationFrame(() => field.current?.focus());
@@ -281,14 +336,6 @@ function Message({
             >
               <Pencil />
               Edit message
-            </button>
-            <button
-              className="link"
-              aria-expanded={open}
-              aria-controls="recovery-message"
-              onClick={() => setOpen(!open)}
-            >
-              {open ? "Hide message" : "Show message"}
             </button>
           </>
         )}
@@ -304,14 +351,14 @@ function Message({
           {error}
         </p>
       )}
-      <div hidden={!open} id="recovery-message">
+      <div id="recovery-message">
         <textarea
           ref={field}
-          aria-label="Recovery message"
+          aria-label="Starting message"
           readOnly={!editing || saving}
           value={draft ?? saved}
           maxLength={50000}
-          rows={13}
+          rows={12}
           onChange={(e) => {
             clear();
             setDraft(e.target.value);
@@ -357,25 +404,14 @@ function Message({
 export function Recovery(props: { data: State; refresh: () => Promise<void> }) {
   return (
     <section className="stack recovery">
-      <h2>Continue in a new ChatGPT conversation</h2>
+      <h2>Start a new ChatGPT conversation</h2>
       <p>
-        If your existing ChatGPT conversation becomes too long, is lost or you
-        simply want to start a fresh conversation, follow these steps to bring
-        ChatGPT up to date with Dave Last Human.
+        If your ChatGPT conversation becomes too long, is lost, or you simply
+        want a fresh start, follow these three steps to continue developing
+        Dave: Last Human.
       </p>
       <ol className="recovery-steps">
-        <Exports data={props.data} />
-        <li>
-          <h3>Start a new ChatGPT conversation</h3>
-          <p>
-            Open ChatGPT and start a new conversation, preferably within your
-            existing Dave Last Human project.
-          </p>
-          <p>
-            Attach both downloaded Markdown documents to the new conversation
-            before sending your message.
-          </p>
-        </li>
+        <Exports {...props} />
         <Message {...props} />
       </ol>
     </section>

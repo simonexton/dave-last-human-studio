@@ -26,5 +26,66 @@
     "scenes/characters/nigel/nigel_v2.tscn",
     "scenes/wildlife/nigel.tscn"
   ],
-  "currentSource": "Art/Characters/Nigel/INDEX.md"
+  "currentSource": "Art/Characters/Nigel/INDEX.md",
+  "media": [
+    {
+      "path": "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_BaseColor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_Normal_Bake.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_BaseColor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_Normal_Bake.jpg",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Characters & animals",
+  "verifiedPaths": [
+    "Art/Characters/Nigel/Blender/Nigel_V2_Approved.blend",
+    "Art/Characters/Nigel/History/2.5.7a_Godot/nigel_v2.glb",
+    "Art/Characters/Nigel/References/Nigel the Clay Mallard Character Study-2.png",
+    "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbx",
+    "Art/Characters/Nigel/Source/Nigel_V2.blend",
+    "Game/assets/models/characters/nigel/nigel_v2.glb",
+    "Game/scenes/characters/nigel/nigel_v2.tscn",
+    "Game/scenes/wildlife/nigel.tscn",
+    "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_metallic.jpg",
+    "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_roughness.jpg",
+    "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_BaseColor.jpg",
+    "Art/Characters/Nigel/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_Normal_Bake.jpg",
+    "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_metallic.jpg",
+    "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/64d6b465-fedd-447b-b682-f56c7a651131_roughness.jpg",
+    "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_BaseColor.jpg",
+    "Art/Characters/Nigel/Source/64d6b465-fedd-447b-b682-f56c7a651131/tripo_convert_d4018b53-65c8-4859-bca2-a6b75909a247.fbm/tripo_node_be5ada7c-445c-4084-9929-420b8474a274_Normal_Bake.jpg"
+  ]
 }

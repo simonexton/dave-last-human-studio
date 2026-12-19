@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 for (const dev of [true, false]) {
   const child = spawn(
     process.execPath,
-    ["server.mjs", ...(dev ? ["--dev"] : [])],
+    ["server.mjs", "--test-port", ...(dev ? ["--dev"] : [])],
     { windowsHide: true, stdio: ["ignore", "pipe", "inherit"] },
   );
   let browser;

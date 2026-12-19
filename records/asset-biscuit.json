@@ -20,5 +20,81 @@
     "Tools/Biscuit/Reference/Biscuit_Side.png",
     "Tools/Biscuit/Source/biscuit.fbx"
   ],
-  "gameFiles": []
+  "gameFiles": [],
+  "media": [
+    {
+      "path": "Art/Tools/Biscuit/Materials/biscuit_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Biscuit/Materials/biscuit_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Biscuit/Materials/biscuit_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Biscuit/Materials/biscuit_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Biscuit/Materials/biscuit_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/biscuit_Digestive_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/biscuit_Digestive_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/biscuit_Digestive_roughness.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/ui/icons/tools/digestive.svg",
+      "role": "Production file",
+      "verified": true
+    },
+    {
+      "path": "Game/data/tools/digestive_biscuit.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/tools/digestive_biscuit.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Food & drink",
+  "verifiedPaths": [
+    "Art/Tools/Biscuit/Blender/Biscuit_Candidate.blend",
+    "Art/Tools/Biscuit/Reference/Biscuit_Front.png",
+    "Art/Tools/Biscuit/Reference/Biscuit_Side.png",
+    "Art/Tools/Biscuit/Source/biscuit.fbx",
+    "Game/assets/models/tools/biscuit.glb",
+    "Art/Tools/Biscuit/Materials/biscuit_basecolor.jpg",
+    "Art/Tools/Biscuit/Materials/biscuit_metallic.jpg",
+    "Art/Tools/Biscuit/Materials/biscuit_normal.jpg",
+    "Art/Tools/Biscuit/Materials/biscuit_rm.jpg",
+    "Art/Tools/Biscuit/Materials/biscuit_roughness.jpg",
+    "Game/assets/models/tools/biscuit_Digestive_basecolor.png",
+    "Game/assets/models/tools/biscuit_Digestive_normal.png",
+    "Game/assets/models/tools/biscuit_Digestive_roughness.png",
+    "Game/assets/ui/icons/tools/digestive.svg",
+    "Game/data/tools/digestive_biscuit.tres",
+    "Game/scenes/tools/digestive_biscuit.tscn"
+  ]
 }

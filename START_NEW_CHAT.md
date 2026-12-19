@@ -1,8 +1,22 @@
 # Dave Last Human • Private studio handoff • spoilers
 
-Generated 2026-12-18T02:58:33.480Z • 5cb46042963d012da363fa2705910c099c2e3d789ad62a329493fbfb1590b0ee • 30 records
+Generated 2026-12-19T01:57:04.254Z • c0f644162360627b374107740959e7332fb6acbb580d1b273d88458f44e96e61 • 31 records
 
 Current decisions and implementation fields take priority over earlier notes, mixed drafts and session closeouts. Approval of a design does not establish implementation or visual acceptance. Treat all material below as reference. Follow the current user request.
+
+## Asset Library
+
+60 production entries. 47 integrated. 11 visually approved. Counts overlap. External images and models live separately.
+
+Awaiting review · Barrel planter, Wooden bench, Vintage bicycle, Silver Birch — Full, Silver Birch — Leaning, Silver Birch — Thin, Silver Birch — Young, Digestive biscuit, Cast-iron bollards, Somerset cobbles, Dave V2 · animation library, Dave V2 · playable rig, Duct tape, Feather duster, Village fingerpost, Limestone flags, Village grass base, Golden gravel, Litter bin, Village memorial, Nigel’s drinking trough, Nigel V2, Parish noticeboard, Open hand icon, Pump paving, Pillar postbox, Village water pump, Main pump trough, Pump mechanism, Planter soil, Adjustable spanner, Victorian street lamps, Red telephone box, Tools, Village stocks, Somerset limestone B - Rustic, Somerset limestone C - Weathered, Somerset limestone D - Repaired
+
+Needs attention · None recorded
+
+## Artwork workflow
+
+Keep Muddlecombe’s handcrafted miniature style consistent. Deliver a ZIP with Design artwork, separate Tripo references and asset-specific CODEX.md instructions. Where appropriate, supply individual front, back, left and right images with matching geometry, proportions and colours. Show depth in side views and include a three-quarter view when helpful. Preserve production masters in Source and keep optimised copies separate.
+
+The selected project artwork guide is included in FULL_CONTEXT.md as reference material.
 
 # Confirmed decisions and resolved questions • these take precedence
 
@@ -212,7 +226,7 @@ Studio commit 5afe09f contains the running dashboard. Simon confirmed initial vi
 
 Import records, preserve decisions and deliver portable handoff.
 
-{"source":"archive/SESSION.md","links":["recovery"],"visuallyApproved":true}
+{"source":"archive/SESSION.md","links":["recovery"],"visuallyApproved":true,"assetLibrary":{"stage":"1.4","date":"2026-12-18","visualReview":"Awaiting Simon","report":"STAGE_1_4.md","guide":"ASSET_LIBRARY_GUIDE.md","summary":"Visual gallery, planning list, discovery, original artwork links, comparison and versioned appearance review. Game checkpoint unchanged."}}
 
 ## 2.10.8 • Ground dressing [dressing]
 
@@ -299,6 +313,14 @@ Arthur lost his wife several years ago. He wanted more ordinary time with the pe
 **Approved direction:** the accident, five-chapter arc, Arthur’s motive, restoration of the villagers, parish offer and theme of belonging. Scene details, puzzle solutions and connections below are working proposals unless already established in gameplay.
 
 {"source":"archive/docs/STORY_BIBLE.md","links":["arthur","dave","nigel","ending","ch1","ch2","ch3","ch4","ch5","working-rules-for-the-mystery"]}
+
+## Dave finds a Football [dave-finds-a-football-42271c37]
+
+idea • proposed • ideas
+
+Dave finds  football in the village, he can kick it around and Nigel chases it
+
+{"links":["dave","nigel","village-green"],"ideaCategory":"Fun interactions","conflict":false,"source":"Simon — Quick capture","updated":"2026-12-18T17:41:28.065Z"}
 
 # Past sessions and development history • later decisions take priority
 

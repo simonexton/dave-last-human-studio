@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/fingerpost.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/fingerpost_Fingerpost_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/fingerpost_Fingerpost_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/fingerpost_Fingerpost_metallic-Fingerpost_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/Fingerpost/Blender/Fingerpost.blend",
+    "Art/Environment/Fingerpost/Reference/Fingerpost_Back.png",
+    "Art/Environment/Fingerpost/Reference/Fingerpost_Front.png",
+    "Art/Environment/Fingerpost/Reference/Fingerpost_Left.png",
+    "Art/Environment/Fingerpost/Reference/Fingerpost_Right.png",
+    "Art/Environment/Fingerpost/Source/finger_post.fbx",
+    "Game/assets/models/environment/fingerpost.glb",
+    "Game/scenes/world/landmarks/fingerpost.tscn",
+    "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_basecolor.jpg",
+    "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_metallic.jpg",
+    "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_normal.jpg",
+    "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_rm.jpg",
+    "Art/Environment/Fingerpost/Material/wooden_signpost_3d_model_roughness.jpg",
+    "Game/assets/models/environment/fingerpost_Fingerpost_basecolor.png",
+    "Game/assets/models/environment/fingerpost_Fingerpost_normal.png",
+    "Game/assets/models/environment/fingerpost_Fingerpost_metallic-Fingerpost_roughness.png"
   ]
 }

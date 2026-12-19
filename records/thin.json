@@ -21,5 +21,53 @@
     "Environment/Trees/English_Oak_Thin/04_Left.png",
     "Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend"
   ],
-  "currentSource": "Art/Environment/Trees/INDEX.md"
+  "currentSource": "Art/Environment/Trees/INDEX.md",
+  "variantGroup": "English Oak",
+  "appearanceReviews": [
+    {
+      "result": "Approved",
+      "version": "2.10.6b",
+      "notes": "Existing F5 acceptance for this stage recorded in Art/Environment/Trees/INDEX.md and Game/PROGRESS.md. Shallow-root foot clipping deferred to polish. The earlier paused note is retained for context.",
+      "digest": "8ce6b2046b4806591868ee227d8d395afe49b3351fafd3d95d441fe772a5607e"
+    }
+  ],
+  "media": [
+    {
+      "path": "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/village/english_oak_thin.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/English_Oak_Thin/english_oak_thin.glb",
+    "Art/Environment/Trees/English_Oak_Thin/01_Front.png",
+    "Art/Environment/Trees/English_Oak_Thin/02_Right.png",
+    "Art/Environment/Trees/English_Oak_Thin/03_Rear.png",
+    "Art/Environment/Trees/English_Oak_Thin/04_Left.png",
+    "Art/Environment/Trees/English_Oak_Thin/Blender/english_oak_thin.blend",
+    "Game/assets/models/environment/english_oak_thin.glb",
+    "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_basecolor.jpg",
+    "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_normal.png",
+    "Game/assets/models/environment/english_oak_thin_ancient_bonsai_tree_3d_model_rm.jpg",
+    "Game/scenes/world/village/english_oak_thin.tscn"
+  ],
+  "modelChanged": false,
+  "missingFiles": [],
+  "updated": "2026-12-18T19:50:57.038Z"
 }

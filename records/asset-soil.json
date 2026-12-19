@@ -11,5 +11,10 @@
   ],
   "artPath": "Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
   "gamePath": "assets/models/environment/barrel_soil.glb",
-  "inEngine": true
+  "inEngine": true,
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/BarrelPlanter/Blender/BarrelPlanter.blend",
+    "Game/assets/models/environment/barrel_soil.glb"
+  ]
 }

@@ -214,7 +214,10 @@ it("previews prompt-only changes, blocks stale approvals and preserves the promp
   const custom = "Simon’s personal handoff\n\nSecond paragraph.";
   const edit = (previous, message) =>
     post("message", { version, previous, message });
-  expect(defaultMessage).toContain("Wait for me to confirm");
+  expect(defaultMessage).toContain("Read all three attached Studio documents");
+  expect(defaultMessage).toContain(
+    "outstanding approvals and recommended next step.",
+  );
   expect(defaultMessage).not.toContain("BEGIN RECOVERY MESSAGE");
   expect((await edit(null, " ")).ok).toBe(false);
   expect((await edit(null, custom)).ok).toBe(true);
@@ -252,4 +255,66 @@ it("previews prompt-only changes, blocks stale approvals and preserves the promp
   ).toBe(true);
   expect((await state()).recoveryMessage).toBe(custom);
   expect((await state()).version).toBe(version);
+}, 30000);
+
+it("merges idea suggestions, exports relationships and restores the reviewed ZIP without losing metadata", async () => {
+  const before = await state();
+  const idea = {
+    id: "temporary-import",
+    title: "Imported idea",
+    kind: "idea",
+    body: "",
+    decision: "proposed",
+    workflow: "ideas",
+    ideaCategory: "Gameplay",
+    ideaStage: "exploring",
+    source: "ChatGPT suggestion",
+    links: ["dave", "village-green"],
+    requires: ["nigel"],
+    category: "system",
+    custom: { revision: 3 },
+  };
+  async function apply(action, payload) {
+    const version = (await state()).version;
+    const preview = await post(action, { ...payload, version, preview: true });
+    expect(preview.ok).toBe(true);
+    const { digest } = await preview.json();
+    expect((await post(action, { ...payload, digest, version })).ok).toBe(true);
+  }
+  await apply("import", { rows: [idea] });
+  const zip = Buffer.from(await (await get("backup")).arrayBuffer()).toString(
+    "base64",
+  );
+  await apply("import", {
+    rows: [
+      { id: idea.id, ideaCategory: "Fun interactions", ideaStage: "parked" },
+    ],
+  });
+  expect((await state()).records.find((r) => r.id === idea.id)).toEqual({
+    ...idea,
+    ideaCategory: "Fun interactions",
+    ideaStage: "parked",
+  });
+  for (const file of ["START_NEW_CHAT.md", "FULL_CONTEXT.md"]) {
+    const handoff = await (await get("export/" + file)).text();
+    expect(handoff).toContain(
+      '"ideaCategory":"Fun interactions","ideaStage":"parked"',
+    );
+    expect(handoff).toContain(
+      '"links":["dave","village-green"],"requires":["nigel"]',
+    );
+  }
+  await apply("restore", { zip });
+  const after = await state();
+  expect(after.records.find((r) => r.id === idea.id)).toEqual(idea);
+  expect(after.records.filter((r) => r.id !== idea.id)).toEqual(before.records);
+  expect(
+    (
+      await post("import", {
+        version: after.version,
+        preview: true,
+        rows: [{ id: idea.id, ideaStage: "approved" }],
+      })
+    ).ok,
+  ).toBe(false);
 }, 30000);

@@ -15,5 +15,9 @@
   ],
   "gamePath": "docs/concepts/04_high_street.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Buildings",
+  "verifiedPaths": [
+    "Game/docs/concepts/04_high_street.png"
+  ]
 }

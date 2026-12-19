@@ -27,5 +27,79 @@
   "gameFiles": [
     "scenes/world/landmarks/village_pump.tscn"
   ],
-  "currentSource": "Art/Environment/WaterPump/INDEX.md"
+  "currentSource": "Art/Environment/WaterPump/INDEX.md",
+  "media": [
+    {
+      "path": "Art/Environment/WaterPump/Materials/water_pump_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/WaterPump/Materials/water_pump_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/WaterPump/Materials/water_pump_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/WaterPump/Materials/water_pump_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/WaterPump/Materials/water_pump_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_water_pump_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_water_pump_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_water_pump_metallic-water_pump_roughness.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/data/repairs/village_pump.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/landmarks/pump_water.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Interactive objects",
+  "verifiedPaths": [
+    "Art/Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
+    "Art/Environment/WaterPump/Blender/WaterPump_2.7.5a.blend",
+    "Art/Environment/WaterPump/References/Green and gold pump side view-4.png",
+    "Art/Environment/WaterPump/References/Mirrored green prop with brass spout-8.png",
+    "Art/Environment/WaterPump/References/Plain-back view of green pump body-6.png",
+    "Art/Environment/WaterPump/References/Victorian teal water pump body-1.png",
+    "Art/Environment/WaterPump/Source/pump.fbx",
+    "Game/assets/models/environment/water_pump.glb",
+    "Game/scenes/world/landmarks/village_pump.tscn",
+    "Art/Environment/WaterPump/Materials/water_pump_basecolor.jpg",
+    "Art/Environment/WaterPump/Materials/water_pump_metallic.jpg",
+    "Art/Environment/WaterPump/Materials/water_pump_normal.jpg",
+    "Art/Environment/WaterPump/Materials/water_pump_rm.jpg",
+    "Art/Environment/WaterPump/Materials/water_pump_roughness.jpg",
+    "Game/assets/models/environment/water_pump_water_pump_basecolor.jpg",
+    "Game/assets/models/environment/water_pump_water_pump_normal.jpg",
+    "Game/assets/models/environment/water_pump_water_pump_metallic-water_pump_roughness.png",
+    "Game/data/repairs/village_pump.tres",
+    "Game/scenes/world/landmarks/pump_water.tscn"
+  ]
 }

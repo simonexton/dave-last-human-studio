@@ -1,7 +1,14 @@
+import { ArtFolders } from "./folders";
+import { Library } from "lucide-react";
+import { AssetLibrary } from "./assets";
+import { AssetDetail } from "./assetDetail";
+import { Catalog, encode } from "./assetTools";
+import { progress, categoryOf, nameOf } from "./catalog.mjs";
 import { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
   PanelLeft,
+  Lightbulb,
   ChevronRight,
   ArrowRight,
   Search,
@@ -39,6 +46,8 @@ import {
 import "@fontsource-variable/dm-sans";
 import "@fontsource-variable/lora";
 import "./style.css";
+import "./assets.css";
+import "./folders.css";
 import {
   State,
   Row,
@@ -56,7 +65,6 @@ import {
 import {
   Badge,
   Reader,
-  Modal,
   Select,
   Editor,
   Board,
@@ -65,14 +73,17 @@ import {
   World,
 } from "./parts";
 
+import { Ideas, IdeaDetail, Recent, Attention } from "./ideas";
+import { category, status, searchable } from "./model";
 const groups = [
-  ["Workspace", "Today", "Board", "Decisions"],
+  ["Workspace", "Today", "Board", "Ideas", "Decisions"],
   ["Design", "Game bible", "Story & cast", "World", "Puzzles", "Assets"],
   ["Library", "All records", "Archive", "Handoff"],
 ];
 const icons = [
   Sun,
   Columns3,
+  Lightbulb,
   ScrollText,
   BookOpen,
   Drama,
@@ -116,11 +127,24 @@ function App() {
     [district, D] = useState(""),
     [decision, C] = useState(""),
     [workflow, W] = useState("");
-  const [checks, check] = useState<Record<string, string[]>>({});
+  const [saved, notify] = useState<Row>();
+  const [catalog, check] = useState<Catalog>();
+  const [managed, switchView] = useState(false);
+  const artHome = useRef<(() => void) | null>(null);
+  function changeView(library: boolean) {
+    if (!library) {
+      libraryScroll.current = 0;
+      showScan(false);
+      artHome.current?.();
+      window.scrollTo(0, 0);
+    }
+    switchView(library);
+  }
+  const [scan, showScan] = useState(false);
+  const libraryScroll = useRef(0);
   const input = useRef<HTMLInputElement>(null);
   async function refresh() {
     setData(await request("state"));
-    check({});
   }
   useEffect(() => {
     refresh().catch((e) => report(String(e)));
@@ -136,7 +160,10 @@ function App() {
   }, []);
   const current = trail.at(-1);
   useEffect(() => {
-    window.scrollTo(0, 0);
+    window.scrollTo(
+      0,
+      page === "Assets" && !current ? libraryScroll.current : 0,
+    );
     setDoc("");
     if (current?.startsWith("archive/")) {
       const ctrl = new AbortController();
@@ -150,6 +177,22 @@ function App() {
       return () => ctrl.abort();
     }
   }, [current, page]);
+  const needAssets =
+    (page === "Assets" && managed) ||
+    data?.records.find((r) => r.id === current)?.kind === "asset" ||
+    draft?.kind === "asset";
+  useEffect(() => {
+    if (!needAssets) return;
+    let ignore = false;
+    request("catalog")
+      .then((v) => {
+        if (!ignore) check(v);
+      })
+      .catch((e) => report(String(e)));
+    return () => {
+      ignore = true;
+    };
+  }, [needAssets, data?.version]);
   if (!data) return <p className="p-10">{error || "Opening Studio…"}</p>;
   const { records, sources, version } = data;
   const by = (id: string) => records.find((r) => r.id === id);
@@ -157,11 +200,16 @@ function App() {
   const of = (kind: string) => live.filter((r) => r.kind === kind);
   const record = current && by(current);
   const open = (v: Row | string) => {
+    notify(undefined);
+    if (page === "Assets" && !current) libraryScroll.current = window.scrollY;
     setTrail((t) => [...t, typeof v === "string" ? v : v.id]);
     setMenu(false);
   };
   function go(p: string, t = "") {
+    if (p === "Assets") changeView(t === "library");
+    notify(undefined);
     setTrail([]);
+    libraryScroll.current = 0;
     setPage(p);
     setTab(t);
     search("");
@@ -171,17 +219,28 @@ function App() {
     W("");
     setMenu(false);
   }
-  async function save(rows: Row[], create = false) {
+  async function commit(rows: Row[], options: object = {}, action = "save") {
+    await request(action, { rows, version, ...options });
+    await refresh();
+    report("");
+  }
+  async function save(rows: Row[], create = false, files: File[] = []) {
     try {
-      await request(create ? "create" : "save", { rows, version });
-      await refresh();
+      await commit(
+        rows,
+        files.length ? { uploads: await encode(files) } : {},
+        create ? "create" : "save",
+      );
       edit(undefined);
       report("");
-      if (create) open(rows[0]);
+      if (create && rows[0].kind === "idea") notify(rows[0]);
+      else if (create) open(rows[0]);
     } catch (e) {
       report(String(e));
     }
   }
+  const actions = { rows: records, edit, open, save };
+  const assetProps = { ...actions, commit, catalog, check };
   const question = live
     .filter((r) => r.conflict || r.decision === "open")
     .sort((a, b) => Number(!!b.conflict) - Number(!!a.conflict));
@@ -201,7 +260,13 @@ function App() {
       (!district || r.id === district || related(r, by(district)!)) &&
       (!decision || decision === r.decision) &&
       (!workflow || workflow === r.workflow) &&
-      JSON.stringify(r).toLowerCase().includes(query.trim().toLowerCase()),
+      (JSON.stringify(r).toLowerCase().includes(query.trim().toLowerCase()) ||
+        searchable(r, records).includes(query.trim().toLowerCase()) ||
+        (r.kind === "asset" &&
+          [nameOf(r), categoryOf(r), ...progress(r, catalog?.assets[r.id])]
+            .join(" ")
+            .toLowerCase()
+            .includes(query.trim().toLowerCase()))),
   );
   const filter = (
     <div className="filters">
@@ -214,22 +279,22 @@ function App() {
         onChange={D}
       />
       <Select
-        name="Kind filter"
-        empty="All kinds"
+        name="Record type filter"
+        empty="All record types"
         items={kinds}
         value={kind}
         onChange={K}
       />
       <Select
-        name="Decision filter"
-        empty="All decisions"
+        name="Creative approval filter"
+        empty="All approvals"
         items={decisions}
         value={decision}
         onChange={C}
       />
       <Select
-        name="Workflow filter"
-        empty="All workflows"
+        name="Development status filter"
+        empty="All development statuses"
         items={flows}
         value={workflow}
         onChange={W}
@@ -271,12 +336,22 @@ function App() {
               )}
             <div className="flex gap-2 flex-wrap items-center">
               <span className="eyebrow">{r.kind}</span>
-              <Badge v={r.decision} />
+              {r.kind === "idea" ? (
+                <span className="badge">
+                  {category(r)} · {status(r, records)}
+                </span>
+              ) : (
+                <Badge v={r.decision} />
+              )}
               {r.conflict && <Badge v="conflict" />}
             </div>
             <h3>{r.title}</h3>
             <p className="line-clamp-2">{r.body.replace(/[*#|>\x60]/g, "")}</p>
-            {r.kind === "asset" && <small>{asset(r)}</small>}
+            {r.kind === "asset" && (
+              <small>
+                {categoryOf(r)} · {progress(r, catalog?.assets[r.id]).at(-1)}
+              </small>
+            )}
             {r.kind === "puzzle" && (
               <small>
                 {r.links
@@ -286,7 +361,7 @@ function App() {
                   .map((id) => by(id)?.title)
                   .join(" · ")}
                 <br />
-                Requires {r.requires?.join(", ") || "—"}
+                Prerequisites {r.requires?.join(", ") || "—"}
               </small>
             )}
             {r.kind === "decision" && (
@@ -303,25 +378,6 @@ function App() {
       <section>No matching records.</section>
     );
   }
-  function asset(r: Row) {
-    return [
-      r.decision === "historical" ? "Historical checklist" : "",
-      checks[r.id]
-        ? "Art · " + checks[r.id][0]
-        : r.artPath
-          ? "Art path reported · unchecked"
-          : "No Art path",
-      checks[r.id]
-        ? "Game · " + checks[r.id][1]
-        : r.gamePath
-          ? "Game path reported · unchecked"
-          : "No Game path",
-      r.inEngine ? "In engine" : "",
-      r.visuallyApproved ? "Visually approved" : "",
-    ]
-      .filter(Boolean)
-      .join(" · ");
-  }
   function documents(list: string[]) {
     return (
       <section className="divide-y divide-stone-200">
@@ -336,6 +392,21 @@ function App() {
     );
   }
   function detail(r: Row) {
+    if (r.kind === "asset")
+      return (
+        <AssetDetail
+          key={r.id}
+          {...assetProps}
+          r={r}
+          refs={refs}
+          sources={sources}
+          library={() => {
+            go("Assets", "library");
+          }}
+        />
+      );
+    if (r.kind === "idea")
+      return <IdeaDetail {...actions} r={r} sources={sources} refs={refs} />;
     const backlinks = records.filter(
       (b) =>
         b.links.includes(r.id) ||
@@ -355,7 +426,7 @@ function App() {
             {r.archived && <Badge v="archived" />}
           </div>
           <h1>{r.title}</h1>
-          {r.conflict && <p className="warning">Conflict flagged for Simon</p>}
+          <Attention r={r} edit={edit} />
           <div className="flex gap-3">
             <button className="primary" onClick={() => edit(r)}>
               <Pencil />
@@ -369,7 +440,7 @@ function App() {
               {r.archived ? "Restore" : "Archive"}
             </button>
           </div>
-          {r.kind === "asset" && <b>{asset(r)}</b>}
+
           <Reader body={r.body} sources={sources} open={open} />
           {fields[r.kind]?.map((k) => (
             <div key={k}>
@@ -382,7 +453,10 @@ function App() {
           {r.source && (
             <div>
               Source ·{" "}
-              {sources.includes(r.source) ? (
+              {r.source.startsWith("Simon — ") ||
+              r.source === "ChatGPT suggestion" ? (
+                r.source
+              ) : sources.includes(r.source) ? (
                 <button className="link" onClick={() => open(r.source!)}>
                   {r.source}
                 </button>
@@ -416,17 +490,19 @@ function App() {
           <p>Starter links and prerequisites are provisional.</p>
           {Object.entries({
             Links: r.links,
-            Backlinks: backlinks.map((b) => b.id),
-            Requires: r.requires ?? [],
+            "Referenced by": backlinks.map((b) => b.id),
+            Prerequisites: r.requires ?? [],
             "Required by": incoming.map((b) => b.id),
-          }).map(([k, ids]) => (
-            <div key={k}>
-              <b>
-                {k} · {ids.length}
-              </b>
-              {refs(ids)}
-            </div>
-          ))}
+          })
+            .filter(([, ids]) => ids.length)
+            .map(([k, ids]) => (
+              <div key={k}>
+                <b>
+                  {k} · {ids.length}
+                </b>
+                {refs(ids)}
+              </div>
+            ))}
         </section>
       </div>
     );
@@ -523,6 +599,7 @@ function App() {
               </button>
             </section>
           </div>
+          <Recent {...actions} all={() => go("Ideas")} />
           <section className="session">
             <div className="heading">
               <History />
@@ -571,6 +648,8 @@ function App() {
     switch (page) {
       case "Today":
         return today();
+      case "Ideas":
+        return <Ideas {...actions} />;
       case "Board":
         return (
           <>
@@ -661,56 +740,7 @@ function App() {
           </>
         );
       case "Assets":
-        return (
-          <>
-            {tabs([
-              "All assets",
-              "Historical checklist",
-              "Proposed",
-              "Paths reported",
-              "Source present",
-              "Missing files",
-              "In engine",
-              "Visually approved",
-            ])}
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                className="outlineBtn"
-                onClick={() =>
-                  request("assets")
-                    .then(check)
-                    .catch((e) => report(String(e)))
-                }
-              >
-                Check Art & Game paths
-              </button>
-              <p>
-                {Object.keys(checks).length
-                  ? "Last check · file presence only"
-                  : "External files unchecked. Checks are read-only."}
-              </p>
-            </div>
-            {cards(
-              of("asset").filter((r) =>
-                tab === "Historical checklist"
-                  ? r.decision === "historical"
-                  : tab === "Proposed"
-                    ? r.decision === "proposed"
-                    : tab === "Source present"
-                      ? checks[r.id]?.includes("Source present")
-                      : tab === "Missing files"
-                        ? checks[r.id]?.includes("Missing file")
-                        : tab === "Paths reported"
-                          ? r.artPath || r.gamePath
-                          : tab === "In engine"
-                            ? r.inEngine
-                            : tab === "Visually approved"
-                              ? r.visuallyApproved
-                              : true,
-              ),
-            )}
-          </>
-        );
+        return null;
       case "Puzzles":
         return (
           <>
@@ -768,7 +798,7 @@ function App() {
       Board: "task",
       Puzzles: "puzzle",
       Decisions: "decision",
-      Assets: "asset",
+
       World: "location",
     } as Record<string, string>
   )[page];
@@ -911,7 +941,37 @@ function App() {
                     : {}
                 }
               >
-                <h1>{page}</h1>
+                {page === "Ideas" ? (
+                  <>
+                    <div>
+                      <h1>Ideas</h1>
+                      <p>
+                        A home for the little things that might make Muddlecombe
+                        special.
+                      </p>
+                    </div>
+                    <button
+                      className="primary"
+                      onClick={() => edit(blank("idea"))}
+                    >
+                      <Plus />
+                      Capture idea
+                    </button>
+                  </>
+                ) : page === "Assets" ? (
+                  <>
+                    <div>
+                      <h1>{managed ? "Asset Library" : "My Art Folders"}</h1>
+                      <p className="!text-white mt-2 assetTagline">
+                        {managed
+                          ? "Browse everything we're creating for Dave's world."
+                          : "Browse your artwork, reference images and 3D models."}
+                      </p>
+                    </div>
+                  </>
+                ) : (
+                  <h1>{page}</h1>
+                )}
                 {add && (
                   <button
                     className="outlineBtn"
@@ -933,23 +993,108 @@ function App() {
               </div>
             )
           )}
+          {page === "Assets" && (
+            <div hidden={!!current}>
+              <div className="filters assetViews">
+                {[false, true].map((v) => (
+                  <button
+                    key={String(v)}
+                    aria-pressed={managed === v}
+                    title={
+                      v
+                        ? "Open the managed asset catalogue"
+                        : "Return to the Art root"
+                    }
+                    className={managed === v ? "primary" : "outlineBtn"}
+                    onClick={() => changeView(v)}
+                  >
+                    {v ? (
+                      <>
+                        <Library />
+                        Asset Library
+                      </>
+                    ) : (
+                      <>
+                        <FolderOpen />
+                        Art Folders
+                      </>
+                    )}
+                  </button>
+                ))}
+                {managed && (
+                  <>
+                    <details className="advanced">
+                      <summary>More options</summary>
+                      <div className="paper stack">
+                        <b>Advanced asset management</b>
+                        <p>
+                          Advanced tools for connecting files to production
+                          records. You can browse your Art folders without doing
+                          this.
+                        </p>
+                        <button
+                          className="outlineBtn"
+                          onClick={(e) => {
+                            e.currentTarget.closest("details")!.open = false;
+                            showScan(true);
+                          }}
+                        >
+                          Review file associations
+                        </button>
+                      </div>
+                    </details>
+                    <button
+                      className="primary"
+                      onClick={() => edit(blank("asset"))}
+                    >
+                      <Plus />
+                      Add asset
+                    </button>
+                  </>
+                )}
+              </div>
+              {!managed ? (
+                <ArtFolders
+                  {...assetProps}
+                  active={!current}
+                  homeRef={artHome}
+                />
+              ) : (
+                <AssetLibrary
+                  {...assetProps}
+                  scan={scan}
+                  close={() => showScan(false)}
+                />
+              )}
+            </div>
+          )}
           {content()}
         </div>
       </main>
+      {saved && !draft && (
+        <div role="status" className="paper saved">
+          <Check />
+          Idea saved
+          <button className="link" onClick={() => open(saved)}>
+            View idea
+          </button>
+          <button aria-label="Dismiss" onClick={() => notify(undefined)}>
+            <X />
+          </button>
+        </div>
+      )}
       {draft && (
-        <Modal
+        <Editor
+          alert={alert}
           close={() => {
             edit(undefined);
             report("");
           }}
-        >
-          {alert}
-          <Editor
-            initial={draft}
-            data={data}
-            submit={(r) => save([r], !draft.id)}
-          />
-        </Modal>
+          initial={draft}
+          data={data}
+          where={catalog?.destinations[draft.id]}
+          submit={(r, files) => save([r], !draft.id, files)}
+        />
       )}
     </div>
   );

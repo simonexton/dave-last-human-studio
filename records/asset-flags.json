@@ -19,5 +19,13 @@
   ],
   "artFiles": [
     "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ],
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/GroundSurfaces/Source/04_Limestone_Flags_BaseColor.png",
+    "Art/Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png",
+    "Game/assets/materials/ground/limestone_flags.png",
+    "Game/assets/materials/ground/limestone_flags_detail.png",
+    "Game/assets/materials/ground/limestone_flags.tres"
   ]
 }

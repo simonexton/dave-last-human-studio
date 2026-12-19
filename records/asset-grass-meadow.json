@@ -27,5 +27,17 @@
     "scenes/world/village/living_grass.gd"
   ],
   "visuallyApproved": true,
-  "currentSource": "Game/PROGRESS.md"
+  "currentSource": "Game/PROGRESS.md",
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/LivingGrass/References/06_Meadow.png",
+    "Art/Environment/LivingGrass/References/01_Village_Green.png",
+    "Art/Environment/LivingGrass/References/02_Plant_Varieties.png",
+    "Art/Environment/LivingGrass/References/03_Gravel_Path.png",
+    "Art/Environment/LivingGrass/References/04_Pump.png",
+    "Art/Environment/LivingGrass/References/05_Bench.png",
+    "Game/scenes/world/village/village.tscn",
+    "Game/scenes/world/village/plant_mesh.gd",
+    "Game/scenes/world/village/living_grass.gd"
+  ]
 }

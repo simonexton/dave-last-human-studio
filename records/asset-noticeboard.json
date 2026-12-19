@@ -25,5 +25,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/noticeboard.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Noticeboard/Material/notice_board_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Noticeboard/Material/notice_board_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Noticeboard/Material/notice_board_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Noticeboard/Material/notice_board_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Noticeboard/Material/notice_board_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/noticeboard_Noticeboard_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/noticeboard_Noticeboard_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/noticeboard_Noticeboard_metallic-Noticeboard_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/Noticeboard/Blender/Noticeboard.blend",
+    "Art/Environment/Noticeboard/Reference/Noticeboard_Back.png",
+    "Art/Environment/Noticeboard/Reference/Noticeboard_Front.png",
+    "Art/Environment/Noticeboard/Reference/Noticeboard_Left.png",
+    "Art/Environment/Noticeboard/Reference/Noticeboard_Right.png",
+    "Art/Environment/Noticeboard/Source/notice_board.fbx",
+    "Game/assets/models/environment/noticeboard.glb",
+    "Game/scenes/world/landmarks/noticeboard.tscn",
+    "Art/Environment/Noticeboard/Material/notice_board_basecolor.jpg",
+    "Art/Environment/Noticeboard/Material/notice_board_metallic.jpg",
+    "Art/Environment/Noticeboard/Material/notice_board_normal.jpg",
+    "Art/Environment/Noticeboard/Material/notice_board_rm.jpg",
+    "Art/Environment/Noticeboard/Material/notice_board_roughness.jpg",
+    "Game/assets/models/environment/noticeboard_Noticeboard_basecolor.png",
+    "Game/assets/models/environment/noticeboard_Noticeboard_normal.png",
+    "Game/assets/models/environment/noticeboard_Noticeboard_metallic-Noticeboard_roughness.png"
   ]
 }

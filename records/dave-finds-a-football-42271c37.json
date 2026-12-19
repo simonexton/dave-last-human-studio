@@ -1,0 +1,13 @@
+{
+  "id": "dave-finds-a-football-42271c37",
+  "kind": "idea",
+  "title": "Dave finds a Football",
+  "body": "Dave finds  football in the village, he can kick it around and Nigel chases it",
+  "links": ["dave", "nigel", "village-green"],
+  "ideaCategory": "Fun interactions",
+  "decision": "proposed",
+  "workflow": "ideas",
+  "conflict": false,
+  "source": "Simon — Quick capture",
+  "updated": "2026-12-18T17:41:28.065Z"
+}

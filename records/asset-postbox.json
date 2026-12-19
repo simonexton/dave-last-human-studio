@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/postbox.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/postbox_PillarBox_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/postbox_PillarBox_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/postbox_PillarBox_metallic-PillarBox_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/PostBox/Blender/PostBox.blend",
+    "Art/Environment/PostBox/Reference/Postbox_Back.png",
+    "Art/Environment/PostBox/Reference/Postbox_Front.png",
+    "Art/Environment/PostBox/Reference/Postbox_Left.png",
+    "Art/Environment/PostBox/Reference/Postbox_Right.png",
+    "Art/Environment/PostBox/Source/postbox.fbx",
+    "Game/assets/models/environment/postbox.glb",
+    "Game/scenes/world/landmarks/postbox.tscn",
+    "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_basecolor.jpg",
+    "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_metallic.jpg",
+    "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_normal.jpg",
+    "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_rm.jpg",
+    "Art/Environment/PostBox/Materials/49da8380-75d8-4639-86f8-bfb16b58a4a8_roughness.jpg",
+    "Game/assets/models/environment/postbox_PillarBox_basecolor.png",
+    "Game/assets/models/environment/postbox_PillarBox_normal.png",
+    "Game/assets/models/environment/postbox_PillarBox_metallic-PillarBox_roughness.png"
   ]
 }

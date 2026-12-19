@@ -17,5 +17,9 @@
   ],
   "gamePath": "docs/concepts/01_village_green.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/docs/concepts/01_village_green.png"
+  ]
 }

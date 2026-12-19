@@ -21,5 +21,9 @@
   ],
   "gamePath": "docs/concepts/05_vegetation.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Game/docs/concepts/05_vegetation.png"
+  ]
 }

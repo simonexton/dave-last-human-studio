@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/bicycle.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Bicycle/Material/bike_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bicycle/Material/bike_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bicycle/Material/bike_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bicycle/Material/bike_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bicycle/Material/bike_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bicycle_Bicycle_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bicycle_Bicycle_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bicycle_Bicycle_metallic-Bicycle_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Vehicles",
+  "verifiedPaths": [
+    "Art/Environment/Bicycle/Blender/Bicycle.blend",
+    "Art/Environment/Bicycle/Reference/Bicycle_Back.png",
+    "Art/Environment/Bicycle/Reference/Bicycle_Front.png",
+    "Art/Environment/Bicycle/Reference/Bicycle_Left.png",
+    "Art/Environment/Bicycle/Reference/Bicycle_Right.png",
+    "Art/Environment/Bicycle/Source/bicycle.fbx",
+    "Game/assets/models/environment/bicycle.glb",
+    "Game/scenes/world/landmarks/bicycle.tscn",
+    "Art/Environment/Bicycle/Material/bike_basecolor.jpg",
+    "Art/Environment/Bicycle/Material/bike_metallic.jpg",
+    "Art/Environment/Bicycle/Material/bike_normal.jpg",
+    "Art/Environment/Bicycle/Material/bike_rm.jpg",
+    "Art/Environment/Bicycle/Material/bike_roughness.jpg",
+    "Game/assets/models/environment/bicycle_Bicycle_basecolor.png",
+    "Game/assets/models/environment/bicycle_Bicycle_normal.png",
+    "Game/assets/models/environment/bicycle_Bicycle_metallic-Bicycle_roughness.png"
   ]
 }

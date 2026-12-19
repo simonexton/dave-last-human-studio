@@ -25,5 +25,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/street_lamp.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/StreetLamp/Material/lamp_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/StreetLamp/Material/lamp_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/StreetLamp/Material/lamp_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/StreetLamp/Material/lamp_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/StreetLamp/Material/lamp_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/street_lamp_Ironwork_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/street_lamp_Ironwork_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/street_lamp_Ironwork_metallic-Ironwork_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/StreetLamp/Blender/StreetLamp.blend",
+    "Art/Environment/StreetLamp/Reference/StreetLamp_Back.png",
+    "Art/Environment/StreetLamp/Reference/StreetLamp_Front.png",
+    "Art/Environment/StreetLamp/Reference/StreetLamp_Left.png",
+    "Art/Environment/StreetLamp/Reference/StreetLamp_Right.png",
+    "Art/Environment/StreetLamp/Source/street_lamp.fbx",
+    "Game/assets/models/environment/street_lamp.glb",
+    "Game/scenes/world/landmarks/street_lamp.tscn",
+    "Art/Environment/StreetLamp/Material/lamp_basecolor.jpg",
+    "Art/Environment/StreetLamp/Material/lamp_metallic.jpg",
+    "Art/Environment/StreetLamp/Material/lamp_normal.jpg",
+    "Art/Environment/StreetLamp/Material/lamp_rm.jpg",
+    "Art/Environment/StreetLamp/Material/lamp_roughness.jpg",
+    "Game/assets/models/environment/street_lamp_Ironwork_basecolor.png",
+    "Game/assets/models/environment/street_lamp_Ironwork_normal.png",
+    "Game/assets/models/environment/street_lamp_Ironwork_metallic-Ironwork_roughness.png"
   ]
 }

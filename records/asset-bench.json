@@ -25,5 +25,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/bench.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Bench/Material/bench_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bench/Material/bench_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bench/Material/bench_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bench/Material/bench_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bench/Material/bench_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bench_Bench_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bench_Bench_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bench_Bench_metallic-Bench_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/Bench/Blender/Bench.blend",
+    "Art/Environment/Bench/Reference/Bench_Back.png",
+    "Art/Environment/Bench/Reference/Bench_Front.png",
+    "Art/Environment/Bench/Reference/Bench_Left.png",
+    "Art/Environment/Bench/Reference/Bench_Right.png",
+    "Art/Environment/Bench/Source/bench.fbx",
+    "Game/assets/models/environment/bench.glb",
+    "Game/scenes/world/landmarks/bench.tscn",
+    "Art/Environment/Bench/Material/bench_basecolor.jpg",
+    "Art/Environment/Bench/Material/bench_metallic.jpg",
+    "Art/Environment/Bench/Material/bench_normal.jpg",
+    "Art/Environment/Bench/Material/bench_rm.jpg",
+    "Art/Environment/Bench/Material/bench_roughness.jpg",
+    "Game/assets/models/environment/bench_Bench_basecolor.png",
+    "Game/assets/models/environment/bench_Bench_normal.png",
+    "Game/assets/models/environment/bench_Bench_metallic-Bench_roughness.png"
   ]
 }

@@ -1,3 +1,4 @@
+import { unzipSync } from "fflate";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -29,7 +30,7 @@ try {
   const open = async () => {
     await page.goto(server.origin);
     await button("Handoff").click();
-    await find("Continue in a new ChatGPT conversation");
+    await find("Start a new ChatGPT conversation");
   };
   // An old dev API can serve a newer UI until the Node process restarts.
   await page.route("**/api/state", async (route) => {
@@ -47,6 +48,19 @@ try {
   await page.unroute("**/api/state");
   await button("Reload Handoff").click();
   await find("No successful export recorded");
+  assert.equal(await page.locator(".recovery-steps>li").count(), 3);
+  assert(await button("Download all three documents").isDisabled());
+  assert.equal(
+    (await page.request.get(server.origin + "/api/chat-documents")).status(),
+    409,
+  );
+  await button("Set up artwork guide").waitFor();
+  assert.equal(
+    await page
+      .getByRole("link", { name: "Open ChatGPT" })
+      .getAttribute("target"),
+    "_blank",
+  );
   let release;
   const hold = new Promise((resolve) => {
     release = resolve;
@@ -57,17 +71,17 @@ try {
     await hold;
     await route.continue();
   });
-  await button("Refresh exports").click();
-  const busy = button("Refreshing exports…");
+  await button("Refresh documents").click();
+  const busy = button("Updating documents...");
   await busy.waitFor();
   assert(await busy.isDisabled());
   assert(await busy.locator("svg").isVisible());
   assert.equal(
-    await page.getByText(/Exports refreshed successfully/).count(),
+    await page.getByText(/Documents successfully updated/).count(),
     0,
   );
   release();
-  await find("Exports refreshed successfully");
+  await find("Documents successfully updated");
   assert.equal(requests, 1);
   const stamp = await page
     .locator(".export-summary time")
@@ -84,16 +98,30 @@ try {
     ),
   );
   await page.unroute("**/api/export");
-  for (const file of ["START_NEW_CHAT.md", "FULL_CONTEXT.md"]) {
+  const filenames = [
+    "START_NEW_CHAT.md",
+    "FULL_CONTEXT.md",
+    "ARTWORK_GUIDE.md",
+  ];
+  const downloadBundle = async () => {
+    const download = page.waitForEvent("download");
+    await button("Download all three documents").click();
+    const item = await download;
+    const files = unzipSync(fs.readFileSync(await item.path()));
+    assert.deepEqual(Object.keys(files).sort(), [...filenames].sort());
+    return files;
+  };
+  const bundle = await downloadBundle();
+  for (const file of filenames) {
     const download = page.waitForEvent("download");
     await page.getByRole("link", { name: file }).click();
     const item = await download;
     assert.equal(item.suggestedFilename(), file);
-    assert(
-      fs
-        .readFileSync(await item.path())
-        .equals(fs.readFileSync(path.join(root, file))),
-    );
+    const bytes = fs.readFileSync(await item.path());
+    assert(bytes.equals(bundle[file]));
+    if (file === "ARTWORK_GUIDE.md")
+      assert.match(bytes.toString(), /front, back, left and right/);
+    else assert(bytes.equals(fs.readFileSync(path.join(root, file))));
   }
   await open();
   await find(original.length + " records in full");
@@ -105,14 +133,14 @@ try {
   await page.route("**/api/export", (route) =>
     route.fulfill({ status: 400, body: "Test write failure" }),
   );
-  await button("Refresh exports").click();
-  await find("Could not refresh exports");
+  await button("Refresh documents").click();
+  await find("Could not update documents");
   assert.equal(
     await page.locator(".export-summary time").getAttribute("datetime"),
     stamp,
   );
   assert.equal(
-    await page.getByText(/Exports refreshed successfully/).count(),
+    await page.getByText(/Documents successfully updated/).count(),
     0,
   );
   await page.unroute("**/api/export");
@@ -122,11 +150,37 @@ try {
   );
   await page.evaluate(() => window.dispatchEvent(new Event("focus")));
   await find("Your Studio has changed since the last export");
-  await button("Refresh exports").click();
-  await find("Exports refreshed successfully");
+  assert(await button("Download all three documents").isDisabled());
+  assert.equal(
+    (await page.request.get(server.origin + "/api/chat-documents")).status(),
+    409,
+  );
+  await button("Refresh documents").click();
+  await find("Documents successfully updated");
   await find(original.length + 1 + " records in full");
   await open();
 
+  await button("Set up artwork guide").click();
+  const guide = page.getByLabel("Artwork guide", { exact: true });
+  const savedGuide =
+    (await guide.inputValue()) + "\nExtra general reference.\n";
+  await guide.fill(savedGuide);
+  await page
+    .locator("dialog")
+    .getByRole("button", { name: "Preview changes" })
+    .click();
+  await button("Confirm artwork guide").click();
+  await find("Guide saved and exports updated.");
+  const configured = await downloadBundle();
+  assert.equal(
+    Buffer.from(configured["ARTWORK_GUIDE.md"]).toString(),
+    savedGuide,
+  );
+  assert(
+    Buffer.from(configured["FULL_CONTEXT.md"])
+      .toString()
+      .includes("Extra general reference."),
+  );
   // Use an isolated clipboard substitute to avoid changing the user's clipboard.
   await page.evaluate(() =>
     Object.defineProperty(navigator, "clipboard", {
@@ -138,14 +192,15 @@ try {
       },
     }),
   );
-  const field = page.getByLabel("Recovery message", { exact: true });
+  const field = page.getByLabel("Starting message", { exact: true });
   const expected = fs
     .readFileSync(path.join(studio, "recovery-message.txt"), "utf8")
     .replaceAll("\r\n", "\n")
     .trimEnd();
-  assert(!(await field.isVisible()));
+  assert(await field.isVisible());
+  assert.equal(await field.inputValue(), expected);
   await button("Copy message").click();
-  await find("Message copied to clipboard.");
+  await find("Message copied. Paste this into your new ChatGPT chat.");
   assert.equal(await page.evaluate(() => window.copied), expected);
   await page.evaluate(() => (window.denyCopy = true));
   await button("Copy message").click();
@@ -165,9 +220,9 @@ try {
   const custom = "Dave and Nigel\n\nSimon’s recovery note.";
   await field.fill(custom);
   await button("Save changes").click();
-  await find("Recovery message saved.");
+  await find("Starting message saved.");
   await open();
-  await button("Show message").click();
+
   assert.equal(await field.inputValue(), custom);
   const zip = page.waitForEvent("download");
   await page.getByRole("link", { name: /Download Studio ZIP/ }).click();
@@ -184,7 +239,7 @@ try {
   await button("Restore reviewed changes").click();
   await page.locator("dialog").waitFor({ state: "detached" });
   await open();
-  await button("Show message").click();
+
   assert.equal(await field.inputValue(), custom);
   await page
     .getByLabel("Chat suggestions JSON")
@@ -204,6 +259,7 @@ try {
     original,
   );
   await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({ path: ".local/handoff-mobile.png", fullPage: true });
   assert(
     await page.evaluate(

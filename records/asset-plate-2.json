@@ -18,5 +18,9 @@
   ],
   "gamePath": "docs/concepts/02_campsite.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/docs/concepts/02_campsite.png"
+  ]
 }

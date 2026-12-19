@@ -14,5 +14,10 @@
   "artPath": "Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
   "gamePath": "scenes/world/landmarks/village_pump.tscn",
   "inEngine": true,
-  "currentSource": "Art/Environment/WaterPump/INDEX.md"
+  "currentSource": "Art/Environment/WaterPump/INDEX.md",
+  "assetCategory": "Interactive objects",
+  "verifiedPaths": [
+    "Art/Environment/WaterPump/Blender/WaterPump_Assembly_2.7.5b.blend",
+    "Game/scenes/world/landmarks/village_pump.tscn"
+  ]
 }

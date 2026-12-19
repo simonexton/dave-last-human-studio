@@ -1,0 +1,380 @@
+.assetViews {
+  margin-bottom: 20px;
+  position: relative;
+}
+.assetViews > button {
+  padding: 11px 20px;
+  font-size: 16px;
+}
+.advanced {
+  margin-left: auto;
+}
+.advanced .paper,
+.artMenu .paper {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 6;
+  padding: 18px;
+  width: min(330px, 85vw);
+  box-shadow: 0 10px 36px #12393826;
+  gap: 10px;
+}
+.artBrowser .stack {
+  gap: 14px;
+}
+.artBar nav,
+.artBar nav span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+}
+.artBar nav {
+  flex: 1 1 300px;
+}
+.artBar nav button {
+  width: auto;
+  font-weight: 650;
+  padding: 4px;
+  color: var(--teal);
+  overflow-wrap: anywhere;
+}
+.artBar nav button:hover {
+  color: var(--orange);
+}
+.artBar svg {
+  color: inherit;
+}
+.artBar nav span:last-child button {
+  font: 600 19px var(--serif);
+}
+.artBar input {
+  width: min(100%, 240px);
+}
+.artActions {
+  margin-top: -10px;
+  gap: 18px;
+  font-size: 14px;
+}
+.artActions button:last-child {
+  margin-left: auto;
+}
+.artActions label,
+.artActions .link {
+  font-size: 14px;
+}
+.artGrid,
+.pickArt {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 18px;
+}
+.artCard,
+.variantCard {
+  position: relative;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 15px;
+  box-shadow: 0 3px 7px #46371609;
+}
+.artOpen {
+  width: 100%;
+  text-align: left;
+  overflow: hidden;
+  border-radius: inherit;
+  display: block;
+}
+.artCard:hover,
+.variantCard:hover {
+  box-shadow: 0 5px 15px #12393817;
+  border-color: #b2beac;
+}
+.artInfo {
+  display: grid;
+  padding: 14px 44px 14px 16px;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+.artInfo b {
+  font-size: 16px;
+  font-weight: 650;
+}
+.artInfo svg {
+  display: inline;
+  vertical-align: -3px;
+  margin-right: 8px;
+  fill: #e9b555;
+  color: #b68027;
+}
+.artMenu {
+  position: absolute;
+  bottom: 32px;
+  right: 9px;
+}
+.artMenu summary,
+.viewerMore summary,
+.imageMore > summary {
+  display: inline-block;
+  border-radius: 8px;
+  background: #f2f1e9;
+  padding: 4px 8px;
+  letter-spacing: 1px;
+}
+.artMenu .paper {
+  width: min(220px, 72vw);
+  padding: 12px;
+  top: 36px;
+}
+.artMenu button,
+.artMenu a {
+  text-align: left;
+}
+.artCard:has(input:checked) {
+  outline: 3px solid var(--teal);
+}
+.artCard input.artCheck {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  width: 21px;
+  height: 21px;
+  accent-color: var(--teal);
+  cursor: pointer;
+}
+.artGrid.rows {
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+.rows .artOpen {
+  display: flex;
+  align-items: center;
+}
+.rows .assetCover {
+  width: 115px;
+  flex: none;
+}
+.rows .artMenu {
+  top: calc(50% - 17px);
+  bottom: auto;
+}
+.recentArt {
+  background: #edece0;
+  border-radius: 14px;
+  padding: 16px 20px;
+}
+.recentArt h2 svg {
+  display: inline;
+  vertical-align: -2px;
+}
+.recentArt p {
+  margin: 0;
+}
+.recentArt .artGrid:not(.rows) {
+  grid-template-columns: repeat(auto-fit, minmax(min(195px, 100%), 1fr));
+}
+.recentArt .artCard {
+  max-width: 320px;
+}
+.recentArt .rows .artCard {
+  max-width: none;
+}
+.selectionBar,
+.artToast {
+  position: sticky;
+  top: 75px;
+  padding: 14px;
+  background: #fffaf0;
+  border: 1px solid #d1b677;
+  box-shadow: 0 4px 14px #32281119;
+  z-index: 4;
+  border-radius: 12px;
+}
+.pickArt {
+  grid-template-columns: repeat(auto-fill, minmax(136px, 1fr));
+  max-height: 40vh;
+  overflow: auto;
+}
+.pickArt label,
+.artDoc,
+.scanList {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.artDoc .prose {
+  max-height: 54vh;
+  overflow: auto;
+  padding: 8px 12px;
+}
+.artDoc :is(h1, h2, h3, p, ul, ol, pre) {
+  margin: 12px 0;
+}
+.artDoc ul {
+  list-style: disc;
+  padding-left: 24px;
+}
+.artDoc ol {
+  list-style: decimal;
+  padding-left: 24px;
+}
+.artDoc pre {
+  white-space: pre-wrap;
+}
+.artDoc h1 {
+  font-size: 24px;
+}
+.variantCard {
+  width: 158px;
+  overflow: hidden;
+  font-size: 14px;
+  padding-bottom: 8px;
+}
+.variantCard .assetCover {
+  margin-bottom: 8px;
+}
+.imageMore[open] > .link,
+.viewerMore[open] > .link {
+  display: flex;
+  margin: 7px 0;
+}
+.imageMore details {
+  margin-block: 10px;
+}
+.scanFilter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.scanFilter select,
+.scanList select,
+.scanList details {
+  min-width: 0;
+  width: 100%;
+}
+.scanList img {
+  width: 75px;
+  height: 55px;
+  object-fit: contain;
+  display: inline;
+  margin: 0 8px;
+}
+@media (max-width: 680px) {
+  .assetViews > button {
+    padding: 10px;
+    font-size: 14px;
+  }
+  .assetViews {
+    gap: 7px;
+  }
+  .advanced {
+    margin: 0;
+  }
+  .artActions {
+    gap: 10px;
+  }
+  .artBar input {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+  .artBar nav {
+    flex-basis: 100%;
+  }
+  .artActions button:last-child {
+    margin-left: 0;
+  }
+  .scanFilter {
+    grid-template-columns: 1fr;
+  }
+  .artGrid {
+    gap: 12px;
+  }
+  .recentArt .artCard {
+    max-width: none;
+  }
+  .artMenu .paper {
+    top: auto;
+    bottom: 36px;
+  }
+  .artInfo b {
+    font-size: 15px;
+  }
+  .artBrowser .artToast,
+  .selectionBar {
+    top: 64px;
+  }
+}
+.photoGrid {
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+}
+.photoGrid .artCard {
+  max-width: 580px;
+}
+.fileGrid .artOpen {
+  display: flex;
+  align-items: center;
+}
+.fileGrid .assetCover {
+  width: 82px;
+  flex: none;
+  aspect-ratio: 1;
+}
+.fileGrid .assetCover svg.lucide {
+  width: 28px;
+  height: 28px;
+}
+.fileGrid .artMenu {
+  bottom: calc(50% - 17px);
+}
+.artInfo {
+  padding-right: 58px;
+}
+.artMenu .paper {
+  z-index: 7;
+}
+.artMenu[open] {
+  z-index: 5;
+}
+.artBrowser .artInfo b {
+  font-family: "DM Sans Variable", sans-serif;
+}
+
+.artBar .artHome {
+  font-weight: 650;
+  background: #e8f0e9;
+  border-color: #c3d6cd;
+}
+
+.artBar nav [aria-current="location"] {
+  background: #ece9dc;
+  color: var(--ink);
+  padding: 5px 9px;
+  border-radius: 7px;
+}
+.artBar nav [aria-current="location"]:after {
+  display: none;
+}
+.packageToggle {
+  margin: 2px 0 12px;
+}
+.packageToggle .primary {
+  background: var(--teal);
+}
+.folderEmpty {
+  padding: 24px;
+  border-radius: 12px;
+  background: var(--paper);
+  border: 1px dashed #c7c8b7;
+}
+@media (max-width: 680px) {
+  .artBar nav {
+    order: 4;
+  }
+  .artBar input {
+    flex-basis: 45%;
+  }
+  .artBar .artHome {
+    padding: 9px 12px;
+  }
+}

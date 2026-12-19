@@ -25,5 +25,66 @@
   "gameFiles": [
     "scenes/world/landmarks/village_pump.tscn"
   ],
-  "currentSource": "Art/Environment/Main_Trough/INDEX.md"
+  "currentSource": "Art/Environment/Main_Trough/INDEX.md",
+  "media": [
+    {
+      "path": "Art/Environment/Main_Trough/Materials/main_trough_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Main_Trough/Materials/main_trough_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Main_Trough/Materials/main_trough_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Main_Trough/Materials/main_trough_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Main_Trough/Materials/main_trough_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_main_trough_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_main_trough_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_main_trough_metallic-main_trough_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Interactive objects",
+  "verifiedPaths": [
+    "Art/Environment/Main_Trough/Blender/Main_Trough_2.7.5b.blend",
+    "Art/Environment/Main_Trough/References/Handcrafted Somerset Limestone Water Trough-2.png",
+    "Art/Environment/Main_Trough/References/Lichen-dusted stone trough, end view-3.png",
+    "Art/Environment/Main_Trough/References/Lichen-speckled prop, opposite end view-7.png",
+    "Art/Environment/Main_Trough/References/Rear view of a symmetrical stone trough-5.png",
+    "Art/Environment/Main_Trough/Source/main_trough.fbx",
+    "Game/assets/models/environment/water_pump.glb",
+    "Game/scenes/world/landmarks/village_pump.tscn",
+    "Art/Environment/Main_Trough/Materials/main_trough_basecolor.jpg",
+    "Art/Environment/Main_Trough/Materials/main_trough_metallic.jpg",
+    "Art/Environment/Main_Trough/Materials/main_trough_normal.jpg",
+    "Art/Environment/Main_Trough/Materials/main_trough_rm.jpg",
+    "Art/Environment/Main_Trough/Materials/main_trough_roughness.jpg",
+    "Game/assets/models/environment/water_pump_main_trough_basecolor.jpg",
+    "Game/assets/models/environment/water_pump_main_trough_normal.jpg",
+    "Game/assets/models/environment/water_pump_main_trough_metallic-main_trough_roughness.png"
+  ]
 }

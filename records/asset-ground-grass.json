@@ -19,5 +19,13 @@
   ],
   "artFiles": [
     "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ],
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/GroundSurfaces/Source/01_Village_Grass_BaseColor.png",
+    "Art/Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png",
+    "Game/assets/materials/ground/village_grass.png",
+    "Game/assets/materials/ground/village_grass_detail.png",
+    "Game/assets/materials/ground/village_ground.tres"
   ]
 }

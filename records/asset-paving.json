@@ -20,5 +20,13 @@
   ],
   "artFiles": [
     "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ],
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/GroundSurfaces/Source/05_Pump_Paving_BaseColor.png",
+    "Art/Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png",
+    "Game/assets/materials/ground/pump_paving.png",
+    "Game/assets/materials/ground/pump_paving_detail.png",
+    "Game/assets/materials/ground/pump_paving.tres"
   ]
 }

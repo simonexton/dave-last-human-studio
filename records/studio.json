@@ -9,5 +9,13 @@
     "recovery"
   ],
   "workflow": "done",
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetLibrary": {
+    "stage": "1.4",
+    "date": "2026-12-18",
+    "visualReview": "Awaiting Simon",
+    "report": "STAGE_1_4.md",
+    "guide": "ASSET_LIBRARY_GUIDE.md",
+    "summary": "Visual gallery, planning list, discovery, original artwork links, comparison and versioned appearance review. Game checkpoint unchanged."
+  }
 }

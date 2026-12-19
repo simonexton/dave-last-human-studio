@@ -19,5 +19,13 @@
   ],
   "artFiles": [
     "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
+  ],
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/GroundSurfaces/Source/03_Somerset_Cobbles_BaseColor.png",
+    "Art/Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png",
+    "Game/assets/materials/ground/somerset_cobbles.png",
+    "Game/assets/materials/ground/somerset_cobbles_detail.png",
+    "Game/assets/materials/ground/somerset_cobbles.tres"
   ]
 }

@@ -26,5 +26,45 @@
     "scenes/player/dave_placeholder.tscn",
     "assets/models/player/dave_placeholder.glb",
     "scenes/characters/dave/dave_placeholder.tscn"
+  ],
+  "variantGroup": "Dave",
+  "media": [
+    {
+      "path": "Game/assets/models/characters/dave/dave_v2_dave_v2_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/characters/dave/dave_v2_dave_v2_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/characters/dave/dave_v2_dave_v2_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png",
+      "role": "Reference",
+      "type": "Front"
+    }
+  ],
+  "assetCategory": "Characters & animals",
+  "verifiedPaths": [
+    "Art/Characters/Dave/Blender/Dave_V2_Editable.blend",
+    "Art/Characters/Dave/History/1.5e_Dave_V2/dave_v2_animated.blend",
+    "Art/Characters/Dave/References/Dave’s Last Morning-5.png",
+    "Art/Characters/Dave/References/Dave’s stop-motion character study-4.png",
+    "Art/Characters/Dave/References/Mellow British Campervan Drifter Puppet-3.png",
+    "Art/Characters/Dave/Source/dave_v2.glb",
+    "Game/assets/models/characters/dave/dave_v2.glb",
+    "Game/scenes/characters/dave/dave_v2.tscn",
+    "Game/scenes/player/dave_placeholder.tscn",
+    "Game/assets/models/player/dave_placeholder.glb",
+    "Game/scenes/characters/dave/dave_placeholder.tscn",
+    "Game/assets/models/characters/dave/dave_v2_dave_v2_basecolor.jpg",
+    "Game/assets/models/characters/dave/dave_v2_dave_v2_normal.jpg",
+    "Game/assets/models/characters/dave/dave_v2_dave_v2_rm.jpg"
   ]
 }

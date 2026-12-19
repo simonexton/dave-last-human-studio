@@ -5,6 +5,221 @@
   "body": "`wall_stone_straight_a` · Plate 06, top left · First boundary module",
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
-  "links": [],
-  "workflow": "unverified"
+  "links": [
+    "asset-plate-6"
+  ],
+  "workflow": "done",
+  "inEngine": true,
+  "artPath": "Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a_refined.blend",
+  "gamePath": "assets/models/environment/wall_stone_straight_a_refined.glb",
+  "artFiles": [
+    "Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a.glb",
+    "Environment/Boundaries/Wall_2.11.1_V2/References/wall_stone_straight_a_concept.png",
+    "Environment/Boundaries/Wall_2.11.1_V2/Tripo/front.png",
+    "Environment/Boundaries/Wall_2.11.1_V2/Tripo/back.png",
+    "Environment/Boundaries/Wall_2.11.1_V2/Tripo/left.png",
+    "Environment/Boundaries/Wall_2.11.1_V2/Tripo/right.png",
+    "Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a_refined.glb"
+  ],
+  "gameFiles": [
+    "scenes/world/village/wall_stone_straight_a.tscn",
+    "assets/models/environment/wall_stone_straight_a.glb"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/quarter.png",
+      "role": "Preview",
+      "stage": "2.11.1"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/reverse.png",
+      "role": "Preview",
+      "stage": "2.11.1"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/join.png",
+      "role": "Preview",
+      "stage": "2.11.1"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_Honey.png",
+      "role": "Texture"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_Pores.png",
+      "role": "Texture"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_Lime.png",
+      "role": "Texture"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/01_quarter_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - quarter after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/01_quarter_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - quarter before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/02_front_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - front after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/02_front_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - front before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/03_reverse_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - reverse after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/03_reverse_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - reverse before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/04_surface_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - surface after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/04_surface_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - surface before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/05_coping_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - coping after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/05_coping_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - coping before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/06_moss_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - moss after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/06_moss_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - moss before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/07_join_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - join after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/07_join_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - join before"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/08_run_after.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - run after"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/08_run_before.png",
+      "role": "Preview",
+      "stage": "2.11.1b",
+      "caption": "Blender comparison - run before"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_refined_AgedHoney.png",
+      "role": "Texture",
+      "stage": "2.11.1b"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_refined_AgedPores.png",
+      "role": "Texture",
+      "stage": "2.11.1b"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_a_refined_AgedLime.png",
+      "role": "Texture",
+      "stage": "2.11.1b"
+    }
+  ],
+  "cover": "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/01_quarter_after.png",
+  "assetNotes": "2.11.1 - Seeded Somerset limestone candidate, 2 x 0.45 x 0.90 m. Five modules tested in editor Play on the right of the campsite lane. Disable Trial Enabled on Village to restore placeholders. Blender previews only. Simon F5 appearance review and rights clearance pending.\n\n2.11.1b - Material refinement candidate. Geometry unchanged. Play defaults to the new honey limestone, clustered lichen, sheltered moss and damp lower courses. Disable Refined Limestone on Village and restart to compare 2.11.1. Eight paired Blender views in Review/2.11.1b. Awaiting Simon F5 appearance review.\n\nSimon visually approved 2.11.1b Traditional in F5 across all four lighting profiles. This is the Muddlecombe limestone material benchmark. Commercial rights review remains separate.",
+  "updated": "2026-12-18T23:17:01.942Z",
+  "verifiedPaths": [
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a.blend",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a.glb",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/References/wall_stone_straight_a_concept.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Tripo/front.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Tripo/back.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Tripo/left.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Tripo/right.png",
+    "Game/assets/models/environment/wall_stone_straight_a.glb",
+    "Game/scenes/world/village/wall_stone_straight_a.tscn",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/quarter.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/reverse.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/join.png",
+    "Game/assets/models/environment/wall_stone_straight_a_Honey.png",
+    "Game/assets/models/environment/wall_stone_straight_a_Pores.png",
+    "Game/assets/models/environment/wall_stone_straight_a_Lime.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a_refined.blend",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Blender/wall_stone_straight_a_refined.glb",
+    "Game/assets/models/environment/wall_stone_straight_a_refined.glb",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/01_quarter_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/01_quarter_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/02_front_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/02_front_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/03_reverse_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/03_reverse_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/04_surface_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/04_surface_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/05_coping_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/05_coping_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/06_moss_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/06_moss_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/07_join_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/07_join_before.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/08_run_after.png",
+    "Art/Environment/Boundaries/Wall_2.11.1_V2/Review/2.11.1b/08_run_before.png",
+    "Game/assets/models/environment/wall_stone_straight_a_refined_AgedHoney.png",
+    "Game/assets/models/environment/wall_stone_straight_a_refined_AgedPores.png",
+    "Game/assets/models/environment/wall_stone_straight_a_refined_AgedLime.png"
+  ],
+  "missingFiles": [],
+  "variantGroup": "Somerset limestone walls",
+  "appearanceReviews": [
+    {
+      "result": "Approved",
+      "notes": "Simon confirmed F5 inspection in Morning, Afternoon, Sunset and Night. Approval covers only Traditional A, the refined limestone benchmark.",
+      "version": "2.11.1b",
+      "screenshots": [],
+      "date": "2026-12-18T23:17:01.947Z",
+      "reviewer": "Simon",
+      "digest": "b3f8a443b19300ca9ac7071b853c700c6c76d5d57ebf0a856b9242269c3c6923"
+    }
+  ],
+  "modelChanged": false,
+  "visuallyApproved": true
 }

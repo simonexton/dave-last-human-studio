@@ -16,5 +16,12 @@
     "docs/phase_1_5g/main_menu.png",
     "docs/phase_1_5g/pause.png",
     "docs/phase_1_5g/settings.png"
+  ],
+  "assetCategory": "User interface",
+  "verifiedPaths": [
+    "Game/docs/phase_1_5g/main_menu.png",
+    "Game/docs/phase_1_5g/confirmation.png",
+    "Game/docs/phase_1_5g/pause.png",
+    "Game/docs/phase_1_5g/settings.png"
   ]
 }

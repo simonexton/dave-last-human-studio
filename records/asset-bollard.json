@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/bollard.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Bollard/Material/bollard_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bollard/Material/bollard_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bollard/Material/bollard_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bollard/Material/bollard_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Bollard/Material/bollard_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bollard_Bollard_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bollard_Bollard_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/bollard_Bollard_metallic-Bollard_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/Bollard/Blender/Bollard.blend",
+    "Art/Environment/Bollard/Reference/Bollard_Back.png",
+    "Art/Environment/Bollard/Reference/Bollard_Front.png",
+    "Art/Environment/Bollard/Reference/Bollard_Left.png",
+    "Art/Environment/Bollard/Reference/Bollard_Right.png",
+    "Art/Environment/Bollard/Source/bollard.fbx",
+    "Game/assets/models/environment/bollard.glb",
+    "Game/scenes/world/landmarks/bollard.tscn",
+    "Art/Environment/Bollard/Material/bollard_basecolor.jpg",
+    "Art/Environment/Bollard/Material/bollard_metallic.jpg",
+    "Art/Environment/Bollard/Material/bollard_normal.jpg",
+    "Art/Environment/Bollard/Material/bollard_rm.jpg",
+    "Art/Environment/Bollard/Material/bollard_roughness.jpg",
+    "Game/assets/models/environment/bollard_Bollard_basecolor.png",
+    "Game/assets/models/environment/bollard_Bollard_normal.png",
+    "Game/assets/models/environment/bollard_Bollard_metallic-Bollard_roughness.png"
   ]
 }

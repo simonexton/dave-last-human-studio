@@ -1,0 +1,101 @@
+{
+  "id": "asset-wall-stone-straight-c",
+  "title": "wall_stone_straight_c",
+  "displayName": "Somerset limestone C - Weathered",
+  "kind": "asset",
+  "source": "Art/Environment/Boundaries/Wall_2.11.2a/INDEX.md",
+  "decision": "working",
+  "workflow": "review",
+  "variantGroup": "Somerset limestone walls",
+  "assetCategory": "Environment & scenery",
+  "inEngine": true,
+  "links": [
+    "asset-wall-stone-straight-a",
+    "asset-plate-6"
+  ],
+  "body": "Stage 2.11.2a - Weathered. Darker base, sheltered moss and larger lichen colonies. Awaiting Simon F5 review. Rights clearance pending.",
+  "assetNotes": "Seed 21122. Editor Play, campsite right-hand boundary A-C-B-D-A. Enable Meadow Review on Village for 24 m. Shared generator in Art/Environment/Boundaries/Wall_2.11.2a/Scripts/walls.py.",
+  "artPath": "Environment/Boundaries/Wall_2.11.2a/Blender/wall_stone_straight_c.blend",
+  "artFiles": [
+    "Environment/Boundaries/Wall_2.11.2a/Blender/wall_stone_straight_c.glb"
+  ],
+  "gamePath": "assets/models/environment/wall_stone_straight_c.glb",
+  "gameFiles": [
+    "scenes/world/village/wall_stone_straight_c.tscn"
+  ],
+  "cover": "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_quarter.png",
+  "media": [
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/comparison.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_front.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_quarter.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_reverse.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/join_AC.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/join_CB.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/lane_10m.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Art/Environment/Boundaries/Wall_2.11.2a/Review/meadow_24m.png",
+      "role": "Preview",
+      "stage": "2.11.2a"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_c_CHoney.png",
+      "role": "Texture"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_c_CPores.png",
+      "role": "Texture"
+    },
+    {
+      "path": "Game/assets/models/environment/wall_stone_straight_c_CLime.png",
+      "role": "Texture"
+    }
+  ],
+  "created": "2026-12-18T23:26:18.400Z",
+  "updated": "2026-12-18T23:26:18.400Z",
+  "verifiedPaths": [
+    "Art/Environment/Boundaries/Wall_2.11.2a/Blender/wall_stone_straight_c.blend",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Blender/wall_stone_straight_c.glb",
+    "Game/assets/models/environment/wall_stone_straight_c.glb",
+    "Game/scenes/world/village/wall_stone_straight_c.tscn",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/comparison.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_front.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_quarter.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/C_reverse.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/join_AC.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/join_CB.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/lane_10m.png",
+    "Art/Environment/Boundaries/Wall_2.11.2a/Review/meadow_24m.png",
+    "Game/assets/models/environment/wall_stone_straight_c_CHoney.png",
+    "Game/assets/models/environment/wall_stone_straight_c_CPores.png",
+    "Game/assets/models/environment/wall_stone_straight_c_CLime.png"
+  ],
+  "missingFiles": []
+}

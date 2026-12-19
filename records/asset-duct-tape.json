@@ -19,5 +19,80 @@
     "Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png",
     "Tools/DuctTape/Source/duct_tape.fbx"
   ],
-  "gameFiles": []
+  "gameFiles": [],
+  "media": [
+    {
+      "path": "Art/Tools/DuctTape/Materials/duct_tape_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/DuctTape/Materials/duct_tape_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/DuctTape/Materials/duct_tape_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/DuctTape/Materials/duct_tape_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/DuctTape/Materials/duct_tape_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/duct_tape_Tape_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/duct_tape_Tape_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/duct_tape_Tape_metallic-Tape_roughness.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/ui/icons/tools/duct_tape.svg",
+      "role": "Production file",
+      "verified": true
+    },
+    {
+      "path": "Game/data/tools/duct_tape.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/tools/duct_tape.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Tools & inventory",
+  "verifiedPaths": [
+    "Art/Tools/DuctTape/Blender/DuctTape.blend",
+    "Art/Tools/DuctTape/Reference/Silver duct tape roll with peeling tab-3.png",
+    "Art/Tools/DuctTape/Source/duct_tape.fbx",
+    "Game/assets/models/tools/duct_tape.glb",
+    "Art/Tools/DuctTape/Materials/duct_tape_basecolor.jpg",
+    "Art/Tools/DuctTape/Materials/duct_tape_metallic.jpg",
+    "Art/Tools/DuctTape/Materials/duct_tape_normal.jpg",
+    "Art/Tools/DuctTape/Materials/duct_tape_rm.jpg",
+    "Art/Tools/DuctTape/Materials/duct_tape_roughness.jpg",
+    "Game/assets/models/tools/duct_tape_Tape_basecolor.png",
+    "Game/assets/models/tools/duct_tape_Tape_normal.png",
+    "Game/assets/models/tools/duct_tape_Tape_metallic-Tape_roughness.png",
+    "Game/assets/ui/icons/tools/duct_tape.svg",
+    "Game/data/tools/duct_tape.tres",
+    "Game/scenes/tools/duct_tape.tscn"
+  ]
 }

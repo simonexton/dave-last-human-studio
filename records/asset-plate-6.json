@@ -24,5 +24,9 @@
   ],
   "gamePath": "docs/concepts/06_boundaries.png",
   "inEngine": false,
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/docs/concepts/06_boundaries.png"
+  ]
 }

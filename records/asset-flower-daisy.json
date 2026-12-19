@@ -12,5 +12,9 @@
   "workflow": "done",
   "gamePath": "scenes/world/village/village.tscn",
   "inEngine": true,
-  "currentSource": "Game/scenes/world/village/plant_mesh.gd"
+  "currentSource": "Game/scenes/world/village/plant_mesh.gd",
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Game/scenes/world/village/village.tscn"
+  ]
 }

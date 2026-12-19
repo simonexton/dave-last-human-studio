@@ -1,3 +1,5 @@
+import { AssetInputs } from "./assetTools";
+import { nameOf, descriptionOf } from "./catalog.mjs";
 import { useEffect, useRef, useState, ReactNode } from "react";
 import { Recovery } from "./recovery";
 import {
@@ -34,6 +36,10 @@ import {
   blank,
   request,
   related,
+  categories,
+  category,
+  agreed,
+  confirmApproval,
 } from "./model";
 
 export function Select({
@@ -80,6 +86,7 @@ export function Modal({
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     ref.current?.showModal();
+    ref.current?.querySelector<HTMLInputElement>("[data-title]")?.focus();
   }, []);
   return (
     <dialog
@@ -150,49 +157,164 @@ export function Reader({
     </article>
   );
 }
+function Relations({
+  name,
+  rows,
+  ids,
+  change,
+  locked,
+}: {
+  name: string;
+  rows: Row[];
+  ids: string[];
+  change: (ids: string[]) => void;
+  locked?: string;
+}) {
+  const [term, type] = useState("");
+  const matches = rows
+    .filter(
+      (x) =>
+        !x.archived &&
+        !ids.includes(x.id) &&
+        (x.title + " " + x.id)
+          .toLowerCase()
+          .includes(term.trim().toLowerCase()),
+    )
+    .sort(
+      (a, b) =>
+        Number(b.id === term.toLowerCase()) -
+        Number(a.id === term.toLowerCase()),
+    );
+  return (
+    <div className="min-w-0">
+      <label>
+        {name}
+        <input
+          type="search"
+          autoComplete="off"
+          placeholder="Search records…"
+          value={term}
+          onChange={(e) => type(e.target.value)}
+        />
+      </label>
+      {term.trim() && (
+        <div className="matches">
+          {matches.map((x) => (
+            <button
+              className="row"
+              key={x.id}
+              onClick={() => {
+                change([...ids, x.id]);
+                type("");
+              }}
+            >
+              {x.title}
+              <small>{label(x.kind)}</small>
+            </button>
+          ))}
+          {!matches.length && <small>No matching records</small>}
+        </div>
+      )}
+      {!!ids.length && (
+        <div className="flex flex-wrap gap-1 mt-2">
+          {ids.map((id) => (
+            <button
+              key={id}
+              disabled={id === locked}
+              className="chip"
+              onClick={() => change(ids.filter((x) => x !== id))}
+            >
+              {rows.find((x) => x.id === id)?.title ?? id}
+              {locked !== id && <X />}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 export function Editor({
   initial,
   data,
   submit,
+  where,
+  close,
+  alert,
 }: {
   initial: Row;
   data: State;
-  submit: (r: Row) => void;
+  submit: (r: Row, files: File[]) => Promise<void>;
+  where?: string;
+  close: () => void;
+  alert: ReactNode;
 }) {
   const [r, set] = useState(initial),
-    [preview, toggle] = useState(false);
+    [preview, toggle] = useState(false),
+    [busy, wait] = useState(false);
   const update = (k: string, v: unknown) => set({ ...r, [k]: v });
   const others = data.records.filter((b) => b.id !== r.id);
-  function multi(k: "links" | "requires") {
-    const ids = r[k] ?? [];
-    return (
-      <div>
-        <b>{k === "links" ? "Related records" : "Prerequisites"}</b>
-        <div className="flex flex-wrap gap-1 my-2">
-          {ids.map((id) => (
-            <button
-              className="chip"
-              key={id}
-              onClick={() =>
-                update(
-                  k,
-                  ids.filter((x) => x !== id),
-                )
-              }
-            >
-              {others.find((x) => x.id === id)?.title ?? id} <X size={13} />
-            </button>
-          ))}
-        </div>
-        <Select
-          name={k}
-          items={others.filter((x) => !ids.includes(x.id) && !x.archived)}
-          empty={k === "links" ? "Add link…" : "Add prerequisite…"}
-          value=""
-          onChange={(id) => id && update(k, [...ids, id])}
-        />
-      </div>
-    );
+  const [files, choose] = useState<File[]>([]);
+  const asset = r.kind === "asset";
+  const separate =
+    asset &&
+    initial.id &&
+    (descriptionOf(initial) !== initial.body ||
+      initial.assetDescription !== undefined);
+  const body = separate ? descriptionOf(r) : r.body;
+  const idea = r.kind === "idea",
+    roadmap =
+      !initial.id && initial.kind === "task" && initial.links.length > 0,
+    reviewTask = roadmap && initial.source === "Simon — Asset review";
+  const advanced = useRef<HTMLDetailsElement>(null);
+  function cancel() {
+    if (
+      !busy &&
+      ((!files.length && JSON.stringify(initial) === JSON.stringify(r)) ||
+        confirm("Discard unsaved changes?"))
+    )
+      close();
+  }
+  async function save() {
+    if (busy || !r.title.trim()) return;
+    if (
+      files.length &&
+      !asset &&
+      !confirm(
+        "Switching record type will leave your selected images out. Continue?",
+      )
+    )
+      return;
+    if ((idea || initial.kind === "idea") && r.decision !== initial.decision) {
+      if (
+        agreed(r)
+          ? !confirmApproval(r)
+          : !confirm("Change creative approval to " + label(r.decision) + "?")
+      )
+        return;
+    }
+    wait(true);
+    try {
+      await submit(
+        {
+          ...r,
+          title: r.title.trim(),
+          ...(asset
+            ? { tags: r.tags?.map((s) => s.trim()).filter(Boolean) }
+            : {}),
+          id:
+            r.id ||
+            (r.title
+              .toLowerCase()
+              .replace(/[^a-z0-9]+/g, "-")
+              .slice(0, 55) || r.kind) +
+              "-" +
+              crypto.randomUUID().slice(0, 8),
+        },
+        asset ? files : [],
+      );
+    } finally {
+      wait(false);
+    }
   }
   function input(k: string) {
     const value = String(r[k] ?? "");
@@ -232,123 +354,309 @@ export function Editor({
     );
   }
   return (
-    <div className="stack">
-      <h2>
-        {initial.id
-          ? "Edit " + initial.id
-          : initial.kind === "session"
-            ? "Session closeout"
-            : "Quick capture"}
-      </h2>
-      <div className="grid sm:grid-cols-3 gap-3">
+    <Modal close={cancel}>
+      <div
+        className="stack editor"
+        onKeyDown={(e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+            e.preventDefault();
+            if (!e.repeat) save();
+          }
+        }}
+      >
+        <div className="pr-7">
+          <h2>
+            {asset
+              ? initial.id
+                ? "Edit " + nameOf(initial)
+                : "Add asset"
+              : initial.id
+                ? "Edit " + initial.kind
+                : idea
+                  ? "Capture an idea"
+                  : roadmap
+                    ? reviewTask
+                      ? "Create review task"
+                      : "Add to roadmap"
+                    : r.kind === "session"
+                      ? "Session closeout"
+                      : "New " + r.kind}
+          </h2>
+          <p>
+            {asset
+              ? ""
+              : initial.id
+                ? initial.title
+                : idea
+                  ? "Something for the game? Write it down now. You can organise it later."
+                  : roadmap
+                    ? reviewTask
+                      ? "Review the planned changes for this asset."
+                      : "Review your planned task. The original idea keeps its creative approval."
+                    : ""}
+          </p>
+        </div>
         <label>
-          Kind
-          <Select
-            name="Kind"
-            items={kinds}
-            value={r.kind}
-            onChange={(kind) =>
-              set(
-                initial.id
-                  ? { ...r, kind }
-                  : {
-                      ...blank(kind),
-                      title: r.title,
-                      body: r.body,
-                      links: r.links,
-                    },
-              )
+          {asset ? "Asset name" : idea ? "What's your idea?" : "Title"}
+          <input
+            data-title
+            required
+            maxLength={250}
+            autoComplete="off"
+            value={asset ? nameOf(r) : r.title}
+            placeholder={
+              asset
+                ? "English Oak — Young"
+                : idea
+                  ? "e.g. Dave finds a football"
+                  : ""
+            }
+            onChange={(e) =>
+              asset
+                ? set({
+                    ...r,
+                    title: e.target.value,
+                    displayName: e.target.value,
+                  })
+                : update("title", e.target.value)
             }
           />
         </label>
-        <label>
-          Decision
-          <Select
-            name="Decision"
-            items={decisions}
-            value={r.decision}
-            onChange={(v) => update("decision", v)}
-          />
-        </label>
-        <label>
-          Workflow
-          <Select
-            name="Workflow"
-            items={flows}
-            value={r.workflow}
-            onChange={(v) => update("workflow", v)}
-          />
-        </label>
-      </div>
-      <label>
-        Title
-        <input
-          autoFocus
-          value={r.title}
-          onChange={(e) => update("title", e.target.value)}
-        />
-      </label>
-      <div>
-        <button className="link float-right" onClick={() => toggle(!preview)}>
-          {preview ? "Write" : "Preview"}
-        </button>
-        <b>Markdown</b>
-        {preview ? (
-          <Reader body={r.body} sources={data.sources} open={() => {}} />
-        ) : (
-          <textarea
-            aria-label="Markdown"
-            rows={7}
-            value={r.body}
-            onChange={(e) => update("body", e.target.value)}
-          />
-        )}
-      </div>
-      <div className="grid sm:grid-cols-2 gap-3">
-        {fields[r.kind]?.map(input)}
-        {multi("links")}
-        {multi("requires")}
-        {input("source")}
-        <datalist id="sources">
-          {data.sources.map((s) => (
-            <option key={s}>{s}</option>
-          ))}
-        </datalist>
-        {[
-          "conflict",
-          ...(r.kind === "asset" ? ["inEngine", "visuallyApproved"] : []),
-        ].map((k) => (
-          <label key={k} className="flex items-center gap-2">
-            <input
-              type="checkbox"
-              checked={!!r[k]}
-              onChange={(e) => update(k, e.target.checked)}
+        <div>
+          <button className="link float-right" onClick={() => toggle(!preview)}>
+            {preview ? "Write" : "Preview"}
+          </button>
+          <label htmlFor="description">
+            {idea && !initial.id ? "Tell us a little more" : "Description"}
+          </label>{" "}
+          <small>Optional</small>
+          {preview ? (
+            <Reader body={body} sources={data.sources} open={() => {}} />
+          ) : (
+            <textarea
+              id="description"
+              rows={5}
+              placeholder={
+                asset
+                  ? "A smaller oak tree for the edge of the village green."
+                  : idea
+                    ? "Describe what happens, who is involved or why it might be fun."
+                    : ""
+              }
+              value={body}
+              onChange={(e) =>
+                update(separate ? "assetDescription" : "body", e.target.value)
+              }
             />
-            {k === "conflict" ? "Flag conflict for Simon" : label(k)}
-          </label>
-        ))}
+          )}
+        </div>
+        {asset ? (
+          <AssetInputs
+            r={r}
+            rows={data.records}
+            update={update}
+            files={files}
+            set={choose}
+            where={where}
+          />
+        ) : (
+          <div className="grid sm:grid-cols-2 gap-3">
+            {idea && (
+              <label>
+                Category
+                <select
+                  aria-label="Category"
+                  value={category(r)}
+                  onChange={(e) => {
+                    const v =
+                      e.target.value === ""
+                        ? prompt(
+                            "New category name (up to 80 characters)",
+                          )?.trim()
+                        : e.target.value;
+                    if (v && v.length <= 80) update("ideaCategory", v);
+                    else if (v) window.alert("Use up to 80 characters.");
+                  }}
+                >
+                  {categories([...data.records, r]).map((c) => (
+                    <option key={c}>{c}</option>
+                  ))}
+                  <option value="">+ New category…</option>
+                </select>
+              </label>
+            )}
+            <Relations
+              name="Related to"
+              rows={others}
+              ids={r.links}
+              locked={roadmap ? initial.links[0] : undefined}
+              change={(ids) => update("links", ids)}
+            />
+            {!idea && fields[r.kind]?.map(input)}
+          </div>
+        )}
+        <details ref={advanced} open={!idea && !roadmap && !asset}>
+          <summary>{asset ? "More options" : "Advanced options"}</summary>
+          <div className="grid sm:grid-cols-2 gap-4 mt-3">
+            {separate && (
+              <label className="sm:col-span-2">
+                Full record and source notes
+                <textarea
+                  rows={5}
+                  value={r.body}
+                  onChange={(e) => update("body", e.target.value)}
+                />
+              </label>
+            )}
+            {asset && (
+              <>
+                <Relations
+                  name="Related to"
+                  rows={others}
+                  ids={r.links}
+                  change={(ids) => update("links", ids)}
+                />
+                {fields.asset.map(input)}
+                <label>
+                  Variant family
+                  <input
+                    value={r.variantGroup || ""}
+                    onChange={(e) => update("variantGroup", e.target.value)}
+                  />
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={!!r.reviewReady}
+                    onChange={(e) => update("reviewReady", e.target.checked)}
+                  />{" "}
+                  Ready for review
+                </label>
+              </>
+            )}
+            {!roadmap && (
+              <label>
+                Record type
+                <small>What kind of information are you saving?</small>
+                <Select
+                  name="Record type"
+                  items={kinds}
+                  value={r.kind}
+                  onChange={(kind) =>
+                    set(
+                      initial.id
+                        ? { ...r, kind }
+                        : {
+                            ...blank(kind),
+                            title: r.title,
+                            body: r.body,
+                            links: r.links,
+                          },
+                    )
+                  }
+                />
+              </label>
+            )}
+            <label>
+              Creative approval
+              <small>Has this idea been agreed as part of the game?</small>
+              <Select
+                name="Creative approval"
+                items={decisions}
+                value={r.decision}
+                onChange={(v) => update("decision", v)}
+              />
+            </label>
+            <label>
+              Development status
+              <small>Where is this in the production process?</small>
+              <Select
+                name="Development status"
+                items={flows}
+                value={r.workflow}
+                onChange={(v) => update("workflow", v)}
+              />
+            </label>
+            <div>
+              {input("source")}
+              <small>Where did this information come from?</small>
+              <datalist id="sources">
+                {data.sources.map((s) => (
+                  <option key={s} value={s} />
+                ))}
+              </datalist>
+            </div>
+            <div>
+              <Relations
+                name="Prerequisites"
+                rows={others}
+                ids={r.requires ?? []}
+                change={(ids) => update("requires", ids)}
+              />
+              <small>What needs to happen before this can be completed?</small>
+            </div>
+            <div>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={r.conflict === true}
+                  onChange={(e) => update("conflict", e.target.checked)}
+                />{" "}
+                Flag conflict
+              </label>
+              <small>
+                Does this contradict an existing decision or need special
+                attention?
+              </small>
+            </div>
+            {r.kind === "asset" &&
+              ["inEngine"].map((k) => (
+                <label key={k}>
+                  <input
+                    type="checkbox"
+                    checked={!!r[k]}
+                    onChange={(e) => update(k, e.target.checked)}
+                  />{" "}
+                  {k === "inEngine" ? "Confirmed in Godot" : label(k)}
+                </label>
+              ))}
+          </div>
+        </details>
+        {alert}
+        <div className="flex gap-3 flex-wrap items-center">
+          <button
+            className="primary"
+            disabled={busy || !r.title.trim()}
+            onClick={save}
+          >
+            <Save />
+            {asset
+              ? initial.id
+                ? "Save asset"
+                : "Add asset"
+              : idea
+                ? "Save idea"
+                : roadmap
+                  ? "Create task"
+                  : "Save record"}
+          </button>
+          <button className="outlineBtn" onClick={cancel}>
+            Cancel
+          </button>
+          {idea && !initial.id && (
+            <button
+              className="link sm:ml-auto"
+              onClick={() => {
+                advanced.current!.open = true;
+                advanced.current!.querySelector("select")?.focus();
+              }}
+            >
+              Create another record type
+            </button>
+          )}
+        </div>
       </div>
-      <button
-        className="primary self-start"
-        disabled={!r.title.trim()}
-        onClick={() =>
-          submit({
-            ...r,
-            id:
-              r.id ||
-              (r.title
-                .toLowerCase()
-                .replace(/[^a-z0-9]+/g, "-")
-                .slice(0, 55) || r.kind) +
-                "-" +
-                crypto.randomUUID().slice(0, 8),
-          })
-        }
-      >
-        <Save />
-        Save record
-      </button>
-    </div>
+    </Modal>
   );
 }
 type View = { rows: Row[]; open: (r: Row) => void };
@@ -620,6 +928,7 @@ export function Handoff({
       after: Row[];
       recoveryMessage?: string | null;
       currentMessage?: string | null;
+      artworkChange?: { guides: string[]; packages: string[] };
       payload: object;
       action: string;
     }>();
@@ -639,17 +948,16 @@ export function Handoff({
           }
         : { rows: JSON.parse(text) };
       const payload = { ...input, version: data.version };
-      const { after, digest, recoveryMessage, currentMessage } = await request(
-        action,
-        {
+      const { after, digest, recoveryMessage, currentMessage, artworkChange } =
+        await request(action, {
           ...payload,
           preview: true,
-        },
-      );
+        });
       show({
         after,
         recoveryMessage,
         currentMessage,
+        artworkChange,
         payload: { ...payload, digest },
         action,
       });
@@ -660,6 +968,26 @@ export function Handoff({
   async function apply() {
     try {
       if (preview) {
+        if (preview.action === "import") {
+          const approvals = preview.after.filter((r) => {
+            const old = data.records.find((x) => x.id === r.id);
+            return (
+              r.kind === "idea" &&
+              r.decision !== old?.decision &&
+              (old || agreed(r))
+            );
+          });
+          if (
+            approvals.length &&
+            !confirm(
+              "Confirm creative approval changes?\n" +
+                approvals
+                  .map((r) => r.title + " · " + label(r.decision))
+                  .join("\n"),
+            )
+          )
+            return;
+        }
         await request(preview.action, preview.payload);
         show(undefined);
         set("");
@@ -703,7 +1031,8 @@ export function Handoff({
   const messageChange =
     preview?.recoveryMessage !== undefined &&
     preview.recoveryMessage !== preview.currentMessage;
-  const changes = diff.length + Number(messageChange);
+  const changes =
+    diff.length + Number(messageChange) + Number(!!preview?.artworkChange);
   if (!data.defaultMessage?.trim() || !("lastExport" in data)) {
     return (
       <section className="stack">
@@ -750,13 +1079,44 @@ export function Handoff({
           </li>
           <li>Review the proposed additions and updates.</li>
           <li>Apply the approved changes.</li>
-          <li>Refresh your exports to include the latest records.</li>
+          <li>Choose Refresh documents to include the latest records.</li>
         </ol>
         <p>
           Paste a JSON array of complete new records or changes with existing
-          IDs. Include the source. Importing suggestions changes Studio only.
-          Game and Art stay untouched.
+          IDs. Include the source for new records. Importing suggestions changes
+          Studio only. Game and Art stay untouched.
         </p>
+        <details>
+          <summary>JSON format for ChatGPT</summary>
+          <p>
+            Use a unique new ID. For updates include only the ID and changed
+            fields. Arrays replace the whole list. Check creative approval
+            before applying.
+          </p>
+          <textarea
+            aria-label="Idea example"
+            readOnly
+            rows={7}
+            onFocus={(e) => e.target.select()}
+            value={JSON.stringify(
+              [
+                {
+                  id: "idea-your-unique-name",
+                  kind: "idea",
+                  title: "Your title",
+                  body: "",
+                  decision: "proposed",
+                  workflow: "ideas",
+                  ideaCategory: "Gameplay",
+                  links: ["dave"],
+                  source: "ChatGPT suggestion",
+                },
+              ],
+              null,
+              2,
+            )}
+          />
+        </details>
         <textarea
           aria-label="Chat suggestions JSON"
           rows={5}
@@ -780,10 +1140,14 @@ export function Handoff({
           <li>ChatGPT exports help you continue a conversation.</li>
           <li>
             The Studio ZIP stores all records, the historical archive including
-            images, and your saved recovery message setting. Keep the app
-            separately. You can regenerate the Markdown exports.
+            images, your recovery message, package locations and saved artwork
+            guides. Keep the app separately. You can regenerate the Markdown
+            exports.
           </li>
-          <li>Game and Art files need their own backups.</li>
+          <li>
+            External Art originals, uploads and Game files are excluded. Back up
+            the full Art folder separately. Studio restores associations only.
+          </li>
           <li>GitHub only protects files you have committed and pushed.</li>
         </ul>
         <a className="outlineBtn self-start" href="/api/backup">
@@ -791,8 +1155,9 @@ export function Handoff({
           Download Studio ZIP · v2
         </a>
         <p className="handoff-note">
-          Back up first. Restore requires a matching archive. Older v1 ZIPs
-          leave your recovery message unchanged.
+          Back up first. Restore requires a matching archive. Backups without
+          artwork settings preserve the current guide. Older v1 ZIPs leave your
+          recovery message unchanged.
         </p>
         <label>
           Preview a Studio ZIP against this library
@@ -832,6 +1197,19 @@ export function Handoff({
               ) : (
                 <p>Saved recovery message unchanged.</p>
               ))}
+            {preview.artworkChange && (
+              <section>
+                <b>Replace Studio artwork settings and guide history</b>
+                <p>
+                  {preview.artworkChange.packages.length} package locations ·{" "}
+                  {preview.artworkChange.guides.length} guide versions. External
+                  files remain untouched.
+                </p>
+                <pre>
+                  {preview.artworkChange.guides.at(-1) || "No guide selected"}
+                </pre>
+              </section>
+            )}
             {diff}
             <button disabled={!changes} className="primary" onClick={apply}>
               {preview.action === "restore" ? (

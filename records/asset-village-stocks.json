@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/village_stocks.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/VillageStocks/Material/stocks_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/VillageStocks/Material/stocks_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/VillageStocks/Material/stocks_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/VillageStocks/Material/stocks_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/VillageStocks/Material/stocks_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/village_stocks_VillageStocks_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/village_stocks_VillageStocks_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/village_stocks_VillageStocks_metallic-VillageStocks_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/VillageStocks/Blender/VillageStocks.blend",
+    "Art/Environment/VillageStocks/Reference/VillageStocks_Back.png",
+    "Art/Environment/VillageStocks/Reference/VillageStocks_Front.png",
+    "Art/Environment/VillageStocks/Reference/VillageStocks_Left.png",
+    "Art/Environment/VillageStocks/Reference/VillageStocks_Right.png",
+    "Art/Environment/VillageStocks/Source/village_stocks.fbx",
+    "Game/assets/models/environment/village_stocks.glb",
+    "Game/scenes/world/landmarks/village_stocks.tscn",
+    "Art/Environment/VillageStocks/Material/stocks_basecolor.jpg",
+    "Art/Environment/VillageStocks/Material/stocks_metallic.jpg",
+    "Art/Environment/VillageStocks/Material/stocks_normal.jpg",
+    "Art/Environment/VillageStocks/Material/stocks_rm.jpg",
+    "Art/Environment/VillageStocks/Material/stocks_roughness.jpg",
+    "Game/assets/models/environment/village_stocks_VillageStocks_basecolor.png",
+    "Game/assets/models/environment/village_stocks_VillageStocks_normal.png",
+    "Game/assets/models/environment/village_stocks_VillageStocks_metallic-VillageStocks_roughness.png"
   ]
 }

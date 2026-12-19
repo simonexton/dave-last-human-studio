@@ -1,12 +1,14 @@
+import { createServer } from "node:http";
 import express from "express";
 import { fileURLToPath } from "node:url";
 import { api, gate } from "./api.mjs";
 const root = fileURLToPath(new URL(".", import.meta.url));
 const dev = process.argv.includes("--dev");
 const host = "127.0.0.1",
-  port = dev ? 5173 : 4173;
+  port = process.argv.includes("--test-port") ? 0 : dev ? 5173 : 4173;
 const hosts = [host + ":" + port];
 const app = express();
+const dashboard = createServer(app);
 app.use(gate(hosts));
 if (dev) {
   const backend = express();
@@ -17,7 +19,7 @@ if (dev) {
       server: {
         host,
         middlewareMode: true,
-        hmr: { host },
+        hmr: { host, server: dashboard, clientPort: port || undefined },
         cors: false,
         fs: { allow: [root + "ui", root + "node_modules"] },
         proxy: {
@@ -46,5 +48,8 @@ if (dev) {
   launch();
 }
 function launch() {
-  app.listen(port, host, () => console.log("Studio http://" + hosts[0]));
+  dashboard.listen(port, host, () => {
+    hosts[0] = host + ":" + dashboard.address().port;
+    console.log("Studio http://" + hosts[0]);
+  });
 }

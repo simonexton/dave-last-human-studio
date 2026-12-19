@@ -11,5 +11,9 @@
     "asset-green-furniture"
   ],
   "artPath": "Environment/07_Village_Furniture.png",
-  "inEngine": false
+  "inEngine": false,
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/07_Village_Furniture.png"
+  ]
 }

@@ -19,5 +19,80 @@
     "Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png",
     "Tools/Spanner/Source/spanner.fbx"
   ],
-  "gameFiles": []
+  "gameFiles": [],
+  "media": [
+    {
+      "path": "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/spanner_spanner_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/spanner_spanner_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/spanner_spanner_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/ui/icons/tools/spanner.svg",
+      "role": "Production file",
+      "verified": true
+    },
+    {
+      "path": "Game/data/tools/adjustable_spanner.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/tools/adjustable_spanner.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Tools & inventory",
+  "verifiedPaths": [
+    "Art/Tools/Spanner/Blender/Spanner_Candidate.blend",
+    "Art/Tools/Spanner/References/Handcrafted red-handled adjustable spanner-1.png",
+    "Art/Tools/Spanner/Source/spanner.fbx",
+    "Game/assets/models/tools/spanner.glb",
+    "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_basecolor.jpg",
+    "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_metallic.jpg",
+    "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_normal.jpg",
+    "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_rm.jpg",
+    "Art/Tools/Spanner/Source/tripo_convert_e50eb7da-001f-4392-b819-c3c739bb5dbb.fbm/spanner_roughness.jpg",
+    "Game/assets/models/tools/spanner_spanner_basecolor.jpg",
+    "Game/assets/models/tools/spanner_spanner_normal.jpg",
+    "Game/assets/models/tools/spanner_spanner_rm.jpg",
+    "Game/assets/ui/icons/tools/spanner.svg",
+    "Game/data/tools/adjustable_spanner.tres",
+    "Game/scenes/tools/adjustable_spanner.tscn"
+  ]
 }

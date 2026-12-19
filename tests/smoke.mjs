@@ -37,13 +37,19 @@ try {
   );
   await p.setViewportSize({ width: 1440, height: 960 });
   await click("Quick capture");
-  await p.getByLabel("Title", { exact: true }).fill("Temporary idea");
-  await p.getByLabel("links", { exact: true }).selectOption("pump");
-  await click("Save record");
+  await p
+    .getByLabel("What\'s your idea?", { exact: true })
+    .fill("Temporary idea");
+  await p.getByLabel("Related to").fill("Water for tea");
+  await p.locator(".matches button").first().click();
+  await click("Save idea");
+  await click("View idea");
   await p.getByRole("heading", { name: "Temporary idea" }).waitFor();
   await click("Edit");
-  await p.getByLabel("Title", { exact: true }).fill("Renamed idea");
-  await click("Save record");
+  await p
+    .getByLabel("What\'s your idea?", { exact: true })
+    .fill("Renamed idea");
+  await click("Save idea");
   await p.getByRole("heading", { name: "Renamed idea" }).waitFor();
   await server.stop();
   server = await serve(root);

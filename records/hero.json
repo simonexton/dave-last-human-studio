@@ -18,5 +18,50 @@
     "Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend",
     "Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png"
   ],
-  "currentSource": "Art/Environment/Trees/INDEX.md"
+  "currentSource": "Art/Environment/Trees/INDEX.md",
+  "variantGroup": "English Oak",
+  "appearanceReviews": [
+    {
+      "result": "Approved",
+      "version": "2.10.6b",
+      "notes": "Existing F5 acceptance for this stage recorded in Art/Environment/Trees/INDEX.md and Game/PROGRESS.md. Shallow-root foot clipping deferred to polish. The earlier paused note is retained for context.",
+      "digest": "764ea48646dbbee8a6e0dfdf439e79038e1eadf5e4c592d1c42279a53c353752"
+    }
+  ],
+  "media": [
+    {
+      "path": "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/village/english_oak_hero.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/English_Oak_Hero/english_oak_hero.glb",
+    "Art/Environment/Trees/English_Oak_Hero/Blender/english_oak_hero.blend",
+    "Art/Environment/Trees/English_Oak_Hero/Volumetric English Oak with Radial Roots.png",
+    "Game/assets/models/environment/english_oak_hero.glb",
+    "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_basecolor.jpg",
+    "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_normal.png",
+    "Game/assets/models/environment/english_oak_hero_ancient_tree_3d_model_rm.jpg",
+    "Game/scenes/world/village/english_oak_hero.tscn"
+  ],
+  "modelChanged": false,
+  "missingFiles": [],
+  "updated": "2026-12-18T19:50:57.038Z"
 }

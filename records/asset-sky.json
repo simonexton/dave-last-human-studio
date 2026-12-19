@@ -22,5 +22,40 @@
   "gameFiles": [
     "scenes/world/atmosphere.gdshader"
   ],
-  "visuallyApproved": true
+  "visuallyApproved": true,
+  "media": [
+    {
+      "path": "Game/scenes/world/afternoon_profile.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/morning_profile.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/night_profile.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/world/sunset_profile.tres",
+      "role": "Godot resource",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Art/Environment/Skies/References/01_Morning.png",
+    "Art/Environment/Skies/References/02_Afternoon.png",
+    "Art/Environment/Skies/References/03_Sunset.png",
+    "Art/Environment/Skies/References/04_Night.png",
+    "Game/scenes/main/main.tscn",
+    "Game/scenes/world/atmosphere.gdshader",
+    "Game/scenes/world/afternoon_profile.tres",
+    "Game/scenes/world/morning_profile.tres",
+    "Game/scenes/world/night_profile.tres",
+    "Game/scenes/world/sunset_profile.tres"
+  ]
 }

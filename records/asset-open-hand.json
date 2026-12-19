@@ -10,5 +10,9 @@
     "sys-inventory"
   ],
   "gamePath": "assets/ui/icons/tools/open_hand.svg",
-  "inEngine": true
+  "inEngine": true,
+  "assetCategory": "User interface",
+  "verifiedPaths": [
+    "Game/assets/ui/icons/tools/open_hand.svg"
+  ]
 }

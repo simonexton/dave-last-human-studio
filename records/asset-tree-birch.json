@@ -6,5 +6,49 @@
   "decision": "historical",
   "source": "archive/docs/ASSET_LIBRARY.md",
   "links": [],
-  "workflow": "unverified"
+  "workflow": "unverified",
+  "variantGroup": "Silver Birch",
+  "displayName": "Silver Birch · reference collection",
+  "assetNotes": "Six references in three numbered folders. Confirm the variant for each turnaround before assigning individual covers.",
+  "media": [
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/1/front.png",
+      "role": "Reference",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/1/right.png",
+      "role": "Reference",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/2/Silver Birch Tree_ Right-Side Turnaround-2.png",
+      "role": "Reference",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/2/Windswept Silver Birch Variant-1.png",
+      "role": "Reference",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/3/Rotated silver birch with airy crown-4.png",
+      "role": "Reference",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Trees/Silver Birch/Reference/3/Young silver birch sapling miniature-3.png",
+      "role": "Reference",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/Silver Birch/Reference/1/front.png",
+    "Art/Environment/Trees/Silver Birch/Reference/1/right.png",
+    "Art/Environment/Trees/Silver Birch/Reference/2/Silver Birch Tree_ Right-Side Turnaround-2.png",
+    "Art/Environment/Trees/Silver Birch/Reference/2/Windswept Silver Birch Variant-1.png",
+    "Art/Environment/Trees/Silver Birch/Reference/3/Rotated silver birch with airy crown-4.png",
+    "Art/Environment/Trees/Silver Birch/Reference/3/Young silver birch sapling miniature-3.png"
+  ]
 }

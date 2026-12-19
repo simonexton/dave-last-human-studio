@@ -1,0 +1,55 @@
+{
+  "id": "asset-birch-leaning",
+  "title": "Silver Birch — Leaning",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "body": "Placed in the village for F5 creative review. Check bark, leaf contact, transitions and shadows.",
+  "links": [
+    "asset-tree-birch",
+    "sys-trees"
+  ],
+  "source": "Art/Environment/Trees/INDEX.md",
+  "evidence": [
+    "Game/PROGRESS.md",
+    "Game/scenes/world/village/village.tscn"
+  ],
+  "variantGroup": "Silver Birch",
+  "inEngine": true,
+  "artPath": "Environment/Trees/Silver Birch/Source/birch_leaning.glb",
+  "artFiles": [
+    "Environment/Trees/Silver Birch/Blender/silver_birch_leaning.blend"
+  ],
+  "gamePath": "assets/models/environment/silver_birch_leaning.glb",
+  "gameFiles": [
+    "scenes/world/village/silver_birch_leaning.tscn"
+  ],
+  "media": [
+    {
+      "path": "Game/assets/models/environment/silver_birch_leaning_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/silver_birch_leaning_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/silver_birch_leaning_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/Silver Birch/Source/birch_leaning.glb",
+    "Art/Environment/Trees/Silver Birch/Blender/silver_birch_leaning.blend",
+    "Game/assets/models/environment/silver_birch_leaning.glb",
+    "Game/scenes/world/village/silver_birch_leaning.tscn",
+    "Game/assets/models/environment/silver_birch_leaning_basecolor.jpg",
+    "Game/assets/models/environment/silver_birch_leaning_normal.jpg",
+    "Game/assets/models/environment/silver_birch_leaning_rm.jpg"
+  ],
+  "catalogued": "2026-12-18T19:17:48.323Z"
+}

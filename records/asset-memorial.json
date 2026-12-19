@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/memorial.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/memorial_Memorial_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/memorial_Memorial_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/memorial_Memorial_metallic-Memorial_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/Memorial/Blender/Memorial.blend",
+    "Art/Environment/Memorial/Reference/Memorial_Back.png",
+    "Art/Environment/Memorial/Reference/Memorial_Front.png",
+    "Art/Environment/Memorial/Reference/Memorial_Left.png",
+    "Art/Environment/Memorial/Reference/Memorial_Right.png",
+    "Art/Environment/Memorial/Source/memorial.fbx",
+    "Game/assets/models/environment/memorial.glb",
+    "Game/scenes/world/landmarks/memorial.tscn",
+    "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_basecolor.jpg",
+    "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_metallic.jpg",
+    "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_normal.jpg",
+    "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_rm.jpg",
+    "Art/Environment/Memorial/Material/eae23a73-e6e4-4cee-baca-7fb5daaa2936_roughness.jpg",
+    "Game/assets/models/environment/memorial_Memorial_basecolor.jpg",
+    "Game/assets/models/environment/memorial_Memorial_normal.jpg",
+    "Game/assets/models/environment/memorial_Memorial_metallic-Memorial_roughness.png"
   ]
 }

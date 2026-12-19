@@ -20,5 +20,13 @@
   "artFiles": [
     "Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png"
   ],
-  "currentSource": "Art/Environment/GroundSurfaces/INDEX.md"
+  "currentSource": "Art/Environment/GroundSurfaces/INDEX.md",
+  "assetCategory": "Ground & materials",
+  "verifiedPaths": [
+    "Art/Environment/GroundSurfaces/Source/02_Golden_Gravel_BaseColor.png",
+    "Art/Environment/GroundSurfaces/References/08_Ground_Paths_and_Roads.png",
+    "Game/assets/materials/ground/golden_gravel.png",
+    "Game/assets/materials/ground/golden_gravel_detail.png",
+    "Game/assets/materials/ground/village_ground.tres"
+  ]
 }

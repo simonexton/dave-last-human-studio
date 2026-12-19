@@ -1,3 +1,20 @@
+import {
+  artwork,
+  settings,
+  saveArtwork,
+  validateGuide,
+} from "./scripts/art-settings.mjs";
+import { importRoutes } from "./imports.mjs";
+import { artRoutes, validateAssociation } from "./art.mjs";
+import {
+  discover,
+  mediaRoutes,
+  assetSchema,
+  modelDigest,
+  upload,
+  checkFiles,
+} from "./media.mjs";
+import { filesFor } from "./ui/catalog.mjs";
 import express from "express";
 import fs from "node:fs";
 import path from "node:path";
@@ -19,6 +36,10 @@ const optional = z.string().optional();
 const record = z
   .object({
     id,
+    ...assetSchema,
+    verifiedPaths: z.array(z.string()).optional(),
+    artFiles: z.array(z.string()).optional(),
+    gameFiles: z.array(z.string()).optional(),
     kind: z.enum([
       "idea",
       "note",
@@ -63,6 +84,9 @@ const record = z
     inEngine: z.boolean().optional(),
     visuallyApproved: z.boolean().optional(),
     conflict: z.boolean().optional(),
+    ideaCategory: z.string().regex(/\S/).max(80).optional(),
+    ideaStage: z.enum(["new", "exploring", "parked"]).optional(),
+    created: z.iso.datetime({ offset: true }).optional(),
     ...Object.fromEntries(
       "artPath gamePath source date updated author rationale supersedes tools clues solution consequence retry accessibility unresolved nextAction portrait"
         .split(" ")
@@ -80,6 +104,10 @@ function checked(rows) {
   return rows;
 }
 const json = (r) => JSON.stringify(r, null, 2) + "\n";
+const standardGuide = fs
+  .readFileSync(new URL("./artwork-standards.md", import.meta.url), "utf8")
+  .replaceAll("\r\n", "\n");
+const projectGuide = (root) => artwork(root).guides.at(-1) ?? standardGuide;
 const defaultMessage = fs
   .readFileSync(new URL("./recovery-message.txt", import.meta.url), "utf8")
   .replaceAll("\r\n", "\n")
@@ -112,6 +140,7 @@ export function backup(root) {
         format: 2,
         created: new Date().toISOString(),
         recoveryMessage: message(root),
+        artwork: artwork(root),
       }),
     ),
   };
@@ -166,12 +195,19 @@ function readBackup(root, data) {
         return row;
       }),
   );
-  return { rows, recoveryMessage };
+  return {
+    rows,
+    recoveryMessage,
+    art:
+      metadata.format === 2 && metadata.artwork !== undefined
+        ? settings(metadata.artwork)
+        : undefined,
+  };
 }
 export function unpack(root, data) {
   return readBackup(root, data).rows;
 }
-function save(root, before, after, recoveryMessage) {
+function save(root, before, after, recoveryMessage, art) {
   const file = (r) => "records/" + r.id + ".json";
   const changed = after.filter(
     (r) =>
@@ -202,6 +238,11 @@ function save(root, before, after, recoveryMessage) {
     throw Error("Concurrent edit. Reload first.");
   const undo = [];
   try {
+    if (art) {
+      const original = artwork(root);
+      saveArtwork(root, art);
+      undo.push(() => saveArtwork(root, original));
+    }
     if (recoveryMessage !== undefined && recoveryMessage !== message(root)) {
       const old = message(root);
       atomic(root, "recovery.local", json(recoveryMessage));
@@ -233,7 +274,11 @@ export function gate(hosts) {
     if (
       req.method !== "GET" &&
       (req.method !== "POST" ||
-        !req.is("application/json") ||
+        (!req.is("application/json") &&
+          !(
+            req.is("application/octet-stream") &&
+            /^\/(api\/)?art\/transfer$/.test(req.path)
+          )) ||
         req.headers["x-studio"] !== "local" ||
         !req.headers.origin)
     )
@@ -327,7 +372,43 @@ export function api(root, hosts) {
       ...exportStatus(records),
     });
   });
-  app.post("/:action", (req, res) => {
+  importRoutes(app, root);
+  app.get("/art-guide", (_, res) =>
+    res.json({ guides: artwork(root).guides, standardGuide }),
+  );
+  app.get("/export-guide", (_, res) => {
+    res.attachment("ARTWORK_GUIDE.md").send(Buffer.from(projectGuide(root)));
+  });
+  app.get("/chat-documents", (_, res) => {
+    const status = exportStatus(readRecords(root));
+    if (status.stale)
+      return res
+        .status(409)
+        .send(
+          "The documents have changed. Choose Refresh documents and try again.",
+        );
+    const files = { "ARTWORK_GUIDE.md": Buffer.from(projectGuide(root)) };
+    for (const name of ["START_NEW_CHAT.md", "FULL_CONTEXT.md"])
+      files[name] = fs.readFileSync(safe(root, name));
+    res.attachment("Dave-ChatGPT-documents.zip").send(pack(files));
+  });
+  app.post("/art/guide", (req, res) => {
+    const value = validateGuide(req.body.text),
+      state = artwork(root);
+    if ((state.guides.at(-1) ?? null) !== req.body.previous)
+      throw Error("Artwork guide changed. Reopen the preview.");
+    if (state.guides.at(-1) !== value) {
+      const before = readRecords(root);
+      save(root, before, before, undefined, {
+        ...state,
+        guides: [...state.guides, value],
+      });
+    }
+    res.json({ ok: true });
+  });
+  mediaRoutes(app, root);
+  artRoutes(app, root);
+  app.post("/:action", async (req, res) => {
     const before = readRecords(root),
       { version, rows, zip, preview, digest } = req.body;
     if (version !== revision(before))
@@ -350,15 +431,18 @@ export function api(root, hosts) {
       atomic(root, "recovery.local", json(value.data));
       return res.json({ ok: true });
     }
-    let after, recoveryMessage;
+    let after, recoveryMessage, art;
     if (action === "restore") {
-      ({ rows: after, recoveryMessage } = readBackup(
-        root,
-        Buffer.from(zip, "base64"),
-      ));
+      ({
+        rows: after,
+        recoveryMessage,
+        art,
+      } = readBackup(root, Buffer.from(zip, "base64")));
     } else {
       if (
-        !["save", "create", "import"].includes(action) ||
+        !["save", "create", "import", "catalogue", "associate"].includes(
+          action,
+        ) ||
         !Array.isArray(rows) ||
         !rows.length
       )
@@ -371,13 +455,126 @@ export function api(root, hosts) {
           throw Error("Duplicate ID");
         if (action === "save" && !old) throw Error("No such record");
         seen.add(row.id);
+        const now = new Date().toISOString();
         map.set(row.id, {
           ...old,
           ...row,
-          ...(action === "import" ? {} : { updated: new Date().toISOString() }),
+          ...((action === "create" && row.kind === "idea") ||
+          (!old && action !== "import" && row.kind === "asset")
+            ? { created: now }
+            : {}),
+          ...(action === "import" ? {} : { updated: now }),
         });
       }
+      if (action === "associate") validateAssociation(root, before, rows);
       after = checked([...map.values()]);
+      const scanned = new Set(
+        action === "catalogue"
+          ? discover(root, before).groups.flatMap((g) => g.paths)
+          : [],
+      );
+      for (const input of rows) {
+        const r = map.get(input.id),
+          old = before.find((b) => b.id === input.id);
+        if (r.kind !== "asset") continue;
+        if (
+          action === "catalogue" &&
+          r.media?.some(
+            (f) =>
+              !filesFor(old || {}).some((v) => v.path === f.path) &&
+              !scanned.has(f.path),
+          )
+        )
+          throw Error("File unavailable or already indexed. Scan again.");
+        if (action === "catalogue" && old && old.kind !== "asset")
+          throw Error("ID in use");
+        if (
+          action === "catalogue" &&
+          !old &&
+          r.media?.some((f) =>
+            before.some(
+              (x) =>
+                x.kind === "asset" &&
+                filesFor(x).some((y) => y.path === f.path),
+            ),
+          )
+        )
+          throw Error("File already associated. Scan again.");
+        if (
+          JSON.stringify(old?.appearanceReviews || []) !==
+            JSON.stringify(r.appearanceReviews || []) ||
+          !!old?.visuallyApproved !== !!r.visuallyApproved
+        )
+          throw Error("Use the asset review action to record approval.");
+        const nested = [
+          r.assetNotes,
+          r.assetDescription,
+          r.tags,
+          r.media,
+          r.appearanceReviews,
+          req.body.review,
+          r.variantGroup,
+          r.assetCategory,
+        ];
+        if (
+          /(?:[a-z]:[\\/]|\\\\\\\\|\/(?:home|Users)\/|data:image\/[^;]+;base64,)/i.test(
+            JSON.stringify(nested).replace(/https?:\/\//gi, ""),
+          )
+        )
+          throw Error("Remove absolute paths and embedded media before saving");
+        if (req.body.uploads?.length) {
+          if (rows.length !== 1 || !["create", "save"].includes(action))
+            throw Error("Choose one asset");
+          await upload(root, r, old, req.body.uploads);
+        }
+        if (req.body.review) {
+          if (action !== "save" || rows.length !== 1)
+            throw Error("Review one existing asset");
+          const { result, notes, version, screenshots } = req.body.review;
+          const entry = {
+            result,
+            notes,
+            version,
+            screenshots,
+            date: new Date().toISOString(),
+            reviewer: "Simon",
+            digest: await modelDigest(root, r, true),
+          };
+          if (
+            screenshots?.some(
+              (p) =>
+                !filesFor(r).some(
+                  (f) => f.role === "Screenshot" && f.path === p,
+                ),
+            )
+          )
+            throw Error("Choose screenshots from this asset");
+          const history =
+            r.appearanceReviews ||
+            (old?.visuallyApproved
+              ? [
+                  {
+                    result: "Approved",
+                    notes: "Earlier visual approval retained from Studio.",
+                  },
+                ]
+              : []);
+          r.appearanceReviews = [...history, entry];
+          r.modelChanged = false;
+          r.visuallyApproved = result === "Approved";
+        }
+        if (action !== "import") {
+          const { assets, files } = await checkFiles(root, [r]);
+          const known = new Set(r.verifiedPaths || []);
+          for (const [p, m] of Object.entries(files))
+            if (m.status === "Available") known.add(p);
+          r.verifiedPaths = [...known];
+          r.missingFiles = assets[r.id].missing;
+          if (assets[r.id].changed !== undefined)
+            r.modelChanged = assets[r.id].changed;
+        }
+      }
+      checked(after);
     }
     if (["import", "restore"].includes(action)) {
       const expected =
@@ -386,6 +583,8 @@ export function api(root, hosts) {
               json({
                 revision: revision(after),
                 current: message(root),
+                art,
+                prior: artwork(root),
                 recoveryMessage,
               }),
             )
@@ -395,11 +594,17 @@ export function api(root, hosts) {
           after,
           digest: expected,
           recoveryMessage,
-          ...(action === "restore" && { currentMessage: message(root) }),
+          ...(action === "restore" && {
+            currentMessage: message(root),
+            artworkChange:
+              art && JSON.stringify(art) !== JSON.stringify(artwork(root))
+                ? art
+                : null,
+          }),
         });
       if (digest !== expected) throw Error("Preview this version first");
     }
-    save(root, before, after, recoveryMessage);
+    save(root, before, after, recoveryMessage, art);
     res.json({ ok: true });
   });
   app.use((err, req, res, next) =>

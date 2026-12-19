@@ -26,5 +26,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/telephone_box.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/TelephoneBox/Materials/phone_box_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/TelephoneBox/Materials/phone_box_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/TelephoneBox/Materials/phone_box_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/TelephoneBox/Materials/phone_box_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/TelephoneBox/Materials/phone_box_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/telephone_box_Kiosk_basecolor.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/telephone_box_Kiosk_normal.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/telephone_box_Kiosk_metallic-Kiosk_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Village furniture",
+  "verifiedPaths": [
+    "Art/Environment/TelephoneBox/Blender/TelephoneBox.blend",
+    "Art/Environment/TelephoneBox/Reference/TelephoneBox_Back.png",
+    "Art/Environment/TelephoneBox/Reference/TelephoneBox_Front.png",
+    "Art/Environment/TelephoneBox/Reference/TelephoneBox_Left.png",
+    "Art/Environment/TelephoneBox/Reference/TelephoneBox_Right.png",
+    "Art/Environment/TelephoneBox/Source/phone_box.fbx",
+    "Game/assets/models/environment/telephone_box.glb",
+    "Game/scenes/world/landmarks/telephone_box.tscn",
+    "Art/Environment/TelephoneBox/Materials/phone_box_basecolor.jpg",
+    "Art/Environment/TelephoneBox/Materials/phone_box_metallic.jpg",
+    "Art/Environment/TelephoneBox/Materials/phone_box_normal.jpg",
+    "Art/Environment/TelephoneBox/Materials/phone_box_rm.jpg",
+    "Art/Environment/TelephoneBox/Materials/phone_box_roughness.jpg",
+    "Game/assets/models/environment/telephone_box_Kiosk_basecolor.png",
+    "Game/assets/models/environment/telephone_box_Kiosk_normal.png",
+    "Game/assets/models/environment/telephone_box_Kiosk_metallic-Kiosk_roughness.png"
   ]
 }

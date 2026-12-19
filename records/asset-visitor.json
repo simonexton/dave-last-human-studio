@@ -18,5 +18,9 @@
     "observatory"
   ],
   "gamePath": "docs/MUDDLECOMBE.png",
-  "inEngine": false
+  "inEngine": false,
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/docs/MUDDLECOMBE.png"
+  ]
 }

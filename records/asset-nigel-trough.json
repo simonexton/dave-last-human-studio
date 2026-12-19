@@ -24,5 +24,66 @@
   ],
   "gameFiles": [
     "scenes/world/landmarks/village_pump.tscn"
+  ],
+  "media": [
+    {
+      "path": "Art/Environment/Nigel_Trough/Materials/nigel_tough_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Nigel_Trough/Materials/nigel_tough_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Nigel_Trough/Materials/nigel_tough_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Nigel_Trough/Materials/nigel_tough_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Environment/Nigel_Trough/Materials/nigel_tough_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_nigel_tough_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_nigel_tough_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/water_pump_nigel_tough_metallic-nigel_tough_roughness.png",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Interactive objects",
+  "verifiedPaths": [
+    "Art/Environment/Nigel_Trough/Blender/Nigel_Trough_2.7.5b.blend",
+    "Art/Environment/Nigel_Trough/References/Back.png",
+    "Art/Environment/Nigel_Trough/References/Front.png",
+    "Art/Environment/Nigel_Trough/References/Left.png",
+    "Art/Environment/Nigel_Trough/References/Right.png",
+    "Art/Environment/Nigel_Trough/Source/nigel_trough.fbx",
+    "Game/assets/models/environment/water_pump.glb",
+    "Game/scenes/world/landmarks/village_pump.tscn",
+    "Art/Environment/Nigel_Trough/Materials/nigel_tough_basecolor.jpg",
+    "Art/Environment/Nigel_Trough/Materials/nigel_tough_metallic.jpg",
+    "Art/Environment/Nigel_Trough/Materials/nigel_tough_normal.jpg",
+    "Art/Environment/Nigel_Trough/Materials/nigel_tough_rm.jpg",
+    "Art/Environment/Nigel_Trough/Materials/nigel_tough_roughness.jpg",
+    "Game/assets/models/environment/water_pump_nigel_tough_basecolor.jpg",
+    "Game/assets/models/environment/water_pump_nigel_tough_normal.jpg",
+    "Game/assets/models/environment/water_pump_nigel_tough_metallic-nigel_tough_roughness.png"
   ]
 }

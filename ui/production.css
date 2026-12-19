@@ -1,0 +1,420 @@
+.artDrop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  background: #f5f2e7;
+  border: 2px dashed #96aa99;
+  border-radius: 16px;
+  min-height: 176px;
+  color: var(--teal);
+  padding: 18px;
+  cursor: pointer;
+}
+.artDrop:hover,
+.artDrop:focus-within {
+  border-color: var(--orange);
+  background: #fbf3e5;
+}
+.artDrop svg.lucide {
+  width: 46px;
+  height: 46px;
+  stroke-width: 1.3;
+}
+.artDrop.mini {
+  min-height: 62px;
+  flex-direction: row;
+  padding: 10px;
+}
+.artDrop.mini svg.lucide {
+  width: 26px;
+  height: 26px;
+}
+.artDrop input {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.importer,
+.pickDir,
+.packageView,
+.packageHero,
+.guidePanel {
+  overflow-wrap: anywhere;
+}
+.importer h2 {
+  padding-right: 35px;
+}
+.importer.stack {
+  gap: 15px;
+}
+.previewStrip {
+  display: flex;
+  gap: 8px;
+}
+.previewStrip:empty {
+  display: none;
+}
+.previewStrip img {
+  max-width: 24%;
+  max-height: 108px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f5f2e7;
+}
+.nameList,
+.dirGrid {
+  max-height: 175px;
+  overflow: auto;
+}
+.destination {
+  background: #eff3ec;
+  border-radius: 12px;
+  padding: 15px;
+}
+.crumbs,
+.crumbs span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.crumbs {
+  margin-top: 6px;
+}
+.crumbs span:last-child {
+  font-weight: 650;
+}
+.dirGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 7px;
+  margin: 8px 0;
+}
+.dirGrid button {
+  justify-content: flex-start;
+  text-align: left;
+}
+.dirGrid svg {
+  color: #ad721d;
+  fill: #edbf66;
+}
+.pickDir {
+  border-top: 1px solid var(--line);
+  margin-top: 12px;
+  padding-top: 8px;
+}
+.importer progress {
+  display: block;
+  width: 100%;
+  accent-color: var(--teal);
+}
+.modelLine,
+.guidePanel,
+.guideConfirm {
+  background: #eff3ec;
+  padding: 16px;
+  border-radius: 12px;
+}
+.guidePanel.stack {
+  gap: 12px;
+}
+.guidePanel h3 {
+  font: 600 21px var(--serif);
+}
+.artToast {
+  top: 79px;
+}
+@media (max-width: 760px) {
+  .importer .filters {
+    gap: 9px;
+  }
+}
+
+.guideSource {
+  white-space: pre-wrap;
+  max-height: 30vh;
+  overflow: auto;
+  background: var(--paper);
+  padding: 12px;
+}
+
+.wrap:has(.packageBrowser) .pageTitle {
+  display: none;
+}
+.wrap:has(.packageBrowser) {
+  padding-top: 14px;
+  gap: 10px;
+}
+.wrap .assetViews .primary,
+.artBar .packageToggle .primary {
+  background: var(--teal);
+}
+.wrap:has(.packageBrowser) .assetViews {
+  margin-bottom: 10px;
+}
+.wrap:has(.packageBrowser) .assetViews button,
+.artBar .packageToggle button {
+  font-size: 14px;
+  padding: 7px 11px;
+}
+.artBar .packageToggle {
+  margin: 0;
+  gap: 4px;
+}
+.artBar .displayStyle button {
+  padding: 9px;
+  border-radius: 9px;
+}
+.artBar .displayStyle button[aria-pressed="true"] {
+  background: #dfeae1;
+}
+.artBar .folderMore {
+  position: relative;
+}
+.artBar .folderOptions:not([hidden]) {
+  display: grid;
+  position: absolute;
+  z-index: 12;
+  right: 0;
+  top: calc(100% + 6px);
+  width: min(265px, 86vw);
+  max-height: min(58vh, 530px);
+  overflow: auto;
+  padding: 8px;
+  box-shadow: 0 10px 28px #12393824;
+}
+.artBar .folderOptions button,
+.artBar .folderOptions label {
+  background: transparent;
+  color: var(--teal);
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+  font-size: 14px;
+  font-weight: 550;
+  padding: 9px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  box-shadow: none;
+  margin: 0;
+}
+.artBar .folderOptions input {
+  width: 16px;
+  flex: none;
+}
+.artBar .folderOptions :is(button, label):hover {
+  background: #eef2e9;
+}
+.packageBrowser.stack,
+.artBrowser .packageView.stack {
+  gap: 14px;
+}
+.packageHero h1 {
+  font: 600 clamp(24px, 2.1vw, 34px) var(--serif);
+}
+.packageHero .assetCover {
+  width: 88px;
+  height: 62px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.packageHero > span {
+  background: #f3e7cb;
+  color: #735119;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.flowStep {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(14px, 1.25vw, 22px);
+  min-width: 0;
+}
+.flowStep summary {
+  font-weight: 650;
+  color: var(--teal);
+  cursor: pointer;
+}
+.flowStep[open] summary {
+  margin-bottom: 14px;
+}
+.flowStep .stageTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(19px, 1.5vw, 24px);
+}
+.stageTitle span {
+  background: var(--teal);
+  color: white;
+  font:
+    600 15px/30px "DM Sans Variable",
+    sans-serif;
+  text-align: center;
+  min-width: 30px;
+  border-radius: 50%;
+}
+.referenceHead h3 {
+  font-size: 16px;
+  font-weight: 650;
+  margin-right: auto;
+}
+.packageView .artGrid {
+  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.packageView .artGrid.extras {
+  grid-template-columns: repeat(auto-fill, minmax(min(215px, 100%), 1fr));
+}
+.packageView .artCard {
+  overflow: hidden;
+  background: #fff;
+}
+.packageView .assetCover {
+  aspect-ratio: auto;
+  height: clamp(146px, 23vh, 270px);
+  background: white;
+}
+.packageView .assetCover img {
+  object-fit: contain;
+  transform: none;
+}
+.packageView .packageHero .assetCover {
+  height: 62px;
+}
+.packageLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px 5px 15px;
+  background: #f7f5ed;
+}
+.packageLabel a.outlineBtn {
+  padding: 7px;
+  color: var(--teal);
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+.packageLabel a.outlineBtn:hover {
+  background: #dce9df;
+}
+.packageView .artCard small {
+  padding: 6px;
+  display: block;
+}
+.packageView .flowStep p {
+  font-size: 14px;
+}
+.packageView .viewNote {
+  background: #fff1ce;
+  padding: 9px 14px;
+  border-radius: 9px;
+}
+.productionSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(410px, 100%), 1fr));
+  gap: 14px;
+}
+.productionSteps:empty {
+  display: none;
+}
+.modelDrop {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  border: 1px dashed #8ea89f;
+  border-radius: 12px;
+  background: #f2f6ef;
+}
+.modelDrop:hover {
+  border-color: var(--orange);
+}
+.packageView .modelLine {
+  padding: 10px;
+}
+@media (max-height: 800px) and (min-width: 900px) {
+  .artBrowser .packageView.stack,
+  .packageBrowser.stack,
+  .packageView .flowStep.stack {
+    gap: 9px;
+  }
+  .packageView .flowStep {
+    padding: 14px 18px;
+  }
+  .packageView .packageHero .assetCover {
+    height: 48px;
+    width: 70px;
+  }
+}
+@media (max-width: 900px) {
+  .packageView .artGrid,
+  .packageView .artGrid.extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .packageView .assetCover {
+    height: clamp(108px, 33vw, 180px);
+  }
+  .artBar .folderMore {
+    margin-left: auto;
+  }
+  .artBrowser .artBar nav {
+    order: 5;
+    flex-basis: 100%;
+  }
+  .artBrowser .artBar .packageToggle {
+    order: 6;
+  }
+  .packageBrowser:has(.packageView) .artBar > button:nth-child(2) {
+    display: none;
+  }
+  .artBrowser .artBar .folderOptions:not([hidden]) {
+    max-height: 50vh;
+  }
+  .artBar .displayStyle {
+    order: 3;
+  }
+  .artBrowser .artBar .folderMore {
+    order: 4;
+    margin-left: auto;
+  }
+  .packageHero {
+    gap: 8px;
+  }
+  .packageHero h1 {
+    font-size: 22px;
+    flex: 1;
+  }
+  .packageHero > span {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  .packageView .packageHero .assetCover {
+    width: 59px;
+    height: 48px;
+  }
+  .packageLabel {
+    padding: 3px 4px 3px 10px;
+    font-size: 14px;
+  }
+  .downloadRow .primary {
+    justify-content: center;
+    width: 100%;
+  }
+}

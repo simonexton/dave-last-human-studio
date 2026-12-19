@@ -1,0 +1,55 @@
+{
+  "id": "asset-birch-thin",
+  "title": "Silver Birch — Thin",
+  "kind": "asset",
+  "decision": "working",
+  "workflow": "review",
+  "body": "Placed in the village for F5 creative review. Check bark, leaf contact, transitions and shadows. Inspect the narrow crown side-on.",
+  "links": [
+    "asset-tree-birch",
+    "sys-trees"
+  ],
+  "source": "Art/Environment/Trees/INDEX.md",
+  "evidence": [
+    "Game/PROGRESS.md",
+    "Game/scenes/world/village/village.tscn"
+  ],
+  "variantGroup": "Silver Birch",
+  "inEngine": true,
+  "artPath": "Environment/Trees/Silver Birch/Source/birch_thin.glb",
+  "artFiles": [
+    "Environment/Trees/Silver Birch/Blender/silver_birch_thin.blend"
+  ],
+  "gamePath": "assets/models/environment/silver_birch_thin.glb",
+  "gameFiles": [
+    "scenes/world/village/silver_birch_thin.tscn"
+  ],
+  "media": [
+    {
+      "path": "Game/assets/models/environment/silver_birch_thin_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/silver_birch_thin_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/environment/silver_birch_thin_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Trees & vegetation",
+  "verifiedPaths": [
+    "Art/Environment/Trees/Silver Birch/Source/birch_thin.glb",
+    "Art/Environment/Trees/Silver Birch/Blender/silver_birch_thin.blend",
+    "Game/assets/models/environment/silver_birch_thin.glb",
+    "Game/scenes/world/village/silver_birch_thin.tscn",
+    "Game/assets/models/environment/silver_birch_thin_basecolor.jpg",
+    "Game/assets/models/environment/silver_birch_thin_normal.jpg",
+    "Game/assets/models/environment/silver_birch_thin_rm.jpg"
+  ],
+  "catalogued": "2026-12-18T19:17:48.323Z"
+}

@@ -1,4 +1,22 @@
 export type Row = {
+  verifiedPaths?: string[];
+  assetDescription?: string;
+  assetCategory?: string;
+  displayName?: string;
+  assetNotes?: string;
+  tags?: string[];
+  variantGroup?: string;
+  preferred?: boolean;
+  cover?: string;
+  media?: Media[];
+  unlinked?: string[];
+  appearanceReviews?: Review[];
+  inEngine?: boolean;
+  visuallyApproved?: boolean;
+  reviewReady?: boolean;
+  production?: boolean;
+  missingFiles?: string[];
+  modelChanged?: boolean;
   id: string;
   title: string;
   body: string;
@@ -11,6 +29,9 @@ export type Row = {
   order?: number;
   boardOrder?: number;
   source?: string;
+  ideaCategory?: string;
+  ideaStage?: "new" | "exploring" | "parked";
+  created?: string;
   updated?: string;
   date?: string;
   portrait?: string;
@@ -73,7 +94,23 @@ export function blank(kind: string): Row {
     title: "",
     body: "",
     links: [],
-    decision: ["idea", "decision"].includes(kind)
+    ...(kind === "asset"
+      ? {
+          source: "Simon — Asset Library",
+          assetCategory: "Other",
+          conflict: false,
+          requires: [],
+        }
+      : {}),
+    ...(kind === "idea"
+      ? {
+          source: "Simon — Quick capture",
+          conflict: false,
+          requires: [],
+          ideaCategory: "Uncategorised",
+        }
+      : {}),
+    decision: ["idea", "decision", "asset"].includes(kind)
       ? "proposed"
       : kind === "question"
         ? "open"
@@ -99,3 +136,73 @@ export async function request(action: string, data?: unknown) {
 export function related(a: Row, b: Row) {
   return a.links.includes(b.id) || b.links.includes(a.id);
 }
+export const category = (r: Row) => r.ideaCategory || "Uncategorised";
+export function categories(rows: Row[]) {
+  return [
+    ...new Set([
+      ..."Gameplay|Fun interactions|Humour|Characters|Nigel|Story|Puzzles|Repairs|Locations|Environment|Wildlife|Tools and inventory|Campervan|Collectables|Rewards|Dialogue|Easter eggs|Audio|Visual design|Quality of life|Future possibilities|Uncategorised".split(
+        "|",
+      ),
+      ...rows.filter((r) => r.kind === "idea").map(category),
+    ]),
+  ];
+}
+export const agreed = (r: Row) =>
+  ["approved", "established"].includes(r.decision);
+export const taskFor = (r: Row, rows: Row[]) =>
+  rows
+    .filter((b) => b.kind === "task" && related(r, b))
+    .sort((a, b) => Number(!!a.archived) - Number(!!b.archived))[0];
+export function status(r: Row, rows: Row[]) {
+  if (["rejected", "historical", "superseded"].includes(r.decision))
+    return label(r.decision);
+  if (r.ideaStage === "parked") return "Parked";
+  const task = taskFor(r, rows);
+  if ((task && !task.archived) || r.workflow === "planned") return "Planned";
+  if (agreed(r)) return "Approved";
+  return r.ideaStage === "exploring" ? "Exploring" : "New idea";
+}
+export function searchable(r: Row, rows: Row[]) {
+  return [
+    r.title,
+    r.body,
+    ...(r.kind === "idea"
+      ? [
+          category(r),
+          status(r, rows),
+          ...rows.filter((x) => related(r, x)).map((x) => x.title),
+        ]
+      : []),
+  ]
+    .join(" ")
+    .toLowerCase();
+}
+export function confirmApproval(r: Row) {
+  return confirm(
+    "Approve “" +
+      r.title +
+      "”? Agree that this idea should be included in the game. This leaves development progress unchanged.",
+  );
+}
+export type Media = {
+  path: string;
+  role: string;
+  original?: string;
+  caption?: string;
+  type?: string;
+  source?: string;
+  lighting?: string;
+  stage?: string;
+  reviewNotes?: string;
+  captured?: string;
+  uploaded?: string;
+  sha256?: string;
+};
+export type Review = {
+  result: string;
+  date?: string;
+  notes?: string;
+  reviewer?: string;
+  version?: string;
+  screenshots?: string[];
+};

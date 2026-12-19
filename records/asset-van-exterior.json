@@ -12,5 +12,9 @@
   "workflow": "done",
   "gamePath": "scenes/campervan/campervan.tscn",
   "inEngine": true,
-  "currentSource": "Game/scenes/world/village/village.tscn"
+  "currentSource": "Game/scenes/world/village/village.tscn",
+  "assetCategory": "Vehicles",
+  "verifiedPaths": [
+    "Game/scenes/campervan/campervan.tscn"
+  ]
 }

@@ -18,5 +18,17 @@
     "observatory"
   ],
   "gamePath": "docs/VALLEY_PLAN.png",
-  "inEngine": false
+  "inEngine": false,
+  "media": [
+    {
+      "path": "Game/docs/VALLEY_PLAN.svg",
+      "role": "Production file",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Environment & scenery",
+  "verifiedPaths": [
+    "Game/docs/VALLEY_PLAN.png",
+    "Game/docs/VALLEY_PLAN.svg"
+  ]
 }

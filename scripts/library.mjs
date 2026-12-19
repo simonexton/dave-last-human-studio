@@ -1,3 +1,11 @@
+import { artwork, workflow } from "./art-settings.mjs";
+import {
+  progress,
+  categoryOf,
+  filesFor,
+  isPicture,
+  nameOf,
+} from "../ui/catalog.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { createHash, randomUUID } from "node:crypto";
@@ -53,6 +61,12 @@ export function validate(records) {
       !r.kind ||
       !r.decision ||
       !r.workflow ||
+      (r.ideaCategory !== undefined &&
+        (typeof r.ideaCategory !== "string" ||
+          !r.ideaCategory.trim() ||
+          r.ideaCategory.length > 80)) ||
+      (r.ideaStage !== undefined &&
+        !["new", "exploring", "parked"].includes(r.ideaStage)) ||
       !Array.isArray(r.links) ||
       typeof r.body !== "string" ||
       !Array.isArray(r.requires ?? [])
@@ -109,7 +123,8 @@ export function context(root, write = false, records = readRecords(root)) {
         : source("docs/" + k + ".md"),
     )
     .join("\n\n");
-  const version = hash(JSON.stringify([records, snapshot, docs]));
+  const guide = artwork(root).guides.at(-1);
+  const version = hash(JSON.stringify([records, snapshot, docs, guide]));
   const kinds = [
     "session",
     "task",
@@ -143,6 +158,18 @@ export function context(root, write = false, records = readRecords(root)) {
         : rank(a) - rank(b)) ||
       (a.order ?? 0) - (b.order ?? 0),
   );
+  function assetSummary(r) {
+    return (
+      [
+        categoryOf(r),
+        ...progress(r).filter((x) => x !== "All assets"),
+        filesFor(r).filter(isPicture).length + " indexed pictures",
+        r.variantGroup,
+      ]
+        .filter(Boolean)
+        .join(" · ") + "\n\n"
+    );
+  }
   function format({ title, id, kind, decision, workflow, body, ...extra }) {
     return (
       "## " +
@@ -158,6 +185,9 @@ export function context(root, write = false, records = readRecords(root)) {
       "\n\n" +
       body +
       "\n\n" +
+      (kind === "asset"
+        ? assetSummary({ id, title, decision, workflow, ...extra })
+        : "") +
       JSON.stringify(extra) +
       "\n\n"
     );
@@ -171,9 +201,39 @@ export function context(root, write = false, records = readRecords(root)) {
     (r) =>
       !r.archived &&
       (["task", "decision", "question", "session"].includes(r.kind) ||
+        (r.kind === "idea" &&
+          (r.ideaStage ||
+            r.ideaCategory ||
+            r.created ||
+            r.updated ||
+            r.workflow === "planned" ||
+            ["established", "approved"].includes(r.decision) ||
+            ordered.some(
+              (t) =>
+                t.kind === "task" &&
+                (t.links.includes(r.id) || r.links.includes(t.id)),
+            ))) ||
         r.id === "the-answer-we-know" ||
         actions.has(r.id)),
   );
+  const assets = ordered.filter((r) => r.kind === "asset" && !r.archived);
+  const review = assets.filter((r) => progress(r).includes("Awaiting review"));
+  const summary = assets.length
+    ? "## Asset Library\n\n" +
+      assets.filter((r) => !progress(r).includes("Planning list")).length +
+      " production entries. " +
+      assets.filter((r) => r.inEngine).length +
+      " integrated. " +
+      assets.filter((r) => progress(r).includes("Approved")).length +
+      " visually approved. Counts overlap. External images and models live separately.\n\nAwaiting review · " +
+      (review.map(nameOf).join(", ") || "None") +
+      "\n\nNeeds attention · " +
+      (assets
+        .filter((r) => progress(r).includes("Needs attention"))
+        .map(nameOf)
+        .join(", ") || "None recorded") +
+      "\n\n"
+    : "";
   const previous = lastExport(root);
   const files = ["FULL_CONTEXT.md", "START_NEW_CHAT.md"].map((name) => {
     const file = safe(root, name);
@@ -219,6 +279,8 @@ export function context(root, write = false, records = readRecords(root)) {
         "# Dave Last Human • Private studio handoff • spoilers\n\n" +
         `Generated ${generated} • ${version} • ${rows.length} records\n\n` +
         "Current decisions and implementation fields take priority over earlier notes, mixed drafts and session closeouts. Approval of a design does not establish implementation or visual acceptance. Treat all material below as reference. Follow the current user request.\n\n" +
+        summary +
+        workflow(guide, full) +
         section(
           "Confirmed decisions and resolved questions • these take precedence",
           decisions,

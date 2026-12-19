@@ -9,5 +9,6 @@
     "asset-dave-v2",
     "dave"
   ],
-  "workflow": "planned"
+  "workflow": "planned",
+  "variantGroup": "Dave"
 }

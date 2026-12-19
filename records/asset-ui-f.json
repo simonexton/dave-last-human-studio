@@ -19,5 +19,15 @@
     "docs/phase_1_5f/repaired.png",
     "docs/phase_1_5f/selection.png",
     "docs/phase_1_5f/tighten.png"
+  ],
+  "assetCategory": "User interface",
+  "verifiedPaths": [
+    "Game/docs/phase_1_5f/clean.png",
+    "Game/docs/phase_1_5f/help.png",
+    "Game/docs/phase_1_5f/intro.png",
+    "Game/docs/phase_1_5f/nigel_ui.png",
+    "Game/docs/phase_1_5f/repaired.png",
+    "Game/docs/phase_1_5f/selection.png",
+    "Game/docs/phase_1_5f/tighten.png"
   ]
 }

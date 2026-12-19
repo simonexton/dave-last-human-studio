@@ -19,5 +19,80 @@
     "Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png",
     "Tools/FeatherDuster/Source/feather-duster.fbx"
   ],
-  "gameFiles": []
+  "gameFiles": [],
+  "media": [
+    {
+      "path": "Art/Tools/FeatherDuster/Materials/FeatherDuster_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/FeatherDuster/Materials/FeatherDuster_metallic.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/FeatherDuster/Materials/FeatherDuster_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/FeatherDuster/Materials/FeatherDuster_rm.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Art/Tools/FeatherDuster/Materials/FeatherDuster_roughness.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/feather_duster_FeatherDuster_basecolor.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/feather_duster_FeatherDuster_normal.jpg",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/models/tools/feather_duster_FeatherDuster_metallic-FeatherDuster_roughness.png",
+      "role": "Texture",
+      "verified": true
+    },
+    {
+      "path": "Game/assets/ui/icons/tools/feather_duster.svg",
+      "role": "Production file",
+      "verified": true
+    },
+    {
+      "path": "Game/data/tools/feather_duster.tres",
+      "role": "Godot resource",
+      "verified": true
+    },
+    {
+      "path": "Game/scenes/tools/feather_duster.tscn",
+      "role": "Godot scene",
+      "verified": true
+    }
+  ],
+  "assetCategory": "Tools & inventory",
+  "verifiedPaths": [
+    "Art/Tools/FeatherDuster/Blender/FeatherDuster_Candidate.blend",
+    "Art/Tools/FeatherDuster/References/Handcrafted Autumn Feather Duster-4.png",
+    "Art/Tools/FeatherDuster/Source/feather-duster.fbx",
+    "Game/assets/models/tools/feather_duster.glb",
+    "Art/Tools/FeatherDuster/Materials/FeatherDuster_basecolor.jpg",
+    "Art/Tools/FeatherDuster/Materials/FeatherDuster_metallic.jpg",
+    "Art/Tools/FeatherDuster/Materials/FeatherDuster_normal.jpg",
+    "Art/Tools/FeatherDuster/Materials/FeatherDuster_rm.jpg",
+    "Art/Tools/FeatherDuster/Materials/FeatherDuster_roughness.jpg",
+    "Game/assets/models/tools/feather_duster_FeatherDuster_basecolor.jpg",
+    "Game/assets/models/tools/feather_duster_FeatherDuster_normal.jpg",
+    "Game/assets/models/tools/feather_duster_FeatherDuster_metallic-FeatherDuster_roughness.png",
+    "Game/assets/ui/icons/tools/feather_duster.svg",
+    "Game/data/tools/feather_duster.tres",
+    "Game/scenes/tools/feather_duster.tscn"
+  ]
 }
